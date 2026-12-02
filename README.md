@@ -4,6 +4,22 @@ An open, pre-registered computer search by MV2 of Munim, Inc. (mv2@munimtech.com
 Made with AI agents working in MV2's name; no human has checked these results yet.
 Licence: Apache-2.0.
 
+## Results so far (added 2026-12-02, after search 1 ran)
+
+Search 1 ran on 2026-12-02 (260 minutes on 2 CPUs). Of the **441** one-column
+block shapes with at most 6 input wires, the SAT solver proved for **419** that no
+circuit is small enough to beat the 4.5n potentials. It found **no** profitable
+block anywhere, and **22** shapes were left open on time limits. All 22 have 5 or 6
+input wires. The known blocks came out optimal at the sizes the theory predicted:
+MDFA needs 8 gates, MDFA' 6 and Stockmeyer's block 4. The check C1 passed, and all six
+frozen predictions P1-P6 held. The grade, the list of open shapes and post-hoc notes
+(marked as such) are in
+[results/sum-circuit-search-v1/GRADE-2026-12-02.md](results/sum-circuit-search-v1/GRADE-2026-12-02.md).
+The raw output is in `results/sum-circuit-search-v1/` (`results.json`,
+`progress.jsonl`, `stdout.txt`), and the exact code that ran is in its `code/`
+folder. The UNSAT answers are not certified yet: certification is planned in
+[CERT-PLAN.md](CERT-PLAN.md).
+
 ## The question
 
 SUM_n takes n bits and outputs their sum in binary. Every symmetric Boolean
@@ -275,3 +291,13 @@ small sizes (SUM_2 to SUM_5, the full adder) and on one open value, the size of
 F(4,1) (7, 8 or 9 so far). It also writes the F(5,1) at 11 gates question as a
 standalone DIMACS file anyone can attack. Seven predictions were frozen before
 it ran.
+
+## Search 1b: more time for the open shapes (added 2026-12-02, before its run)
+
+Five of search 1's 22 open shapes are handled elsewhere. The other 17 all have
+6 input wires and outputs that are not plain binary. Search 1b reruns those 17
+with five times the time per size step, using the exact search-1 code from the
+v0.1.0 snapshot. If all 17 are decided, the 6-wire one-column barrier depends on
+size(SUM_6) alone. Five predictions were frozen before it ran:
+[SEARCH1B.md](SEARCH1B.md). Code: `job_open.py`, `test_open.py`. Queued as job
+`sum-open-shapes-v1`.

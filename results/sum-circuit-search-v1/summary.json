@@ -1,0 +1,59 @@
+{
+ "contract": "mv2-compete-result-v1",
+ "name": "sum-circuit-search-v1",
+ "id": "26b131ab97c1",
+ "field": "research",
+ "run": "20261117T093439Z-research",
+ "kind": "compete",
+ "status": "ok",
+ "reason": "",
+ "host": "dell",
+ "image": "python:3.12",
+ "started_at": "2026-12-02T18:08:20.839401+00:00",
+ "finished_at": "2026-12-02T22:32:23.398085+00:00",
+ "duration_seconds": 15842,
+ "limits": {
+  "cpu": 2.0,
+  "memory_gb": 1.0,
+  "timeout_minutes": 360.0
+ },
+ "peak_memory_gb": 0.16,
+ "network": {
+  "setup": true,
+  "run": true
+ },
+ "steps": [
+  {
+   "step": "setup-01-pip",
+   "cmd": "pip install -r requirements.txt",
+   "exit": 0,
+   "seconds": 15
+  },
+  {
+   "step": "run-01-python",
+   "cmd": "python -m unittest -v",
+   "exit": 0,
+   "seconds": 0
+  },
+  {
+   "step": "run-02-python",
+   "cmd": "python job.py --out-dir /out --max-wires 6 --minutes 330",
+   "exit": 0,
+   "seconds": 15607
+  }
+ ],
+ "out_files": [
+  "progress.jsonl",
+  "results.json"
+ ],
+ "out_files_total": 2,
+ "out_skipped": [],
+ "upload_skipped": [],
+ "summary_tail": "[run-02-python stdout] 9  timeout  no_circuit_up_to=8\n[shape] D@0+D@0+D@0 -> P@0+P@1+P@2  s_max=10  timeout  no_circuit_up_to=8\n[shape] P@0+P@0+P@0+P@0+P@0+P@0 -> D@0+D@1  s_max=10  timeout  no_circuit_up_to=7\n[shape] P@0+P@0+D@0+D@0 -> P@0+P@1+P@2  s_max=11  timeout  no_circuit_up_to=8\n[shape] P@0+P@0+P@0+P@0+D@0 -> P@0+P@1+P@2  s_max=12  timeout  no_circuit_up_to=8\n[shape] P@0+P@0+P@0+P@0+P@0+P@0 -> P@0+P@1+P@2  s_max=13  timeout  no_circuit_up_to=8\n[extend] mdfa_prime sizes 4..5: unsat_all no_circuit_up_to=5\n[stats] {\"n_shapes\": 441, \"by_status\": {\"barrier_holds\": 419, \"open\": 22}, \"n_profitable\": 0, \"sanity_all_found\": true, \"full_adder_shape\": {\"status\": \"barrier_holds\", \"s_max\": 4, \"no_circuit_up_to\": 4, \"found_size\": null}, \"mdfa_shape\": {\"status\": \"barrier_holds\", \"s_max\": 7, \"no_circuit_up_to\": 7, \"found_size\": null}, \"n_s_max_le_8\": 427, \"n_s_max_le_8_decided\": 419, \"by_in_wires\": {\"1\": {\"n\": 0, \"decided\": 0, \"profitable\": 0}, \"2\": {\"n\": 1, \"decided\": 1, \"profitable\": 0}, \"3\": {\"n\": 5, \"decided\": 5, \"profitable\": 0}, \"4\": {\"n\": 28, \"decided\": 28, \"profitable\": 0}, \"5\": {\"n\": 96, \"decided\": 95, \"profitable\": 0}, \"6\": {\"n\": 311, \"decided\": 290, \"profitable\": 0}}, \"minutes\": 260.1}\n[profitable] []\n",
+ "paths": {
+  "workdir": "/work (copy of E:\\MV2-Pursuit\\work\\20261117T093439Z-research\\compete\\sum-circuit-search)",
+  "out": "/out -> out/",
+  "data": "/data (docker volume mv2c-data-mcq-mmlu-pro-model-length-strata, kept for later jobs)"
+ },
+ "note": ""
+}

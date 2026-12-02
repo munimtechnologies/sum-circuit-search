@@ -1,0 +1,14 @@
+{
+  "name": "sum-circuit-search-v1",
+  "kind": "compete",
+  "workdir": "compete/sum-circuit-search",
+  "image": "python:3.12",
+  "setup": ["pip install -r requirements.txt"],
+  "run": ["python -m unittest -v", "python job.py --out-dir /out --max-wires 6 --minutes 330"],
+  "network": true,
+  "data_urls": [],
+  "data_key": "mcq-mmlu-pro-model-length-strata",
+  "cpu": 2,
+  "memory_gb": 1,
+  "timeout_minutes": 360
+}

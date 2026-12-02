@@ -1,0 +1,27 @@
+test_decode_roundtrip (test_sumcore.TestEncoding.test_decode_roundtrip) ... ok
+test_degenerate_gate_violates_cnf (test_sumcore.TestEncoding.test_degenerate_gate_violates_cnf) ... ok
+test_known_circuits_satisfy_cnf (test_sumcore.TestEncoding.test_known_circuits_satisfy_cnf) ... ok
+test_unused_gate_violates_cnf (test_sumcore.TestEncoding.test_unused_gate_violates_cnf) ... ok
+test_wrong_circuit_violates_cnf (test_sumcore.TestEncoding.test_wrong_circuit_violates_cnf) ... ok
+test_wrong_negated_output_rejected (test_sumcore.TestEncoding.test_wrong_negated_output_rejected) ... ok
+test_zero_gate_instance_has_expected_size (test_sumcore.TestEncoding.test_zero_gate_instance_has_expected_size) ... ok
+test_all_known_blocks_correct (test_sumcore.TestKnownBlocks.test_all_known_blocks_correct) ... ok
+test_broken_mdfa_rejected (test_sumcore.TestKnownBlocks.test_broken_mdfa_rejected) ... ok
+test_sizes (test_sumcore.TestKnownBlocks.test_sizes) ... ok
+test_swapped_outputs_rejected (test_sumcore.TestKnownBlocks.test_swapped_outputs_rejected) ... ok
+test_no_known_block_profitable (test_sumcore.TestPotentials.test_no_known_block_profitable) ... ok
+test_s_max (test_sumcore.TestPotentials.test_s_max) ... ok
+test_tight_blocks (test_sumcore.TestPotentials.test_tight_blocks) ... ok
+test_pair_is_p_and_p_xor_q (test_sumcore.TestSemantics.test_pair_is_p_and_p_xor_q) ... ok
+test_pair_values (test_sumcore.TestSemantics.test_pair_values) ... ok
+test_weighted_value (test_sumcore.TestSemantics.test_weighted_value) ... ok
+test_every_shape_can_hold_all_totals (test_sumcore.TestShapes.test_every_shape_can_hold_all_totals) ... ok
+test_input_shapes (test_sumcore.TestShapes.test_input_shapes) ... ok
+test_known_shapes_enumerated (test_sumcore.TestShapes.test_known_shapes_enumerated) ... ok
+test_no_duplicates (test_sumcore.TestShapes.test_no_duplicates) ... ok
+test_single_p_has_no_shape (test_sumcore.TestShapes.test_single_p_has_no_shape) ... ok
+
+----------------------------------------------------------------------
+Ran 22 tests in 0.044s
+
+OK

@@ -1,0 +1,31 @@
+{
+ "note": "Counts taken by hand from results.json and stdout.txt in this folder (job sum-circuit-search-v1, finished 2026-12-02 22:32 UTC). 'decided' = barrier_holds or profitable; 'open' = stopped on a time limit. Made with AI agents working in MV2's name; CC BY 4.0.",
+ "n_shapes": 441,
+ "barrier_holds": 419,
+ "open": 22,
+ "profitable": 0,
+ "by_in_wires": {
+  "2": {"n": 1, "decided": 1, "open": 0},
+  "3": {"n": 5, "decided": 5, "open": 0},
+  "4": {"n": 28, "decided": 28, "open": 0},
+  "5": {"n": 96, "decided": 95, "open": 1},
+  "6": {"n": 311, "decided": 290, "open": 21}
+ },
+ "by_s_max": {
+  "0_to_7": {"n": 410, "decided": 410, "open": 0},
+  "8": {"n": 17, "decided": 9, "open": 8},
+  "9": {"n": 9, "decided": 0, "open": 9},
+  "10": {"n": 2, "decided": 0, "open": 2},
+  "11": {"n": 1, "decided": 0, "open": 1},
+  "12": {"n": 1, "decided": 0, "open": 1},
+  "13": {"n": 1, "decided": 0, "open": 1}
+ },
+ "known_blocks": {
+  "pair_xor":   {"shape": "P+P -> D@0",          "known_size": 1, "s_max": 0, "no_circuit_up_to": 0},
+  "full_adder": {"shape": "P+P+P -> P@0+P@1",    "known_size": 5, "s_max": 4, "no_circuit_up_to": 4},
+  "stockmeyer": {"shape": "P+D -> P@0+P@1",      "known_size": 4, "s_max": 3, "no_circuit_up_to": 3},
+  "mdfa_prime": {"shape": "D+D -> P@0+D@1",      "known_size": 6, "s_max": 3, "no_circuit_up_to": 5},
+  "mdfa":       {"shape": "P+D+D -> P@0+D@1",    "known_size": 8, "s_max": 7, "no_circuit_up_to": 7}
+ },
+ "minutes": 260.1
+}
