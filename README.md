@@ -20,6 +20,12 @@ The raw output is in `results/sum-circuit-search-v1/` (`results.json`,
 folder. The UNSAT answers are not certified yet: certification is planned in
 [CERT-PLAN.md](CERT-PLAN.md).
 
+*Post-hoc, added 2026-12-02 (not pre-registered):* with explicit decoders for every
+open output shape, the sandwich bound closes 4 of the 22 open shapes (3 of them new),
+reduces 10 more to the single question "does counting 6 bits need 14 gates?", and
+leaves 8 for the SAT solver. See [THEORY-OPEN22.md](THEORY-OPEN22.md) and
+`results/open22-sandwich/open22.json`.
+
 ## The question
 
 SUM_n takes n bits and outputs their sum in binary. Every symmetric Boolean
@@ -301,3 +307,17 @@ v0.1.0 snapshot. If all 17 are decided, the 6-wire one-column barrier depends on
 size(SUM_6) alone. Five predictions were frozen before it ran:
 [SEARCH1B.md](SEARCH1B.md). Code: `job_open.py`, `test_open.py`. Queued as job
 `sum-open-shapes-v1`.
+
+## Decoders for every open shape (added 2026-12-02, post-hoc, before search 1b returned)
+
+[THEORY-OPEN22.md](THEORY-OPEN22.md) gives an explicit decoder for each of the 22
+open shapes, including outputs with two groups at weight 0 or a group at weight 2,
+which THEORY-BLOCKS.md did not cover. Because the count is at most 6, a weight-2 bit
+and a carry into weight 2 are never both 1, so several decoders need only an OR or no
+gate at all. Result: P x6 -> P@0+P@1+P@1+P@2, P x6 -> P@0+D@1+P@2 and
+P x6 -> P@0+P@1+D@2 are closed (they need only size(SUM_6) >= 12); 10 shapes close
+if size(SUM_6) >= 14, and each of them could be profitable only with exactly s_max
+gates; 8 shapes, all with a pair or two plain bits at weight 0 in their outputs, are
+left to search 1b. Code: `open22_sandwich.py`, `test_open22_sandwich.py` (stdlib;
+each decoder is checked on every output pattern a correct block can produce).
+Search 1b's frozen predictions are unchanged.
