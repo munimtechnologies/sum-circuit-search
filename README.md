@@ -260,3 +260,18 @@ is a 5-input SAT question instead of a 6-input one. The note also gives a
 duality between F(k, c) and F(k, 7 - k - c), a 9-gate circuit for F(4,1),
 two consistency checks for `sum6-lb-v1`, and six frozen predictions. Job
 `f51-direct-v1` (`job_f51.py`, `test_f51.py`) runs it with long time limits.
+
+## Certified answers (added 2026-12-02, before any result)
+
+Every lower bound here is a SAT solver saying UNSAT, so it rests on the solver
+and on the encoder. [CERT-PLAN.md](CERT-PLAN.md) sets up the checks that a
+claim like "counting 6 bits needs 14 gates" would need. CaDiCaL writes an LRAT
+proof for every UNSAT answer, and cake_lpr, a proof checker that is itself
+formally verified, checks it. Every instance is also encoded twice, by
+`stagecore.py` and by the separately written `enc2.py`. The smallest cases are
+decided a third time by exhaustive search (`brute.py`), with no solver at all.
+Job `circuit-cert-v1` (`job_cert.py`, `test_cert.py`) runs this on the known
+small sizes (SUM_2 to SUM_5, the full adder) and on one open value, the size of
+F(4,1) (7, 8 or 9 so far). It also writes the F(5,1) at 11 gates question as a
+standalone DIMACS file anyone can attack. Seven predictions were frozen before
+it ran.
