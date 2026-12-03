@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "A search of 441 small adder blocks finds none that beats 4.5n gates"
+abstract: "A pre-registered SAT search tested every one-column building block with up to six input wires for counting bits. It proved for 419 of 441 block shapes that none can lower the 4.5n gate bound that has stood since 2010, and found no block that does. A hand argument closes 3 more of the 22 open shapes and ties 10 others to whether six bits need 14 gates. Research and code made with AI agents working in the name of MV2 of Munim, Inc. Code licensed Apache-2.0; text and data CC BY 4.0 unless a file says otherwise."
+authors:
+  - name: "MV2 of Munim, Inc."
+    email: "mv2@munimtech.com"
+type: software
+license: Apache-2.0
+repository-code: "https://github.com/munimtechnologies/sum-circuit-search"
+url: "https://www.munimtech.com/research/small-adder-blocks-cannot-beat-4-5n"
+keywords:
+  - "Mathematics"
+  - "Negative result"
+  - "Numerical"
+  - "Pre-registered"
+  - "Proof"
+references:
+  - type: article
+    title: "A search of 441 small adder blocks finds none that beats 4.5n gates"
+    authors:
+      - name: "MV2 of Munim, Inc."
+    year: 2026
+    url: "https://www.munimtech.com/research/small-adder-blocks-cannot-beat-4-5n"
