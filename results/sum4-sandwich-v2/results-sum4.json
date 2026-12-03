@@ -1,0 +1,527 @@
+{
+ "runs": [
+  {
+   "kind": "sum2",
+   "s": 0,
+   "seconds": 0.2,
+   "sat": false,
+   "solver": "cadical195",
+   "vars": 16,
+   "clauses": 68,
+   "status": "unsat"
+  },
+  {
+   "kind": "sum2",
+   "s": 1,
+   "seconds": 0.2,
+   "sat": false,
+   "solver": "cadical195",
+   "vars": 37,
+   "clauses": 161,
+   "status": "unsat"
+  },
+  {
+   "kind": "sum2",
+   "s": 2,
+   "seconds": 0.2,
+   "sat": true,
+   "solver": "cadical195",
+   "vars": 60,
+   "clauses": 279,
+   "verified": true,
+   "status": "sat_verified"
+  },
+  {
+   "kind": "sum3",
+   "s": 0,
+   "seconds": 0.2,
+   "sat": false,
+   "solver": "cadical195",
+   "vars": 26,
+   "clauses": 166,
+   "status": "unsat"
+  },
+  {
+   "kind": "sum3",
+   "s": 1,
+   "seconds": 0.2,
+   "sat": false,
+   "solver": "cadical195",
+   "vars": 61,
+   "clauses": 360,
+   "status": "unsat"
+  },
+  {
+   "kind": "sum3",
+   "s": 2,
+   "seconds": 0.2,
+   "sat": false,
+   "solver": "cadical195",
+   "vars": 98,
+   "clauses": 598,
+   "status": "unsat"
+  },
+  {
+   "kind": "sum3",
+   "s": 3,
+   "seconds": 0.2,
+   "sat": false,
+   "solver": "cadical195",
+   "vars": 137,
+   "clauses": 883,
+   "status": "unsat"
+  },
+  {
+   "kind": "sum3",
+   "s": 4,
+   "seconds": 0.2,
+   "sat": false,
+   "solver": "cadical195",
+   "vars": 178,
+   "clauses": 1218,
+   "status": "unsat"
+  },
+  {
+   "kind": "sum3",
+   "s": 5,
+   "seconds": 0.2,
+   "sat": true,
+   "solver": "cadical195",
+   "vars": 221,
+   "clauses": 1606,
+   "verified": true,
+   "status": "sat_verified"
+  },
+  {
+   "kind": "sum4",
+   "s": 9,
+   "seconds": 0.3,
+   "sat": true,
+   "solver": "cadical195",
+   "vars": 696,
+   "clauses": 8032,
+   "verified": true,
+   "status": "sat_verified"
+  },
+  {
+   "kind": "sum4",
+   "s": 0,
+   "seconds": 0.2,
+   "sat": false,
+   "solver": "cadical195",
+   "vars": 66,
+   "clauses": 625,
+   "status": "unsat"
+  },
+  {
+   "kind": "sum4",
+   "s": 1,
+   "seconds": 0.2,
+   "sat": false,
+   "solver": "cadical195",
+   "vars": 128,
+   "clauses": 1100,
+   "status": "unsat"
+  },
+  {
+   "kind": "sum4",
+   "s": 2,
+   "seconds": 0.2,
+   "sat": false,
+   "solver": "cadical195",
+   "vars": 192,
+   "clauses": 1655,
+   "status": "unsat"
+  },
+  {
+   "kind": "sum4",
+   "s": 3,
+   "seconds": 0.2,
+   "sat": false,
+   "solver": "cadical195",
+   "vars": 258,
+   "clauses": 2293,
+   "status": "unsat"
+  },
+  {
+   "kind": "sum4",
+   "s": 4,
+   "seconds": 0.2,
+   "sat": false,
+   "solver": "cadical195",
+   "vars": 326,
+   "clauses": 3017,
+   "status": "unsat"
+  },
+  {
+   "kind": "sum4",
+   "s": 5,
+   "seconds": 0.2,
+   "sat": false,
+   "solver": "cadical195",
+   "vars": 396,
+   "clauses": 3830,
+   "status": "unsat"
+  },
+  {
+   "kind": "sum4",
+   "s": 6,
+   "seconds": 0.5,
+   "sat": false,
+   "solver": "cadical195",
+   "vars": 468,
+   "clauses": 4735,
+   "status": "unsat"
+  },
+  {
+   "kind": "sum4",
+   "s": 7,
+   "seconds": 4.7,
+   "sat": false,
+   "solver": "cadical195",
+   "vars": 542,
+   "clauses": 5735,
+   "status": "unsat"
+  },
+  {
+   "kind": "sum4",
+   "s": 8,
+   "seconds": 197.1,
+   "sat": false,
+   "solver": "cadical195",
+   "vars": 618,
+   "clauses": 6833,
+   "status": "unsat"
+  },
+  {
+   "kind": "f2",
+   "s": 16,
+   "status": "timeout",
+   "seconds": 900.1
+  },
+  {
+   "kind": "f2",
+   "s": 0,
+   "seconds": 0.4,
+   "sat": false,
+   "solver": "cadical195",
+   "vars": 288,
+   "clauses": 4632,
+   "status": "unsat"
+  },
+  {
+   "kind": "f2",
+   "s": 1,
+   "seconds": 0.3,
+   "sat": false,
+   "solver": "cadical195",
+   "vars": 499,
+   "clauses": 6957,
+   "status": "unsat"
+  },
+  {
+   "kind": "f2",
+   "s": 2,
+   "seconds": 0.5,
+   "sat": false,
+   "solver": "cadical195",
+   "vars": 712,
+   "clauses": 9561,
+   "status": "unsat"
+  },
+  {
+   "kind": "f2",
+   "s": 3,
+   "seconds": 0.5,
+   "sat": false,
+   "solver": "cadical195",
+   "vars": 927,
+   "clauses": 12447,
+   "status": "unsat"
+  },
+  {
+   "kind": "f2",
+   "s": 4,
+   "seconds": 0.5,
+   "sat": false,
+   "solver": "cadical195",
+   "vars": 1144,
+   "clauses": 15618,
+   "status": "unsat"
+  },
+  {
+   "kind": "f2",
+   "s": 5,
+   "seconds": 0.6,
+   "sat": false,
+   "solver": "cadical195",
+   "vars": 1363,
+   "clauses": 19077,
+   "status": "unsat"
+  },
+  {
+   "kind": "f2",
+   "s": 6,
+   "seconds": 0.8,
+   "sat": false,
+   "solver": "cadical195",
+   "vars": 1584,
+   "clauses": 22827,
+   "status": "unsat"
+  },
+  {
+   "kind": "f2",
+   "s": 7,
+   "seconds": 3.4,
+   "sat": false,
+   "solver": "cadical195",
+   "vars": 1807,
+   "clauses": 26871,
+   "status": "unsat"
+  },
+  {
+   "kind": "f2",
+   "s": 8,
+   "seconds": 13.6,
+   "sat": false,
+   "solver": "cadical195",
+   "vars": 2032,
+   "clauses": 31212,
+   "status": "unsat"
+  },
+  {
+   "kind": "f2",
+   "s": 9,
+   "seconds": 295.8,
+   "sat": false,
+   "solver": "cadical195",
+   "vars": 2259,
+   "clauses": 35853,
+   "status": "unsat"
+  },
+  {
+   "kind": "f2",
+   "s": 10,
+   "status": "timeout",
+   "seconds": 1334.9
+  }
+ ],
+ "circuits": {
+  "sum2@2": {
+   "n": 2,
+   "gates": [
+    [
+     0,
+     1,
+     [
+      0,
+      1,
+      1,
+      0
+     ]
+    ],
+    [
+     0,
+     1,
+     [
+      0,
+      0,
+      0,
+      1
+     ]
+    ]
+   ],
+   "outs": [
+    [
+     2,
+     0
+    ],
+    [
+     3,
+     0
+    ]
+   ]
+  },
+  "sum3@5": {
+   "n": 3,
+   "gates": [
+    [
+     0,
+     2,
+     [
+      0,
+      0,
+      0,
+      1
+     ]
+    ],
+    [
+     0,
+     2,
+     [
+      0,
+      1,
+      1,
+      0
+     ]
+    ],
+    [
+     1,
+     4,
+     [
+      0,
+      1,
+      1,
+      0
+     ]
+    ],
+    [
+     1,
+     4,
+     [
+      0,
+      0,
+      0,
+      1
+     ]
+    ],
+    [
+     3,
+     6,
+     [
+      0,
+      1,
+      1,
+      0
+     ]
+    ]
+   ],
+   "outs": [
+    [
+     5,
+     0
+    ],
+    [
+     7,
+     0
+    ]
+   ]
+  },
+  "sum4@9": {
+   "n": 4,
+   "gates": [
+    [
+     1,
+     2,
+     [
+      0,
+      1,
+      1,
+      0
+     ]
+    ],
+    [
+     3,
+     4,
+     [
+      0,
+      1,
+      1,
+      0
+     ]
+    ],
+    [
+     0,
+     4,
+     [
+      0,
+      1,
+      1,
+      0
+     ]
+    ],
+    [
+     2,
+     4,
+     [
+      0,
+      0,
+      1,
+      0
+     ]
+    ],
+    [
+     5,
+     6,
+     [
+      0,
+      0,
+      1,
+      0
+     ]
+    ],
+    [
+     3,
+     7,
+     [
+      0,
+      1,
+      1,
+      0
+     ]
+    ],
+    [
+     8,
+     9,
+     [
+      0,
+      1,
+      1,
+      0
+     ]
+    ],
+    [
+     7,
+     10,
+     [
+      0,
+      0,
+      1,
+      0
+     ]
+    ],
+    [
+     0,
+     5,
+     [
+      0,
+      1,
+      1,
+      0
+     ]
+    ]
+   ],
+   "outs": [
+    [
+     12,
+     0
+    ],
+    [
+     10,
+     0
+    ],
+    [
+     11,
+     0
+    ]
+   ]
+  }
+ },
+ "checks_ok": true,
+ "sum4_no_circuit_up_to": 8,
+ "sum4_has_9": true,
+ "sum4_certified_9": true,
+ "f2_has_16": false,
+ "f2_no_circuit_up_to": 9,
+ "f2_smallest_found": null
+}

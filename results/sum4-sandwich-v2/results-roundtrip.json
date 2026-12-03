@@ -1,0 +1,256 @@
+{
+ "sum4_size_assumed": 9,
+ "classes": {
+  "J0": {
+   "pack": 2,
+   "dec": 2,
+   "rt": 4,
+   "tables": 8
+  },
+  "A1": {
+   "pack": 0,
+   "dec": 2,
+   "rt": 2,
+   "tables": 4
+  },
+  "A0": {
+   "pack": 2,
+   "dec": 2,
+   "rt": 4,
+   "tables": 4
+  },
+  "J1": {
+   "pack": 1,
+   "dec": 1,
+   "rt": 2,
+   "tables": 8
+  },
+  "J2": {
+   "pack": 2,
+   "dec": 1,
+   "rt": 3,
+   "tables": 8
+  },
+  "U0": {
+   "pack": 2,
+   "dec": 0,
+   "rt": 2,
+   "tables": 8
+  },
+  "U1": {
+   "pack": 2,
+   "dec": 1,
+   "rt": 3,
+   "tables": 8
+  },
+  "A2": {
+   "pack": 2,
+   "dec": 2,
+   "rt": 4,
+   "tables": 4
+  },
+  "U2": {
+   "pack": 2,
+   "dec": 1,
+   "rt": 3,
+   "tables": 8
+  }
+ },
+ "labels": [
+  "A0",
+  "A1",
+  "A2",
+  "J0",
+  "J1",
+  "J2",
+  "U0",
+  "U1",
+  "U2"
+ ],
+ "lb_matrix": [
+  [
+   5,
+   5,
+   5,
+   5,
+   6,
+   6,
+   7,
+   6,
+   6
+  ],
+  [
+   7,
+   7,
+   7,
+   7,
+   8,
+   8,
+   9,
+   8,
+   8
+  ],
+  [
+   5,
+   5,
+   5,
+   5,
+   6,
+   6,
+   7,
+   6,
+   6
+  ],
+  [
+   5,
+   5,
+   5,
+   5,
+   6,
+   6,
+   7,
+   6,
+   6
+  ],
+  [
+   6,
+   6,
+   6,
+   6,
+   7,
+   7,
+   8,
+   7,
+   7
+  ],
+  [
+   5,
+   5,
+   5,
+   5,
+   6,
+   6,
+   7,
+   6,
+   6
+  ],
+  [
+   5,
+   5,
+   5,
+   5,
+   6,
+   6,
+   7,
+   6,
+   6
+  ],
+  [
+   5,
+   5,
+   5,
+   5,
+   6,
+   6,
+   7,
+   6,
+   6
+  ],
+  [
+   5,
+   5,
+   5,
+   5,
+   6,
+   6,
+   7,
+   6,
+   6
+  ]
+ ],
+ "min_mean_cycles": {
+  "all_2wire_classes": "5",
+  "classes_rt_le_3": "6",
+  "classes_rt_2": "7"
+ },
+ "round_trip_2_classes": [
+  "A1",
+  "J1",
+  "U0"
+ ],
+ "sandwiches": [
+  {
+   "cin": "A1",
+   "cout": "A1",
+   "computes_sum4": true,
+   "gates": 9
+  },
+  {
+   "cin": "A1",
+   "cout": "J1",
+   "computes_sum4": true,
+   "gates": 9
+  },
+  {
+   "cin": "A1",
+   "cout": "U0",
+   "computes_sum4": true,
+   "gates": 9
+  },
+  {
+   "cin": "J1",
+   "cout": "A1",
+   "computes_sum4": true,
+   "gates": 9
+  },
+  {
+   "cin": "J1",
+   "cout": "J1",
+   "computes_sum4": true,
+   "gates": 9
+  },
+  {
+   "cin": "J1",
+   "cout": "U0",
+   "computes_sum4": true,
+   "gates": 9
+  },
+  {
+   "cin": "U0",
+   "cout": "A1",
+   "computes_sum4": true,
+   "gates": 9
+  },
+  {
+   "cin": "U0",
+   "cout": "J1",
+   "computes_sum4": true,
+   "gates": 9
+  },
+  {
+   "cin": "U0",
+   "cout": "U0",
+   "computes_sum4": true,
+   "gates": 9
+  }
+ ],
+ "chains": {
+  "1": {
+   "chains": 3,
+   "meet_bound_exactly": 3
+  },
+  "2": {
+   "chains": 9,
+   "meet_bound_exactly": 9
+  },
+  "3": {
+   "chains": 27,
+   "meet_bound_exactly": 27
+  },
+  "4": {
+   "chains": 81,
+   "meet_bound_exactly": 81
+  }
+ },
+ "all_ok": true
+}

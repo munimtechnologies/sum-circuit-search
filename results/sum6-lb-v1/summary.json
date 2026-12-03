@@ -1,0 +1,64 @@
+{
+ "contract": "mv2-compete-result-v1",
+ "name": "sum6-lb-v1",
+ "id": "028da1fb4b17",
+ "field": "research",
+ "run": "20261124T073920Z-research",
+ "kind": "compete",
+ "status": "ok",
+ "reason": "",
+ "host": "tango",
+ "image": "python:3.12",
+ "started_at": "2026-12-03T06:21:46.591209+00:00",
+ "finished_at": "2026-12-03T12:00:17.796884+00:00",
+ "duration_seconds": 20311,
+ "limits": {
+  "cpu": 1.0,
+  "memory_gb": 1.0,
+  "timeout_minutes": 440.0
+ },
+ "peak_memory_gb": 0.2,
+ "network": {
+  "setup": true,
+  "run": true
+ },
+ "steps": [
+  {
+   "step": "setup-01-pip",
+   "cmd": "pip install python-sat",
+   "exit": 0,
+   "seconds": 4
+  },
+  {
+   "step": "setup-02-python",
+   "cmd": "python -c \"import urllib.request as u; u.urlretrieve('https://raw.githubusercontent.com/munimtechnologies/sum-circuit-search/main/stagecore.py', 'stagecore.py')\"",
+   "exit": 0,
+   "seconds": 0
+  },
+  {
+   "step": "run-01-python",
+   "cmd": "python -m unittest -v test_sum6rules",
+   "exit": 0,
+   "seconds": 1
+  },
+  {
+   "step": "run-02-python",
+   "cmd": "python job_sum6lb.py --out-dir /out",
+   "exit": 0,
+   "seconds": 19917
+  }
+ ],
+ "out_files": [
+  "results-sum6lb.json"
+ ],
+ "out_files_total": 1,
+ "out_skipped": [],
+ "upload_skipped": [],
+ "summary_tail": "[run-02-python stdout] t\", \"limit\": 600, \"seconds\": 164.9, \"sat\": false, \"solver\": \"cadical195\", \"vars\": 618, \"clauses\": 6825, \"rule_clauses\": 0, \"status\": \"unsat\"}\n{\"kind\": \"f42\", \"s\": 9, \"mode\": \"atmost\", \"limit\": 600, \"seconds\": 1.2, \"sat\": true, \"solver\": \"cadical195\", \"vars\": 696, \"clauses\": 8023, \"rule_clauses\": 0, \"verified\": true, \"status\": \"sat_verified\"}\n{\"kind\": \"sum5\", \"s\": 10, \"mode\": \"atmost\", \"status\": \"timeout\", \"limit\": 3600, \"seconds\": 3600.0}\n{\"kind\": \"f51\", \"s\": 10, \"mode\": \"atmost\", \"status\": \"timeout\", \"limit\": 3600, \"seconds\": 3600.1}\n{\"kind\": \"f51\", \"s\": 11, \"mode\": \"atmost\", \"status\": \"timeout\", \"limit\": 600, \"seconds\": 600.1}\n{\"kind\": \"sum5\", \"s\": 11, \"mode\": \"pruned0\", \"limit\": 1200, \"seconds\": 94.7, \"sat\": true, \"solver\": \"cadical195\", \"vars\": 1459, \"clauses\": 37693, \"rule_clauses\": 16832, \"verified\": true, \"status\": \"sat_verified\"}\n{\"kind\": \"sum5\", \"s\": 11, \"mode\": \"pruned01\", \"limit\": 1200, \"seconds\": 6.9, \"sat\": true, \"solver\": \"cadical195\", \"vars\": 1459, \"clauses\": 55953, \"rule_clauses\": 35092, \"verified\": true, \"status\": \"sat_verified\"}\n{\"kind\": \"sum6\", \"s\": 13, \"mode\": \"pruned0\", \"status\": \"timeout\", \"limit\": 10800, \"seconds\": 10800.1}\nCHECK5_OK\nVERDICT UNDECIDED_TIMEOUT\n",
+ "paths": {
+  "workdir": "/work (copy of E:\\MV2-Pursuit\\work\\20261124T073920Z-research\\compete\\sum6-lb)",
+  "out": "/out -> out/",
+  "data": "/data (docker volume mv2c-data-mcq-mmlu-pro-model-length-strata, kept for later jobs)"
+ },
+ "note": ""
+}

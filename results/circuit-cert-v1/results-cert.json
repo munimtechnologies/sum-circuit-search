@@ -1,0 +1,1594 @@
+{
+ "cadical_tag": "rel-2.1.3",
+ "cake_commit": "033aad53d1733bd4b8ca41cf6f1b5fb5d84f8de2",
+ "tools": {
+  "cadical_clone": [
+   0,
+   "Cloning into '/data/tools/cadical-rel-2.1.3'...\nNote: switching to 'f13d74439a5b5c963ac5b02d05ce93a8098018b8'.\n\nYou are in 'detached HEAD' state. You can look around, make experimental\nchanges and commit them, and you can discard any commits you make in this\nstate without impacting any branches by switching back to a branch.\n\nIf you want to create a new branch to retain commits you create, you may\ndo so (now or later) by using -c with the switch command. Example:\n\n  git switch -c <new-branch-name>\n\nOr undo this operation with:\n\n  git switch -\n\nTurn off this advice by setting config variable advice.detachedHead to false\n\n"
+  ],
+  "cadical_build": [
+   0,
+   "-O3 -DNDEBUG -I../build -I../src -c ../src/reduce.cpp\ng++ -Wall -Wextra -O3 -DNDEBUG -I../build -I../src -c ../src/rephase.cpp\ng++ -Wall -Wextra -O3 -DNDEBUG -I../build -I../src -c ../src/report.cpp\ng++ -Wall -Wextra -O3 -DNDEBUG -I../build -I../src -c ../src/resources.cpp\ng++ -Wall -Wextra -O3 -DNDEBUG -I../build -I../src -c ../src/restart.cpp\ng++ -Wall -Wextra -O3 -DNDEBUG -I../build -I../src -c ../src/restore.cpp\ng++ -Wall -Wextra -O3 -DNDEBUG -I../build -I../src -c ../src/score.cpp\ng++ -Wall -Wextra -O3 -DNDEBUG -I../build -I../src -c ../src/shrink.cpp\ng++ -Wall -Wextra -O3 -DNDEBUG -I../build -I../src -c ../src/signal.cpp\ng++ -Wall -Wextra -O3 -DNDEBUG -I../build -I../src -c ../src/solution.cpp\ng++ -Wall -Wextra -O3 -DNDEBUG -I../build -I../src -c ../src/solver.cpp\ng++ -Wall -Wextra -O3 -DNDEBUG -I../build -I../src -c ../src/stats.cpp\ng++ -Wall -Wextra -O3 -DNDEBUG -I../build -I../src -c ../src/subsume.cpp\ng++ -Wall -Wextra -O3 -DNDEBUG -I../build -I../src -c ../src/terminal.cpp\ng++ -Wall -Wextra -O3 -DNDEBUG -I../build -I../src -c ../src/ternary.cpp\ng++ -Wall -Wextra -O3 -DNDEBUG -I../build -I../src -c ../src/transred.cpp\ng++ -Wall -Wextra -O3 -DNDEBUG -I../build -I../src -c ../src/util.cpp\ng++ -Wall -Wextra -O3 -DNDEBUG -I../build -I../src -c ../src/var.cpp\ng++ -Wall -Wextra -O3 -DNDEBUG -I../build -I../src -c ../src/veripbtracer.cpp\n../scripts/make-build-header.sh > build.hpp\ng++ -Wall -Wextra -O3 -DNDEBUG -I../build -I../src -c ../src/version.cpp\ng++ -Wall -Wextra -O3 -DNDEBUG -I../build -I../src -c ../src/vivify.cpp\ng++ -Wall -Wextra -O3 -DNDEBUG -I../build -I../src -c ../src/walk.cpp\ng++ -Wall -Wextra -O3 -DNDEBUG -I../build -I../src -c ../src/watch.cpp\ng++ -Wall -Wextra -O3 -DNDEBUG -I../build -I../src -c ../contrib/craigtracer.cpp\nar rc libcadical.a analyze.o arena.o assume.o averages.o backtrack.o backward.o bins.o block.o ccadical.o checker.o clause.o collect.o compact.o condition.o config.o constrain.o contract.o cover.o decide.o decompose.o deduplicate.o drattracer.o elim.o ema.o extend.o external.o external_propagate.o file.o flags.o flip.o format.o frattracer.o gates.o idruptracer.o instantiate.o internal.o ipasir.o lidruptracer.o limit.o logging.o lookahead.o lratbuilder.o lratchecker.o lrattracer.o lucky.o message.o minimize.o occs.o options.o parse.o phases.o probe.o profile.o proof.o propagate.o queue.o random.o reap.o reduce.o rephase.o report.o resources.o restart.o restore.o score.o shrink.o signal.o solution.o solver.o stats.o subsume.o terminal.o ternary.o transred.o util.o var.o veripbtracer.o version.o vivify.o walk.o watch.o craigtracer.o\ng++ -Wall -Wextra -O3 -DNDEBUG -I../build -I../src -c ../src/cadical.cpp\ng++ -Wall -Wextra -O3 -DNDEBUG -I../build -I../src -o cadical cadical.o -L. -lcadical \ng++ -Wall -Wextra -O3 -DNDEBUG -I../build -I../src -c ../src/mobical.cpp\ng++ -Wall -Wextra -O3 -DNDEBUG -I../build -I../src -o mobical mobical.o -L. -lcadical\nmake[1]: Leaving directory '/data/tools/cadical-rel-2.1.3/build'\n"
+  ],
+  "cadical_version": [
+   0,
+   "2.1.3\n"
+  ],
+  "cake_clone": [
+   0,
+   "Cloning into '/data/tools/cake_lpr-033aad5'...\n"
+  ],
+  "cake_checkout": [
+   0,
+   "Note: switching to '033aad53d1733bd4b8ca41cf6f1b5fb5d84f8de2'.\n\nYou are in 'detached HEAD' state. You can look around, make experimental\nchanges and commit them, and you can discard any commits you make in this\nstate without impacting any branches by switching back to a branch.\n\nIf you want to create a new branch to retain commits you create, you may\ndo so (now or later) by using -c with the switch command. Example:\n\n  git switch -c <new-branch-name>\n\nOr undo this operation with:\n\n  git switch -\n\nTurn off this advice by setting config variable advice.detachedHead to false\n\nHEAD is now at 033aad5 last cake_lpr update (before overhaul)\n"
+  ],
+  "cake_sha256_check": [
+   0,
+   "Makefile: OK\nbasis_ffi.c: OK\ncake_lpr.S: OK\ncake_lpr_arm8.S: OK\n"
+  ],
+  "cake_build": [
+   0,
+   "cc -O2 basis_ffi.c cake_lpr.S -o cake_lpr\n"
+  ],
+  "cake_head": [
+   0,
+   "033aad53d1733bd4b8ca41cf6f1b5fb5d84f8de2\n"
+  ]
+ },
+ "records": [
+  {
+   "kind": "sum2",
+   "s": 1,
+   "expect": "unsat",
+   "encoder": "stagecore",
+   "vars": 37,
+   "clauses": 160,
+   "cnf_sha256": "d19d657cd5881616bfb5bbd44cdcf2de39f633976be184b32058ac6d0b89ce5f",
+   "limit": 1200,
+   "solver_status": "unsat",
+   "returncode": 20,
+   "solve_seconds": 0.5,
+   "proof_bytes": 243,
+   "log_tail": "",
+   "binary_proof": true,
+   "proof_sha256": "c782257594d0accc2a0e0297b6e2c3159c67ad47e86340b2131e5688c063c733",
+   "check": "verified",
+   "check_returncode": 0,
+   "check_seconds": 0.0,
+   "check_stdout_tail": "s VERIFIED UNSAT\n",
+   "check_stderr_tail": "",
+   "status": "unsat_certified"
+  },
+  {
+   "kind": "sum2",
+   "s": 1,
+   "expect": "unsat",
+   "encoder": "enc2",
+   "vars": 33,
+   "clauses": 181,
+   "cnf_sha256": "b1e96874d695540a9eead220f02ded97daac52a4c71fbd3356c1c49cdd43a243",
+   "limit": 1200,
+   "solver_status": "unsat",
+   "returncode": 20,
+   "solve_seconds": 0.5,
+   "proof_bytes": 294,
+   "log_tail": "",
+   "binary_proof": true,
+   "proof_sha256": "5d90d83888b9cc6885ab3f9f3fff76dc71b9afca5271b9e430b76b5fabfac86c",
+   "check": "verified",
+   "check_returncode": 0,
+   "check_seconds": 0.0,
+   "check_stdout_tail": "s VERIFIED UNSAT\n",
+   "check_stderr_tail": "",
+   "status": "unsat_certified"
+  },
+  {
+   "kind": "sum2",
+   "s": 2,
+   "expect": "sat",
+   "encoder": "stagecore",
+   "vars": 60,
+   "clauses": 277,
+   "cnf_sha256": "7ee6010591a2142745c709bdd2b241bc4cbcec236ec40ec9824cefa395019962",
+   "limit": 1200,
+   "solver_status": "sat",
+   "returncode": 10,
+   "solve_seconds": 0.5,
+   "proof_bytes": 712,
+   "log_tail": "",
+   "binary_proof": true,
+   "circuit": {
+    "n": 2,
+    "gates": [
+     [
+      0,
+      1,
+      [
+       0,
+       1,
+       1,
+       0
+      ]
+     ],
+     [
+      0,
+      1,
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    ],
+    "outs": [
+     [
+      2,
+      0
+     ],
+     [
+      3,
+      0
+     ]
+    ]
+   },
+   "status": "sat_verified"
+  },
+  {
+   "kind": "sum2",
+   "s": 2,
+   "expect": "sat",
+   "encoder": "enc2",
+   "vars": 56,
+   "clauses": 453,
+   "cnf_sha256": "1130234202b856c88d2b59044673259280cbb19cea423c7dc7bdfaf417752378",
+   "limit": 1200,
+   "solver_status": "sat",
+   "returncode": 10,
+   "solve_seconds": 0.5,
+   "proof_bytes": 219,
+   "log_tail": "",
+   "binary_proof": true,
+   "circuit": {
+    "n": 2,
+    "gates": [
+     [
+      0,
+      1,
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ],
+     [
+      0,
+      1,
+      [
+       0,
+       1,
+       1,
+       0
+      ]
+     ]
+    ],
+    "outs": [
+     [
+      3,
+      0
+     ],
+     [
+      2,
+      0
+     ]
+    ]
+   },
+   "status": "sat_verified"
+  },
+  {
+   "kind": "sum3",
+   "s": 4,
+   "expect": "unsat",
+   "encoder": "stagecore",
+   "vars": 178,
+   "clauses": 1214,
+   "cnf_sha256": "012465bdbd4820add60895a898bb95c3df208e72b213354fee0354608b2e1f7f",
+   "limit": 1200,
+   "solver_status": "unsat",
+   "returncode": 20,
+   "solve_seconds": 0.5,
+   "proof_bytes": 43580,
+   "log_tail": "",
+   "binary_proof": true,
+   "proof_sha256": "41c8fa7798b884600febae661cda277fdcde8130ca99a527d5467d0c6f3bbd4b",
+   "check": "verified",
+   "check_returncode": 0,
+   "check_seconds": 0.0,
+   "check_stdout_tail": "s VERIFIED UNSAT\n",
+   "check_stderr_tail": "",
+   "status": "unsat_certified"
+  },
+  {
+   "kind": "sum3",
+   "s": 4,
+   "expect": "unsat",
+   "encoder": "enc2",
+   "vars": 250,
+   "clauses": 7754,
+   "cnf_sha256": "200d2abf5976447c0266197a1852a443beede9d0dfcc89b237822b744117f27b",
+   "limit": 1200,
+   "solver_status": "unsat",
+   "returncode": 20,
+   "solve_seconds": 0.5,
+   "proof_bytes": 61094,
+   "log_tail": "",
+   "binary_proof": true,
+   "proof_sha256": "6ac92d9d198786a3c2ccc021beb3a7eb2d5b9f7a4dd4a861355191b15ac23eaf",
+   "check": "verified",
+   "check_returncode": 0,
+   "check_seconds": 0.0,
+   "check_stdout_tail": "s VERIFIED UNSAT\n",
+   "check_stderr_tail": "",
+   "status": "unsat_certified"
+  },
+  {
+   "kind": "sum3",
+   "s": 5,
+   "expect": "sat",
+   "encoder": "stagecore",
+   "vars": 221,
+   "clauses": 1601,
+   "cnf_sha256": "459a7931813205486f653b0e319e8f9bb6c046a0bb6245e33b54829939287d28",
+   "limit": 1200,
+   "solver_status": "sat",
+   "returncode": 10,
+   "solve_seconds": 0.5,
+   "proof_bytes": 21224,
+   "log_tail": "",
+   "binary_proof": true,
+   "circuit": {
+    "n": 3,
+    "gates": [
+     [
+      1,
+      2,
+      [
+       0,
+       1,
+       1,
+       0
+      ]
+     ],
+     [
+      0,
+      3,
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ],
+     [
+      0,
+      3,
+      [
+       0,
+       1,
+       1,
+       0
+      ]
+     ],
+     [
+      2,
+      3,
+      [
+       0,
+       0,
+       1,
+       0
+      ]
+     ],
+     [
+      4,
+      6,
+      [
+       0,
+       1,
+       1,
+       1
+      ]
+     ]
+    ],
+    "outs": [
+     [
+      5,
+      0
+     ],
+     [
+      7,
+      0
+     ]
+    ]
+   },
+   "status": "sat_verified"
+  },
+  {
+   "kind": "sum3",
+   "s": 5,
+   "expect": "sat",
+   "encoder": "enc2",
+   "vars": 367,
+   "clauses": 15385,
+   "cnf_sha256": "2e9af33b6d3b06b1bd425d93e28a437490b5cc65be02f516c6a2b6e3ee7a395d",
+   "limit": 1200,
+   "solver_status": "sat",
+   "returncode": 10,
+   "solve_seconds": 0.5,
+   "proof_bytes": 6275,
+   "log_tail": "",
+   "binary_proof": true,
+   "circuit": {
+    "n": 3,
+    "gates": [
+     [
+      1,
+      2,
+      [
+       0,
+       1,
+       1,
+       0
+      ]
+     ],
+     [
+      0,
+      2,
+      [
+       0,
+       1,
+       1,
+       0
+      ]
+     ],
+     [
+      1,
+      4,
+      [
+       0,
+       1,
+       1,
+       0
+      ]
+     ],
+     [
+      3,
+      4,
+      [
+       0,
+       1,
+       1,
+       1
+      ]
+     ],
+     [
+      5,
+      6,
+      [
+       0,
+       1,
+       1,
+       0
+      ]
+     ]
+    ],
+    "outs": [
+     [
+      5,
+      0
+     ],
+     [
+      7,
+      0
+     ]
+    ]
+   },
+   "status": "sat_verified"
+  },
+  {
+   "kind": "f32",
+   "s": 4,
+   "expect": "unsat",
+   "encoder": "stagecore",
+   "vars": 195,
+   "clauses": 1467,
+   "cnf_sha256": "f5fcbc5b73daed53c46c993602aa64d3141f596593390609b7fed4ea148e094f",
+   "limit": 1200,
+   "solver_status": "unsat",
+   "returncode": 20,
+   "solve_seconds": 0.5,
+   "proof_bytes": 37902,
+   "log_tail": "",
+   "binary_proof": true,
+   "proof_sha256": "18cf9581b9d31fc4c455a724dd4616b630f4cc71c5fe0f333d60eb1cc009ace8",
+   "check": "verified",
+   "check_returncode": 0,
+   "check_seconds": 0.0,
+   "check_stdout_tail": "s VERIFIED UNSAT\n",
+   "check_stderr_tail": "",
+   "status": "unsat_certified"
+  },
+  {
+   "kind": "f32",
+   "s": 4,
+   "expect": "unsat",
+   "encoder": "enc2",
+   "vars": 274,
+   "clauses": 8099,
+   "cnf_sha256": "ce3c5d910d9dda767b6b2590a7c09fe696fe5f4053338310693f08353eb26c60",
+   "limit": 1200,
+   "solver_status": "unsat",
+   "returncode": 20,
+   "solve_seconds": 0.5,
+   "proof_bytes": 66007,
+   "log_tail": "",
+   "binary_proof": true,
+   "proof_sha256": "f373fd0756cf4fec385f7e860389e4b5af6f3af1a598a1366f1ccb5bcd8d649b",
+   "check": "verified",
+   "check_returncode": 0,
+   "check_seconds": 0.0,
+   "check_stdout_tail": "s VERIFIED UNSAT\n",
+   "check_stderr_tail": "",
+   "status": "unsat_certified"
+  },
+  {
+   "kind": "f32",
+   "s": 5,
+   "expect": "sat",
+   "encoder": "stagecore",
+   "vars": 239,
+   "clauses": 1894,
+   "cnf_sha256": "579960af5f4a679e9df5f88857303f48b29dd5e6cc59bf087bcea39e8439adf8",
+   "limit": 1200,
+   "solver_status": "sat",
+   "returncode": 10,
+   "solve_seconds": 0.5,
+   "proof_bytes": 67567,
+   "log_tail": "",
+   "binary_proof": true,
+   "circuit": {
+    "n": 3,
+    "gates": [
+     [
+      0,
+      1,
+      [
+       0,
+       1,
+       1,
+       1
+      ]
+     ],
+     [
+      0,
+      2,
+      [
+       0,
+       1,
+       1,
+       0
+      ]
+     ],
+     [
+      1,
+      4,
+      [
+       0,
+       1,
+       1,
+       0
+      ]
+     ],
+     [
+      2,
+      5,
+      [
+       0,
+       1,
+       0,
+       0
+      ]
+     ],
+     [
+      3,
+      6,
+      [
+       0,
+       0,
+       1,
+       0
+      ]
+     ]
+    ],
+    "outs": [
+     [
+      5,
+      0
+     ],
+     [
+      7,
+      1
+     ],
+     [
+      7,
+      0
+     ]
+    ]
+   },
+   "status": "sat_verified"
+  },
+  {
+   "kind": "f32",
+   "s": 5,
+   "expect": "sat",
+   "encoder": "enc2",
+   "vars": 393,
+   "clauses": 15795,
+   "cnf_sha256": "dbcbbb5e0885816831ef8c3bd3fd129c1de3bcbd3c81e28016fd70a0b7e81d7a",
+   "limit": 1200,
+   "solver_status": "sat",
+   "returncode": 10,
+   "solve_seconds": 0.5,
+   "proof_bytes": 7470,
+   "log_tail": "",
+   "binary_proof": true,
+   "circuit": {
+    "n": 3,
+    "gates": [
+     [
+      0,
+      1,
+      [
+       0,
+       1,
+       1,
+       0
+      ]
+     ],
+     [
+      2,
+      3,
+      [
+       0,
+       1,
+       1,
+       0
+      ]
+     ],
+     [
+      0,
+      4,
+      [
+       0,
+       0,
+       1,
+       0
+      ]
+     ],
+     [
+      1,
+      2,
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ],
+     [
+      5,
+      6,
+      [
+       0,
+       1,
+       1,
+       1
+      ]
+     ]
+    ],
+    "outs": [
+     [
+      4,
+      0
+     ],
+     [
+      7,
+      1
+     ],
+     [
+      7,
+      0
+     ]
+    ]
+   },
+   "status": "sat_verified"
+  },
+  {
+   "kind": "sum4",
+   "s": 8,
+   "expect": "unsat",
+   "encoder": "stagecore",
+   "vars": 618,
+   "clauses": 6825,
+   "cnf_sha256": "fcda240c169a19444e980a8fe074b6a58b286e335c80ec72a79b369e7c7d92f0",
+   "limit": 1200,
+   "solver_status": "unsat",
+   "returncode": 20,
+   "solve_seconds": 158.1,
+   "proof_bytes": 415240560,
+   "log_tail": "",
+   "binary_proof": true,
+   "proof_sha256": "f8214e1c42b62424e26b5611aca9da7f208e175bc19e04f7ee609b15ea7e9368",
+   "check": "verified",
+   "check_returncode": 0,
+   "check_seconds": 24.1,
+   "check_stdout_tail": "s VERIFIED UNSAT\n",
+   "check_stderr_tail": "",
+   "status": "unsat_certified"
+  },
+  {
+   "kind": "sum4",
+   "s": 8,
+   "expect": "unsat",
+   "encoder": "enc2",
+   "vars": 1334,
+   "clauses": 141404,
+   "cnf_sha256": "2eb2ac33d2e0fbf9a82696eaa096a413373c571117fd72805def8f959e519046",
+   "limit": 1200,
+   "solver_status": "proof_too_big",
+   "returncode": -9,
+   "solve_seconds": 624.3,
+   "proof_bytes": 3224174592,
+   "log_tail": ".53 125 23 132 60859 2805061 112765 88% 17 107721 1138 85%\nc - 510.62 119 23 133 60861 2815487 88953 88% 17 107721 1138 85%\nc W 520.62 119 23 133 60863 2850320 111699 88% 17 107721 1138 85%\nc - 522.39 122 23 134 60863 2856985 90369 88% 17 107721 1138 85%\nc - 532.60 129 27 135 60864 2898794 95264 88% 19 107721 1138 85%\nc I 540.46 129 26 135 60864 2926321 114040 88% 19 107721 1138 85%\nc - 544.17 124 25 136 60868 2940911 95433 88% 18 107721 1138 85%\nc p 552.84 124 35 136 60883 2975062 118265 88% 23 107721 1138 85%\nc - 555.21 125 34 137 60887 2983346 95713 88% 22 107721 1138 85%\nc B 560.98 125 31 137 60894 3003323 107664 89% 21 107721 1138 85%\nc - 567.16 123 31 138 60898 3026089 95905 88% 21 107721 1138 85%\nc - 577.71 123 30 139 60918 3069135 97748 88% 20 107721 1138 85%\nc W 581.72 123 29 139 60925 3081325 106423 88% 20 107721 1138 85%\nc - 589.84 129 27 140 60927 3112496 98592 88% 19 107721 1138 85%\nc p 601.10 129 25 140 60934 3150063 123688 88% 18 107721 1138 85%\nc - 602.91 129 25 141 60937 3156164 98531 88% 18 107721 1138 85%\nc O 604.16 129 25 141 60940 3160327 101242 88% 18 107721 1138 85%\nc - 613.14 124 26 142 60957 3200143 98700 87% 18 107721 1138 85%\nc \nc  seconds     reductions         redundant    irredundant\nc           MB       restarts             trail       variables\nc            level         conflicts          glue         remaining\nc \nc B 622.00 124 29 142 60968 3240328 126266 86% 19 107721 1138 85%\nc - 622.97 124 29 143 60971 3244429 99465 86% 19 107721 1138 85%\n",
+   "binary_proof": true,
+   "status": "proof_too_big"
+  },
+  {
+   "kind": "f41",
+   "s": 8,
+   "expect": "open",
+   "encoder": "stagecore",
+   "vars": 618,
+   "clauses": 6825,
+   "cnf_sha256": "6de690961f8ebef26c6605578f16750ff1d09baa572cebd61a431db14e051c8b",
+   "limit": 1200,
+   "solver_status": "unsat",
+   "returncode": 20,
+   "solve_seconds": 115.1,
+   "proof_bytes": 288527920,
+   "log_tail": "",
+   "binary_proof": true,
+   "proof_sha256": "6415f797456da40155890c63458fa6b90369539f0f94142649ef94f273debe91",
+   "check": "verified",
+   "check_returncode": 0,
+   "check_seconds": 17.6,
+   "check_stdout_tail": "s VERIFIED UNSAT\n",
+   "check_stderr_tail": "",
+   "status": "unsat_certified"
+  },
+  {
+   "kind": "f41",
+   "s": 8,
+   "expect": "open",
+   "encoder": "enc2",
+   "vars": 1334,
+   "clauses": 141404,
+   "cnf_sha256": "ff8ab76e7dc81650406f12f8c115a834c64dec8346006d9fe0c5f30b04c81c9b",
+   "limit": 1200,
+   "solver_status": "proof_too_big",
+   "returncode": -9,
+   "solve_seconds": 542.8,
+   "proof_bytes": 3221753856,
+   "log_tail": "s     reductions         redundant    irredundant\nc           MB       restarts             trail       variables\nc            level         conflicts          glue         remaining\nc \nc p 455.82 176 24 133 65864 2805067 100838 82% 18 107459 1132 85%\nc - 462.63 141 22 134 65866 2835552 96179 83% 17 107459 1132 85%\nc W 467.14 141 22 134 65866 2850305 104701 82% 17 107459 1132 85%\nc - 473.22 174 21 135 65867 2877319 97960 82% 16 107459 1132 85%\nc - 482.95 141 23 136 65867 2919394 97389 81% 17 107459 1132 85%\nc I 484.42 141 22 136 65867 2926308 101439 81% 17 107459 1132 85%\nc - 492.63 174 21 137 65883 2961778 98886 81% 16 107459 1132 85%\nc p 495.62 174 20 137 65890 2975067 106119 81% 15 107459 1132 85%\nc B 502.18 174 20 137 65898 3003372 122618 82% 15 107459 1132 85%\nc - 502.44 141 20 138 65898 3004471 100456 82% 16 107459 1132 85%\nc - 511.48 176 20 139 65915 3047473 101734 82% 16 107459 1132 85%\nc W 521.00 176 21 139 65929 3081373 121059 82% 16 107459 1132 85%\nc - 523.09 141 21 140 65929 3090789 97004 82% 16 107459 1132 85%\nc - 534.83 175 21 141 65933 3134410 99380 82% 16 107459 1132 85%\nc p 538.28 175 21 141 65942 3150069 107377 82% 16 107459 1132 85%\nc s 538.61 175 21 141 65942 3150069 105885 82% 16 107440 1132 85%\nc v 538.66 175 21 141 65942 3150069 105885 82% 16 107437 1132 85%\nc w 538.90 175 21 141 65942 3150069 105868 82% 16 107437 1132 85%\nc s 539.27 175 21 141 65942 3150069 105608 82% 16 107427 1132 85%\nc O 541.62 175 20 141 65945 3160374 111659 82% 16 107427 1132 85%\n",
+   "binary_proof": true,
+   "status": "proof_too_big"
+  },
+  {
+   "kind": "f42",
+   "s": 8,
+   "expect": "open",
+   "encoder": "stagecore",
+   "vars": 618,
+   "clauses": 6825,
+   "cnf_sha256": "e486f580716ca9cc2b35392332149b567ac3a275ee16485755c2ac825ba66aa6",
+   "limit": 1200,
+   "solver_status": "unsat",
+   "returncode": 20,
+   "solve_seconds": 78.5,
+   "proof_bytes": 225138676,
+   "log_tail": "",
+   "binary_proof": true,
+   "proof_sha256": "f8c8e52b4e5840846dce689c8bfae632866f785a1e4d2690ab3381f71b3b0a5a",
+   "check": "verified",
+   "check_returncode": 0,
+   "check_seconds": 13.4,
+   "check_stdout_tail": "s VERIFIED UNSAT\n",
+   "check_stderr_tail": "",
+   "status": "unsat_certified"
+  },
+  {
+   "kind": "f42",
+   "s": 8,
+   "expect": "open",
+   "encoder": "enc2",
+   "vars": 1334,
+   "clauses": 141404,
+   "cnf_sha256": "46fc8570c43ee82c10b344ca7d2a8f1bc821886e0ecdcea8c166bc29a50d84da",
+   "limit": 1200,
+   "solver_status": "unsat",
+   "returncode": 20,
+   "solve_seconds": 409.2,
+   "proof_bytes": 2238183796,
+   "log_tail": "",
+   "binary_proof": true,
+   "proof_sha256": "ba2df0c8579a94793d5288e3a1f8068d3b9077cd19b5f829f43f2b55aaee6723",
+   "check": "verified",
+   "check_returncode": 0,
+   "check_seconds": 197.7,
+   "check_stdout_tail": "s VERIFIED UNSAT\n",
+   "check_stderr_tail": "",
+   "status": "unsat_certified"
+  },
+  {
+   "kind": "sum4",
+   "s": 9,
+   "expect": "sat",
+   "encoder": "stagecore",
+   "vars": 696,
+   "clauses": 8023,
+   "cnf_sha256": "9682eacf42ccb8a206cc20688779b8a326c17dca521a9792e77c2a69913f19fb",
+   "limit": 1200,
+   "solver_status": "sat",
+   "returncode": 10,
+   "solve_seconds": 0.5,
+   "proof_bytes": 821022,
+   "log_tail": "",
+   "binary_proof": true,
+   "circuit": {
+    "n": 4,
+    "gates": [
+     [
+      0,
+      2,
+      [
+       0,
+       1,
+       1,
+       0
+      ]
+     ],
+     [
+      0,
+      3,
+      [
+       0,
+       1,
+       1,
+       0
+      ]
+     ],
+     [
+      1,
+      2,
+      [
+       0,
+       1,
+       1,
+       0
+      ]
+     ],
+     [
+      0,
+      5,
+      [
+       0,
+       0,
+       1,
+       0
+      ]
+     ],
+     [
+      5,
+      6,
+      [
+       0,
+       1,
+       1,
+       0
+      ]
+     ],
+     [
+      4,
+      6,
+      [
+       0,
+       1,
+       1,
+       1
+      ]
+     ],
+     [
+      3,
+      8,
+      [
+       0,
+       1,
+       0,
+       0
+      ]
+     ],
+     [
+      7,
+      9,
+      [
+       0,
+       0,
+       1,
+       0
+      ]
+     ],
+     [
+      9,
+      10,
+      [
+       0,
+       1,
+       1,
+       0
+      ]
+     ]
+    ],
+    "outs": [
+     [
+      8,
+      0
+     ],
+     [
+      12,
+      0
+     ],
+     [
+      11,
+      0
+     ]
+    ]
+   },
+   "status": "sat_verified"
+  },
+  {
+   "kind": "sum4",
+   "s": 9,
+   "expect": "sat",
+   "encoder": "enc2",
+   "vars": 1686,
+   "clauses": 210601,
+   "cnf_sha256": "1451da18cb9a5335a228eeca181b7d528b5d6d630dc73dd80d97f4a8f046f77f",
+   "limit": 1200,
+   "solver_status": "sat",
+   "returncode": 10,
+   "solve_seconds": 2.0,
+   "proof_bytes": 17968550,
+   "log_tail": "",
+   "binary_proof": true,
+   "circuit": {
+    "n": 4,
+    "gates": [
+     [
+      1,
+      3,
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ],
+     [
+      1,
+      3,
+      [
+       0,
+       1,
+       1,
+       0
+      ]
+     ],
+     [
+      4,
+      5,
+      [
+       0,
+       1,
+       1,
+       1
+      ]
+     ],
+     [
+      2,
+      5,
+      [
+       0,
+       1,
+       1,
+       0
+      ]
+     ],
+     [
+      0,
+      2,
+      [
+       0,
+       1,
+       1,
+       0
+      ]
+     ],
+     [
+      7,
+      8,
+      [
+       0,
+       0,
+       1,
+       0
+      ]
+     ],
+     [
+      6,
+      9,
+      [
+       0,
+       1,
+       1,
+       0
+      ]
+     ],
+     [
+      0,
+      7,
+      [
+       0,
+       1,
+       1,
+       0
+      ]
+     ],
+     [
+      4,
+      9,
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    ],
+    "outs": [
+     [
+      11,
+      0
+     ],
+     [
+      10,
+      0
+     ],
+     [
+      12,
+      0
+     ]
+    ]
+   },
+   "status": "sat_verified"
+  },
+  {
+   "kind": "f41",
+   "s": 9,
+   "expect": "sat",
+   "encoder": "stagecore",
+   "vars": 696,
+   "clauses": 8023,
+   "cnf_sha256": "ea60130bcb7005f800eaaae4c25136f8526c7d1821130b2fd8cf3d4ae9a107ed",
+   "limit": 1200,
+   "solver_status": "sat",
+   "returncode": 10,
+   "solve_seconds": 1.5,
+   "proof_bytes": 4848892,
+   "log_tail": "",
+   "binary_proof": true,
+   "circuit": {
+    "n": 4,
+    "gates": [
+     [
+      1,
+      2,
+      [
+       0,
+       1,
+       1,
+       0
+      ]
+     ],
+     [
+      0,
+      3,
+      [
+       0,
+       1,
+       1,
+       1
+      ]
+     ],
+     [
+      1,
+      4,
+      [
+       0,
+       0,
+       1,
+       0
+      ]
+     ],
+     [
+      0,
+      4,
+      [
+       0,
+       1,
+       1,
+       0
+      ]
+     ],
+     [
+      3,
+      7,
+      [
+       0,
+       1,
+       1,
+       0
+      ]
+     ],
+     [
+      5,
+      6,
+      [
+       0,
+       1,
+       1,
+       0
+      ]
+     ],
+     [
+      4,
+      8,
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ],
+     [
+      9,
+      10,
+      [
+       0,
+       1,
+       1,
+       0
+      ]
+     ],
+     [
+      5,
+      11,
+      [
+       0,
+       0,
+       1,
+       0
+      ]
+     ]
+    ],
+    "outs": [
+     [
+      8,
+      1
+     ],
+     [
+      11,
+      0
+     ],
+     [
+      12,
+      0
+     ]
+    ]
+   },
+   "status": "sat_verified"
+  },
+  {
+   "kind": "f41",
+   "s": 9,
+   "expect": "sat",
+   "encoder": "enc2",
+   "vars": 1686,
+   "clauses": 210601,
+   "cnf_sha256": "2e45a74885193f7d712df6af0f39c889929edc30673a3ca4d970e65a528d9f1e",
+   "limit": 1200,
+   "solver_status": "sat",
+   "returncode": 10,
+   "solve_seconds": 1.0,
+   "proof_bytes": 5113845,
+   "log_tail": "",
+   "binary_proof": true,
+   "circuit": {
+    "n": 4,
+    "gates": [
+     [
+      1,
+      3,
+      [
+       0,
+       1,
+       1,
+       0
+      ]
+     ],
+     [
+      1,
+      2,
+      [
+       0,
+       1,
+       1,
+       1
+      ]
+     ],
+     [
+      0,
+      5,
+      [
+       0,
+       1,
+       1,
+       0
+      ]
+     ],
+     [
+      0,
+      3,
+      [
+       0,
+       1,
+       1,
+       0
+      ]
+     ],
+     [
+      2,
+      4,
+      [
+       0,
+       1,
+       1,
+       0
+      ]
+     ],
+     [
+      7,
+      8,
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ],
+     [
+      0,
+      8,
+      [
+       0,
+       1,
+       1,
+       0
+      ]
+     ],
+     [
+      6,
+      9,
+      [
+       0,
+       1,
+       1,
+       0
+      ]
+     ],
+     [
+      5,
+      11,
+      [
+       0,
+       0,
+       1,
+       0
+      ]
+     ]
+    ],
+    "outs": [
+     [
+      10,
+      1
+     ],
+     [
+      11,
+      0
+     ],
+     [
+      12,
+      0
+     ]
+    ]
+   },
+   "status": "sat_verified"
+  },
+  {
+   "kind": "sum5",
+   "s": 11,
+   "expect": "sat",
+   "encoder": "stagecore",
+   "vars": 1459,
+   "clauses": 20850,
+   "cnf_sha256": "be37f88dfa785e87d74a1ec3fd6d03f1f3de45319e253f36f7d892f0c07398c0",
+   "limit": 1200,
+   "solver_status": "timeout",
+   "returncode": -9,
+   "solve_seconds": 1200.1,
+   "proof_bytes": 1477959680,
+   "log_tail": "25 222 471135 7426148 257483 34% 14 12273 946 65%\nc - 1045.62 113 23 223 476010 7493048 254646 32% 13 12273 946 65%\nc \nc   seconds     reductions          redundant    irredundant\nc            MB       restarts              trail      variables\nc             level          conflicts          glue       remaining\nc \nc F 1047.93 113 23 223 476878 7503249 262119 32% 13 12273 946 65%\nc - 1062.23 113 22 224 481911 7560250 254236 31% 13 12273 946 65%\nc B 1076.56 113 21 224 486344 7626250 302656 30% 13 12273 946 65%\nc - 1077.94 113 22 225 486698 7627751 253539 31% 13 12273 946 65%\nc - 1095.41 113 22 226 493021 7695552 257136 31% 13 12273 946 65%\nc p 1096.44 113 22 226 493469 7700055 260800 31% 13 12273 946 65%\nc W 1109.26 113 23 226 498400 7750251 299224 32% 13 12273 946 65%\nc - 1113.90 114 24 227 500420 7763653 258724 33% 14 12273 946 65%\nc - 1126.93 114 21 228 503983 7832053 257130 31% 13 12273 946 65%\nc s 1127.66 114 21 228 503983 7832053 255123 31% 13 12273 946 65%\nc w 1128.11 114 21 228 503983 7832053 254993 31% 13 12273 946 65%\nc # 1133.64 114 18 228 504001 7875253 281212 29% 12 12273 946 65%\nc - 1142.37 114 21 229 508652 7900753 253914 31% 13 12273 946 65%\nc - 1163.23 79 25 230 518813 7969753 269278 34% 14 12273 946 65%\nc p 1165.22 79 25 230 519464 7980055 277081 33% 14 12273 946 65%\nc B 1169.00 79 23 230 520462 8001257 290120 32% 13 12273 946 65%\nc - 1180.22 80 24 231 524928 8039053 263191 33% 13 12273 946 65%\nc - 1193.46 96 21 232 528251 8108654 256634 31% 12 12273 946 65%\n",
+   "binary_proof": true,
+   "status": "timeout"
+  },
+  {
+   "kind": "sum5",
+   "s": 11,
+   "expect": "sat",
+   "encoder": "enc2",
+   "vars": 3300,
+   "clauses": 687647,
+   "cnf_sha256": "018d5144785bbf5f7500ed661841fcdf46674f108d8b6922f68317de0cf2d105",
+   "limit": 1200,
+   "solver_status": "proof_too_big",
+   "returncode": -9,
+   "solve_seconds": 460.7,
+   "proof_bytes": 3224883200,
+   "log_tail": "621576 3098 94%\nc - 386.27 232 97 83 60454 1882392 88995 74% 33 621576 3098 94%\nc p 388.26 232 98 83 60824 1890148 95034 75% 33 621576 3098 94%\nc B 388.90 232 97 83 60965 1892215 96569 75% 33 621576 3098 94%\nc \nc  seconds     reductions         redundant   irredundant\nc           MB       restarts            trail       variables\nc             level        conflicts         glue         remaining\nc \nc - 398.59 236 101 84 63309 1927601 91855 77% 35 621576 3098 94%\nc W 407.24 236 101 84 64472 1954216 111828 78% 35 621576 3098 94%\nc - 412.23 239 99 85 65318 1973337 93090 79% 35 621576 3098 94%\nc # 422.01 239 87 85 66511 2017221 127568 79% 33 621576 3098 94%\nc - 423.00 244 87 86 66776 2019610 95503 79% 34 621576 3098 94%\nc p 425.71 244 88 86 67346 2030149 103452 79% 34 621576 3098 94%\nc } 429.52 244 85 86 68004 2047115 117212 78% 33 621576 3098 94%\nc [ 429.52 244 58 86 68004 2047115 117212 90% 34 621576 3098 94%\nc - 432.64 231 53 87 68004 2066421 96693 86% 31 621576 3098 94%\nc I 435.09 231 50 87 68007 2081225 109296 83% 29 621576 3098 94%\nc - 443.21 235 53 88 68021 2113772 94603 84% 31 621576 3098 94%\nc s 445.26 239 53 88 68025 2120387 99612 85% 32 621575 3098 94%\nc w 445.66 239 53 88 68025 2120387 99592 85% 32 621575 3098 94%\nc t 445.70 239 53 88 68025 2120387 99592 85% 32 617764 3098 94%\nc s 445.96 239 53 88 68025 2120387 99562 85% 32 617764 3098 94%\nc B 452.35 239 55 88 68034 2146229 119280 86% 33 617764 3098 94%\nc - 457.55 255 53 89 68035 2161659 90089 86% 32 617764 3098 94%\n",
+   "binary_proof": true,
+   "status": "proof_too_big"
+  },
+  {
+   "kind": "sum5",
+   "s": 10,
+   "expect": "unsat",
+   "encoder": "stagecore",
+   "vars": 1327,
+   "clauses": 18259,
+   "cnf_sha256": "6c4fe1a291e0f027f8dcfad87a70b11f8707dd9938460926bd34a2de4e6f1eb8",
+   "limit": 4500,
+   "solver_status": "proof_too_big",
+   "returncode": -9,
+   "solve_seconds": 2448.2,
+   "proof_bytes": 3221467136,
+   "log_tail": "2 532873 14706310 337091 44% 20 9725 929 70%\nc \nc   seconds     reductions           redundant   irredundant\nc            MB       restarts               trail     variables\nc             level          conflicts           glue      remaining\nc \nc - 2291.37 134 25 313 532889 14742589 293605 43% 20 9725 929 70%\nc s 2292.19 134 25 313 532889 14742589 293439 43% 20 9725 929 70%\nc w 2293.28 134 25 313 532889 14742589 293345 43% 20 9725 929 70%\nc - 2307.57 134 24 314 532922 14836790 285775 41% 19 9725 929 70%\nc B 2313.09 134 24 314 532923 14878312 316787 41% 19 9725 929 70%\nc - 2320.89 134 25 315 532946 14931290 289523 46% 20 9725 929 70%\nc p 2333.91 134 25 315 532978 15015087 354526 48% 20 9725 929 70%\nc - 2335.70 134 25 316 532983 15026090 292924 48% 20 9725 929 70%\nc W 2340.45 134 26 316 532986 15051315 312414 49% 21 9725 929 70%\nc - 2352.49 134 26 317 532987 15121191 293213 49% 21 9725 929 70%\nc - 2369.41 160 26 318 532988 15216592 297051 50% 21 9725 929 70%\nc I 2370.78 160 26 318 532988 15225317 303673 50% 21 9725 929 70%\nc - 2385.12 134 24 319 532989 15312292 295532 46% 20 9725 929 70%\nc B 2400.33 134 23 319 532989 15400318 363050 44% 18 9725 929 70%\nc p 2401.21 134 23 319 532989 15405090 366554 44% 18 9725 929 70%\nc - 2401.83 134 23 320 532989 15408292 299419 44% 19 9725 929 70%\nc - 2419.86 134 23 321 532989 15504595 293129 45% 19 9725 929 70%\nc W 2433.13 134 23 321 532990 15576319 344803 45% 19 9725 929 70%\nc - 2437.89 134 23 322 532990 15601196 293949 45% 19 9725 929 70%\n",
+   "binary_proof": true,
+   "status": "proof_too_big"
+  },
+  {
+   "kind": "f51",
+   "s": 10,
+   "expect": "open",
+   "encoder": "stagecore",
+   "vars": 1327,
+   "clauses": 18259,
+   "cnf_sha256": "cd267838fe51c7cfb6926b9a6f9bd6e89222542a56ba946d6770444d3e30c0ea",
+   "limit": 4500,
+   "solver_status": "proof_too_big",
+   "returncode": -9,
+   "solve_seconds": 2988.7,
+   "proof_bytes": 3221602304,
+   "log_tail": "1 39% 18 10425 829 62%\nc B 2769.94 138 22 314 538152 14878374 334186 39% 18 10425 829 62%\nc - 2810.66 138 22 315 538167 14931320 301194 40% 18 10425 829 62%\nc p 2827.51 138 24 315 538199 15015083 370239 39% 19 10425 829 62%\nc - 2829.39 138 23 316 538205 15026120 306525 39% 19 10425 829 62%\nc W 2833.92 138 23 316 538214 15051375 323342 38% 19 10425 829 62%\nc - 2844.81 138 22 317 538216 15121220 295231 38% 18 10425 829 62%\nc - 2859.65 138 21 318 538217 15216621 296852 36% 18 10425 829 62%\nc I 2860.93 138 21 318 538217 15225376 302207 36% 17 10425 829 62%\nc - 2875.04 138 27 319 538218 15312322 311306 38% 20 10425 829 62%\nc B 2892.74 138 28 319 538218 15400377 378037 39% 21 10425 829 62%\nc p 2893.82 138 28 319 538218 15405083 381475 39% 21 10425 829 62%\nc - 2894.73 165 28 320 538218 15408325 309542 39% 22 10425 829 62%\nc \nc   seconds     reductions           redundant    irredundant\nc            MB       restarts               trail      variables\nc             level          conflicts           glue       remaining\nc \nc - 2913.69 138 29 321 538218 15504625 309122 40% 22 10425 829 62%\nc W 2925.38 138 28 321 538219 15576382 365443 40% 22 10425 829 62%\nc - 2929.68 166 28 322 538219 15601225 312232 40% 22 10425 829 62%\nc - 2949.51 138 27 323 538219 15698127 312623 39% 21 10425 829 62%\nc O 2961.00 138 27 323 538219 15753383 355437 39% 21 10425 829 62%\nc - 2967.55 139 26 324 538219 15795327 316736 38% 21 10425 829 62%\nc p 2968.58 139 26 324 538219 15800085 320567 38% 21 10425 829 62%\n",
+   "binary_proof": true,
+   "status": "proof_too_big"
+  }
+ ],
+ "brute": [
+  {
+   "found": false,
+   "circuit": null,
+   "nodes": 1,
+   "complete": true,
+   "kind": "sum2",
+   "s": 1,
+   "seconds": 0.0,
+   "agrees": true
+  },
+  {
+   "found": true,
+   "circuit": {
+    "n": 2,
+    "gates": [
+     [
+      0,
+      1,
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ],
+     [
+      0,
+      1,
+      [
+       0,
+       1,
+       1,
+       0
+      ]
+     ]
+    ],
+    "outs": [
+     [
+      3,
+      0
+     ],
+     [
+      2,
+      0
+     ]
+    ]
+   },
+   "nodes": 5,
+   "complete": true,
+   "kind": "sum2",
+   "s": 2,
+   "seconds": 0.0,
+   "agrees": true,
+   "circuit_ok": true
+  },
+  {
+   "found": false,
+   "circuit": null,
+   "nodes": 27553,
+   "complete": true,
+   "kind": "sum3",
+   "s": 4,
+   "seconds": 0.0,
+   "agrees": true
+  },
+  {
+   "found": true,
+   "circuit": {
+    "n": 3,
+    "gates": [
+     [
+      0,
+      1,
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ],
+     [
+      0,
+      1,
+      [
+       0,
+       1,
+       1,
+       0
+      ]
+     ],
+     [
+      2,
+      4,
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ],
+     [
+      2,
+      4,
+      [
+       0,
+       1,
+       1,
+       0
+      ]
+     ],
+     [
+      3,
+      5,
+      [
+       0,
+       1,
+       1,
+       0
+      ]
+     ]
+    ],
+    "outs": [
+     [
+      6,
+      0
+     ],
+     [
+      7,
+      0
+     ]
+    ]
+   },
+   "nodes": 6282,
+   "complete": true,
+   "kind": "sum3",
+   "s": 5,
+   "seconds": 0.0,
+   "agrees": true,
+   "circuit_ok": true
+  },
+  {
+   "found": false,
+   "circuit": null,
+   "nodes": 27553,
+   "complete": true,
+   "kind": "f32",
+   "s": 4,
+   "seconds": 0.0,
+   "agrees": true
+  },
+  {
+   "found": true,
+   "circuit": {
+    "n": 3,
+    "gates": [
+     [
+      0,
+      1,
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ],
+     [
+      0,
+      1,
+      [
+       0,
+       1,
+       1,
+       0
+      ]
+     ],
+     [
+      2,
+      4,
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ],
+     [
+      2,
+      4,
+      [
+       0,
+       1,
+       1,
+       0
+      ]
+     ],
+     [
+      3,
+      5,
+      [
+       0,
+       1,
+       1,
+       0
+      ]
+     ]
+    ],
+    "outs": [
+     [
+      6,
+      0
+     ],
+     [
+      7,
+      1
+     ],
+     [
+      7,
+      0
+     ]
+    ]
+   },
+   "nodes": 6282,
+   "complete": true,
+   "kind": "f32",
+   "s": 5,
+   "seconds": 0.0,
+   "agrees": true,
+   "circuit_ok": true
+  }
+ ],
+ "exports": [
+  {
+   "kind": "f51",
+   "s": 11,
+   "vars": 1459,
+   "clauses": 20850,
+   "bytes": 362708,
+   "cnf_sha256": "e7255e7bbe76b2df536de3ae97659bdc506c6d67675a9df947384c1e52999e79"
+  }
+ ],
+ "tools_dir": "/data/tools",
+ "solver_extra_flags": [],
+ "controls": {
+  "binary": true,
+  "php_binary": {
+   "solver": "unsat",
+   "check": {
+    "check": "verified",
+    "check_returncode": 0,
+    "check_seconds": 0.0,
+    "check_stdout_tail": "s VERIFIED UNSAT\n",
+    "check_stderr_tail": ""
+   }
+  },
+  "php_verified": true,
+  "empty_proof_check": {
+   "check": "rejected",
+   "check_returncode": 0,
+   "check_seconds": 0.0,
+   "check_stdout_tail": "",
+   "check_stderr_tail": "c empty clause not derived at end of proof\n"
+  },
+  "empty_proof_rejected": true
+ },
+ "summary": {
+  "controls_ok": true,
+  "encoder_conflicts": [],
+  "known_small_values_certified": false,
+  "brute_agrees": true,
+  "size_f41": "UNDECIDED",
+  "size_f42": "AT_LEAST_9_CERTIFIED",
+  "duality_agrees": true,
+  "sum5_10": "proof_too_big",
+  "f51_10": "proof_too_big",
+  "k1_consistent": true
+ },
+ "minutes": 156.1
+}

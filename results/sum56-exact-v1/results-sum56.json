@@ -1,0 +1,198 @@
+{
+ "runs": [
+  {
+   "kind": "sum2",
+   "s": 1,
+   "limit": 600,
+   "seconds": 0.2,
+   "sat": false,
+   "solver": "cadical195",
+   "vars": 37,
+   "clauses": 160,
+   "status": "unsat"
+  },
+  {
+   "kind": "sum2",
+   "s": 2,
+   "limit": 600,
+   "seconds": 0.2,
+   "sat": true,
+   "solver": "cadical195",
+   "vars": 60,
+   "clauses": 277,
+   "verified": true,
+   "status": "sat_verified"
+  },
+  {
+   "kind": "sum3",
+   "s": 4,
+   "limit": 600,
+   "seconds": 0.2,
+   "sat": false,
+   "solver": "cadical195",
+   "vars": 178,
+   "clauses": 1214,
+   "status": "unsat"
+  },
+  {
+   "kind": "sum3",
+   "s": 5,
+   "limit": 600,
+   "seconds": 0.2,
+   "sat": true,
+   "solver": "cadical195",
+   "vars": 221,
+   "clauses": 1601,
+   "verified": true,
+   "status": "sat_verified"
+  },
+  {
+   "kind": "sum5",
+   "s": 11,
+   "status": "timeout",
+   "limit": 600,
+   "seconds": 600.1
+  },
+  {
+   "kind": "sum5",
+   "s": 10,
+   "status": "timeout",
+   "limit": 5400,
+   "seconds": 5400.1
+  },
+  {
+   "kind": "sum6",
+   "s": 16,
+   "status": "timeout",
+   "limit": 1200,
+   "seconds": 1200.1
+  },
+  {
+   "kind": "sum6",
+   "s": 15,
+   "status": "timeout",
+   "limit": 3000,
+   "seconds": 3000.1
+  },
+  {
+   "kind": "sum6",
+   "s": 14,
+   "status": "timeout",
+   "limit": 3000,
+   "seconds": 3000.1
+  },
+  {
+   "kind": "sum6",
+   "s": 13,
+   "status": "timeout",
+   "limit": 5400,
+   "seconds": 5400.1
+  }
+ ],
+ "circuits": {
+  "sum2@2": {
+   "n": 2,
+   "gates": [
+    [
+     0,
+     1,
+     [
+      0,
+      1,
+      1,
+      0
+     ]
+    ],
+    [
+     0,
+     1,
+     [
+      0,
+      0,
+      0,
+      1
+     ]
+    ]
+   ],
+   "outs": [
+    [
+     2,
+     0
+    ],
+    [
+     3,
+     0
+    ]
+   ]
+  },
+  "sum3@5": {
+   "n": 3,
+   "gates": [
+    [
+     1,
+     2,
+     [
+      0,
+      1,
+      1,
+      0
+     ]
+    ],
+    [
+     0,
+     3,
+     [
+      0,
+      0,
+      0,
+      1
+     ]
+    ],
+    [
+     0,
+     3,
+     [
+      0,
+      1,
+      1,
+      0
+     ]
+    ],
+    [
+     2,
+     3,
+     [
+      0,
+      0,
+      1,
+      0
+     ]
+    ],
+    [
+     4,
+     6,
+     [
+      0,
+      1,
+      1,
+      1
+     ]
+    ]
+   ],
+   "outs": [
+    [
+     5,
+     0
+    ],
+    [
+     7,
+     0
+    ]
+   ]
+  }
+ },
+ "checks_ok": true,
+ "sum5_certified_11": false,
+ "sum6_smallest_found": null,
+ "sum6_13": "timeout"
+}

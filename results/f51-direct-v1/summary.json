@@ -1,0 +1,64 @@
+{
+ "contract": "mv2-compete-result-v1",
+ "name": "f51-direct-v1",
+ "id": "7a594fc722f3",
+ "field": "research",
+ "run": "20261126T154321Z-research",
+ "kind": "compete",
+ "status": "ok",
+ "reason": "",
+ "host": "blade",
+ "image": "python:3.12",
+ "started_at": "2026-12-03T09:46:45.610406+00:00",
+ "finished_at": "2026-12-03T15:25:53.645035+00:00",
+ "duration_seconds": 20348,
+ "limits": {
+  "cpu": 1.0,
+  "memory_gb": 1.0,
+  "timeout_minutes": 400.0
+ },
+ "peak_memory_gb": 0.2,
+ "network": {
+  "setup": true,
+  "run": true
+ },
+ "steps": [
+  {
+   "step": "setup-01-pip",
+   "cmd": "pip install python-sat",
+   "exit": 0,
+   "seconds": 3
+  },
+  {
+   "step": "setup-02-python",
+   "cmd": "python -c \"import urllib.request as u; [u.urlretrieve('https://raw.githubusercontent.com/munimtechnologies/sum-circuit-search/main/' + f, f) for f in ('stagecore.py', 'sum6rules.py')]\"",
+   "exit": 0,
+   "seconds": 0
+  },
+  {
+   "step": "run-01-python",
+   "cmd": "python -m unittest -v test_f51",
+   "exit": 0,
+   "seconds": 0
+  },
+  {
+   "step": "run-02-python",
+   "cmd": "python job_f51.py --out-dir /out",
+   "exit": 0,
+   "seconds": 19534
+  }
+ ],
+ "out_files": [
+  "results-f51.json"
+ ],
+ "out_files_total": 1,
+ "out_skipped": [],
+ "upload_skipped": [],
+ "summary_tail": "[run-02-python stdout] {\"kind\": \"f41\", \"s\": 8, \"mode\": \"atmost\", \"limit\": 900, \"seconds\": 154.5, \"sat\": false, \"solver\": \"cadical195\", \"vars\": 618, \"clauses\": 6825, \"rule_clauses\": 0, \"status\": \"unsat\"}\n{\"kind\": \"f42\", \"s\": 8, \"mode\": \"atmost\", \"limit\": 900, \"seconds\": 166.6, \"sat\": false, \"solver\": \"cadical195\", \"vars\": 618, \"clauses\": 6825, \"rule_clauses\": 0, \"status\": \"unsat\"}\n{\"kind\": \"sum5\", \"s\": 11, \"mode\": \"pruned01\", \"limit\": 1200, \"seconds\": 12.0, \"sat\": true, \"solver\": \"cadical195\", \"vars\": 1459, \"clauses\": 55953, \"rule_clauses\": 35092, \"verified\": true, \"status\": \"sat_verified\"}\n{\"kind\": \"f51\", \"s\": 11, \"mode\": \"pruned01\", \"status\": \"timeout\", \"limit\": 10800, \"seconds\": 10800.2}\n{\"kind\": \"f51\", \"s\": 11, \"mode\": \"atmost\", \"status\": \"timeout\", \"limit\": 8400, \"seconds\": 8400.1}\nVERDICT UNDECIDED\n",
+ "paths": {
+  "workdir": "/work (copy of E:\\MV2-Pursuit\\work\\20261126T154321Z-research\\compete\\f51-direct)",
+  "out": "/out -> out/",
+  "data": "/data (docker volume mv2c-data-mcq-mmlu-pro-model-length-strata, kept for later jobs)"
+ },
+ "note": ""
+}

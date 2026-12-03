@@ -1,0 +1,79 @@
+{
+ "contract": "mv2-compete-result-v1",
+ "name": "circuit-cert-v1",
+ "id": "a7c8c3b61939",
+ "field": "research",
+ "run": "20261202T131501Z-research",
+ "kind": "compete",
+ "status": "ok",
+ "reason": "",
+ "host": "tango",
+ "image": "python:3.12",
+ "started_at": "2026-12-03T12:12:32.431274+00:00",
+ "finished_at": "2026-12-03T15:01:22.855009+00:00",
+ "duration_seconds": 10130,
+ "limits": {
+  "cpu": 1.0,
+  "memory_gb": 2.0,
+  "timeout_minutes": 400.0
+ },
+ "peak_memory_gb": 0.44,
+ "network": {
+  "setup": true,
+  "run": true
+ },
+ "steps": [
+  {
+   "step": "setup-01-python",
+   "cmd": "python -c \"import urllib.request as u; u.urlretrieve('https://raw.githubusercontent.com/munimtechnologies/sum-circuit-search/main/stagecore.py', 'stagecore.py')\"",
+   "exit": 0,
+   "seconds": 0
+  },
+  {
+   "step": "run-01-python",
+   "cmd": "python -m unittest -v test_cert",
+   "exit": 0,
+   "seconds": 1
+  },
+  {
+   "step": "run-02-python",
+   "cmd": "python job_cert.py --out-dir /out --tools-dir /data/tools --work-dir /tmp/cert",
+   "exit": 0,
+   "seconds": 9364
+  }
+ ],
+ "out_files": [
+  "cnf/f32_4_enc2.cnf",
+  "cnf/f32_4_stagecore.cnf",
+  "cnf/f32_5_enc2.cnf",
+  "cnf/f32_5_stagecore.cnf",
+  "cnf/f41_8_stagecore.cnf",
+  "cnf/f41_9_stagecore.cnf",
+  "cnf/f42_8_stagecore.cnf",
+  "cnf/f51_10_stagecore.cnf",
+  "cnf/f51_11_stagecore.cnf",
+  "cnf/sum2_1_enc2.cnf",
+  "cnf/sum2_1_stagecore.cnf",
+  "cnf/sum2_2_enc2.cnf",
+  "cnf/sum2_2_stagecore.cnf",
+  "cnf/sum3_4_enc2.cnf",
+  "cnf/sum3_4_stagecore.cnf",
+  "cnf/sum3_5_enc2.cnf",
+  "cnf/sum3_5_stagecore.cnf",
+  "cnf/sum4_8_stagecore.cnf",
+  "cnf/sum4_9_stagecore.cnf",
+  "cnf/sum5_10_stagecore.cnf",
+  "cnf/sum5_11_stagecore.cnf",
+  "results-cert.json"
+ ],
+ "out_files_total": 22,
+ "out_skipped": [],
+ "upload_skipped": [],
+ "summary_tail": "[run-02-python stdout] 319 538218 15400377 378037 39% 21 10425 829 62%\\nc p 2893.82 138 28 319 538218 15405083 381475 39% 21 10425 829 62%\\nc - 2894.73 165 28 320 538218 15408325 309542 39% 22 10425 829 62%\\nc \\nc   seconds     reductions           redundant    irredundant\\nc            MB       restarts               trail      variables\\nc             level          conflicts           glue       remaining\\nc \\nc - 2913.69 138 29 321 538218 15504625 309122 40% 22 10425 829 62%\\nc W 2925.38 138 28 321 538219 15576382 365443 40% 22 10425 829 62%\\nc - 2929.68 166 28 322 538219 15601225 312232 40% 22 10425 829 62%\\nc - 2949.51 138 27 323 538219 15698127 312623 39% 21 10425 829 62%\\nc O 2961.00 138 27 323 538219 15753383 355437 39% 21 10425 829 62%\\nc - 2967.55 139 26 324 538219 15795327 316736 38% 21 10425 829 62%\\nc p 2968.58 139 26 324 538219 15800085 320567 38% 21 10425 829 62%\\n\", \"binary_proof\": true, \"status\": \"proof_too_big\"}\nSUMMARY {\"controls_ok\": true, \"encoder_conflicts\": [], \"known_small_values_certified\": false, \"brute_agrees\": true, \"size_f41\": \"UNDECIDED\", \"size_f42\": \"AT_LEAST_9_CERTIFIED\", \"duality_agrees\": true, \"sum5_10\": \"proof_too_big\", \"f51_10\": \"proof_too_big\", \"k1_consistent\": true}\n",
+ "paths": {
+  "workdir": "/work (copy of E:\\MV2-Pursuit\\work\\20261202T131501Z-research\\compete\\circuit-cert)",
+  "out": "/out -> out/",
+  "data": "/data (docker volume mv2c-data-circuit-cert-tools, kept for later jobs)"
+ },
+ "note": ""
+}

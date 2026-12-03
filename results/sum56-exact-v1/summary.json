@@ -1,0 +1,71 @@
+{
+ "contract": "mv2-compete-result-v1",
+ "name": "sum56-exact-v1",
+ "id": "784500cc1b63",
+ "field": "research",
+ "run": "20261119T113520Z-research",
+ "kind": "compete",
+ "status": "ok",
+ "reason": "",
+ "host": "blade",
+ "image": "python:3.12",
+ "started_at": "2026-12-03T03:55:08.733832+00:00",
+ "finished_at": "2026-12-03T09:14:57.563178+00:00",
+ "duration_seconds": 19188,
+ "limits": {
+  "cpu": 1.0,
+  "memory_gb": 1.0,
+  "timeout_minutes": 400.0
+ },
+ "peak_memory_gb": 0.23,
+ "network": {
+  "setup": true,
+  "run": true
+ },
+ "steps": [
+  {
+   "step": "setup-01-pip",
+   "cmd": "pip install python-sat",
+   "exit": 0,
+   "seconds": 3
+  },
+  {
+   "step": "setup-02-python",
+   "cmd": "python -c \"import urllib.request as u; [u.urlretrieve('https://raw.githubusercontent.com/munimtechnologies/sum-circuit-search/main/' + f, f) for f in ('stagecore.py', 'known_blocks.py')]\"",
+   "exit": 0,
+   "seconds": 1
+  },
+  {
+   "step": "run-01-python",
+   "cmd": "python -m unittest -v test_blocks_sandwich",
+   "exit": 0,
+   "seconds": 0
+  },
+  {
+   "step": "run-02-python",
+   "cmd": "python blocks_sandwich.py --out-dir /out",
+   "exit": 0,
+   "seconds": 0
+  },
+  {
+   "step": "run-03-python",
+   "cmd": "python job_sum56.py --out-dir /out",
+   "exit": 0,
+   "seconds": 18602
+  }
+ ],
+ "out_files": [
+  "results-blocks.json",
+  "results-sum56.json"
+ ],
+ "out_files_total": 2,
+ "out_skipped": [],
+ "upload_skipped": [],
+ "summary_tail": "[run-03-python stdout] {\"kind\": \"sum2\", \"s\": 1, \"limit\": 600, \"seconds\": 0.2, \"sat\": false, \"solver\": \"cadical195\", \"vars\": 37, \"clauses\": 160, \"status\": \"unsat\"}\n{\"kind\": \"sum2\", \"s\": 2, \"limit\": 600, \"seconds\": 0.2, \"sat\": true, \"solver\": \"cadical195\", \"vars\": 60, \"clauses\": 277, \"verified\": true, \"status\": \"sat_verified\"}\n{\"kind\": \"sum3\", \"s\": 4, \"limit\": 600, \"seconds\": 0.2, \"sat\": false, \"solver\": \"cadical195\", \"vars\": 178, \"clauses\": 1214, \"status\": \"unsat\"}\n{\"kind\": \"sum3\", \"s\": 5, \"limit\": 600, \"seconds\": 0.2, \"sat\": true, \"solver\": \"cadical195\", \"vars\": 221, \"clauses\": 1601, \"verified\": true, \"status\": \"sat_verified\"}\n{\"kind\": \"sum5\", \"s\": 11, \"status\": \"timeout\", \"limit\": 600, \"seconds\": 600.1}\n{\"kind\": \"sum5\", \"s\": 10, \"status\": \"timeout\", \"limit\": 5400, \"seconds\": 5400.1}\n{\"kind\": \"sum6\", \"s\": 16, \"status\": \"timeout\", \"limit\": 1200, \"seconds\": 1200.1}\n{\"kind\": \"sum6\", \"s\": 15, \"status\": \"timeout\", \"limit\": 3000, \"seconds\": 3000.1}\n{\"kind\": \"sum6\", \"s\": 14, \"status\": \"timeout\", \"limit\": 3000, \"seconds\": 3000.1}\n{\"kind\": \"sum6\", \"s\": 13, \"status\": \"timeout\", \"limit\": 5400, \"seconds\": 5400.1}\nCHECKS_OK\nSUM5_NOT_CERTIFIED\nSUM6_SMALLEST_FOUND None; SUM6_AT_13 timeout\n",
+ "paths": {
+  "workdir": "/work (copy of E:\\MV2-Pursuit\\work\\20261119T113520Z-research\\compete\\sum56-exact)",
+  "out": "/out -> out/",
+  "data": "/data (docker volume mv2c-data-mcq-mmlu-pro-model-length-strata, kept for later jobs)"
+ },
+ "note": ""
+}
