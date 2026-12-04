@@ -1,0 +1,37 @@
+{
+ "about": "Status on 2026-12-04 of the 22 one-column shapes that search 1 (job sum-circuit-search-v1) left open. Ids and decoder data from results/open22-sandwich/open22.json (v0.1.1); new SAT answers from results/sum-open-shapes-v1/results.json (search 1b). no_circuit_up_to = largest size proved to have no circuit (SAT, uncertified). A shape is closed when no circuit of size <= s_max exists. MV2 of Munim, Inc.; made with AI agents working in his name; no human expert has checked it. CC BY 4.0.",
+ "date": "2026-12-04",
+ "sources": ["results/open22-sandwich/open22.json", "results/sum-open-shapes-v1/results.json", "GRADE-OPEN-2026-12-04.md"],
+ "tally": {
+  "closed": 8,
+  "closed_if_S6_ge_14": 8,
+  "open_unless_S6_eq_16": 6,
+  "open_total": 14,
+  "of_441_closed": 427
+ },
+ "tally_v0_1_1": {"closed": 4, "closed_if_S6_ge_14": 10, "open_unless_S6_eq_16": 8, "open_total": 18},
+ "shapes": [
+  {"id": 1, "inputs": "P+P+D+D", "outputs": "D@0+D@1", "s_max": 8, "no_circuit_up_to": 8, "status": "closed", "closed_by": "search 1b SAT (s=8 UNSAT, 2587.9 s)"},
+  {"id": 2, "inputs": "P+P+P+P+D", "outputs": "D@0+P@1+P@1", "s_max": 8, "no_circuit_up_to": 8, "status": "closed", "closed_by": "search 1b SAT (s=8 UNSAT, 3549.2 s)"},
+  {"id": 3, "inputs": "P+P+P+P+D", "outputs": "P@0+P@1+D@1", "s_max": 8, "no_circuit_up_to": 7, "status": "closed_if_S6_ge_14", "closed_by": null},
+  {"id": 4, "inputs": "P+P+P+P+D", "outputs": "P@0+P@0+D@1", "s_max": 8, "no_circuit_up_to": 7, "status": "open_unless_S6_eq_16", "closed_by": null},
+  {"id": 5, "inputs": "P+P+P+P+P+P", "outputs": "P@0+P@0+P@1+P@2", "s_max": 8, "no_circuit_up_to": 8, "status": "closed", "closed_by": "search 1b SAT (s=8 UNSAT, 3705.6 s)"},
+  {"id": 6, "inputs": "P+P+P+P+P+P", "outputs": "P@0+P@0+P@1+P@1", "s_max": 8, "no_circuit_up_to": 7, "status": "open_unless_S6_eq_16", "closed_by": null},
+  {"id": 7, "inputs": "P+P+P+P+P+P", "outputs": "P@0+P@1+P@1+P@1", "s_max": 8, "no_circuit_up_to": 8, "status": "closed", "closed_by": "search 1b SAT (s=8 UNSAT, 3427.6 s)"},
+  {"id": 8, "inputs": "P+P+P+P+P+P", "outputs": "P@0+P@1+P@1+P@2", "s_max": 8, "no_circuit_up_to": 8, "status": "closed", "closed_by": "sandwich bound (THEORY-OPEN22.md); search 1b SAT agrees (s=8 UNSAT, 2054.7 s)"},
+  {"id": 9, "inputs": "P+P+P+P+P", "outputs": "P@0+D@1", "s_max": 9, "no_circuit_up_to": 8, "status": "closed", "closed_by": "sandwich bound with size(SUM_5) = 11"},
+  {"id": 10, "inputs": "P+P+P+P+D", "outputs": "D@0+D@1", "s_max": 9, "no_circuit_up_to": 8, "status": "open_unless_S6_eq_16", "closed_by": null},
+  {"id": 11, "inputs": "P+P+P+P+P+P", "outputs": "D@0+P@1+P@2", "s_max": 9, "no_circuit_up_to": 8, "status": "closed_if_S6_ge_14", "closed_by": null},
+  {"id": 12, "inputs": "P+P+P+P+P+P", "outputs": "D@0+P@1+P@1", "s_max": 9, "no_circuit_up_to": 8, "status": "open_unless_S6_eq_16", "closed_by": null},
+  {"id": 13, "inputs": "P+P+P+P+P+P", "outputs": "P@0+D@1+P@2", "s_max": 9, "no_circuit_up_to": 8, "status": "closed", "closed_by": "sandwich bound (THEORY-OPEN22.md); search 1b s=9 timed out (no conflict)"},
+  {"id": 14, "inputs": "P+P+P+P+P+P", "outputs": "P@0+D@0+P@2", "s_max": 9, "no_circuit_up_to": 8, "status": "closed_if_S6_ge_14", "closed_by": null},
+  {"id": 15, "inputs": "P+P+P+P+P+P", "outputs": "P@0+P@1+D@1", "s_max": 9, "no_circuit_up_to": 7, "status": "closed_if_S6_ge_14", "closed_by": null},
+  {"id": 16, "inputs": "P+P+P+P+P+P", "outputs": "P@0+P@0+D@1", "s_max": 9, "no_circuit_up_to": 7, "status": "open_unless_S6_eq_16", "closed_by": null},
+  {"id": 17, "inputs": "P+P+P+P+P+P", "outputs": "P@0+P@1+D@2", "s_max": 9, "no_circuit_up_to": 8, "status": "closed", "closed_by": "sandwich bound (THEORY-OPEN22.md); search 1b s=9 timed out (no conflict)"},
+  {"id": 18, "inputs": "D+D+D", "outputs": "P@0+P@1+P@2", "s_max": 10, "no_circuit_up_to": 8, "status": "closed_if_S6_ge_14", "closed_by": null},
+  {"id": 19, "inputs": "P+P+P+P+P+P", "outputs": "D@0+D@1", "s_max": 10, "no_circuit_up_to": 8, "status": "open_unless_S6_eq_16", "closed_by": null, "note": "search 1b: s=8 UNSAT (1824.7 s), s=9 timed out; window now 9..10"},
+  {"id": 20, "inputs": "P+P+D+D", "outputs": "P@0+P@1+P@2", "s_max": 11, "no_circuit_up_to": 8, "status": "closed_if_S6_ge_14", "closed_by": null},
+  {"id": 21, "inputs": "P+P+P+P+D", "outputs": "P@0+P@1+P@2", "s_max": 12, "no_circuit_up_to": 8, "status": "closed_if_S6_ge_14", "closed_by": null},
+  {"id": 22, "inputs": "P+P+P+P+P+P", "outputs": "P@0+P@1+P@2", "s_max": 13, "no_circuit_up_to": 8, "status": "closed_if_S6_ge_14", "closed_by": null}
+ ]
+}

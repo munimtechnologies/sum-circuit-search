@@ -1,0 +1,10 @@
+{
+ "base": "https://raw.githubusercontent.com/munimtechnologies/sum-circuit-search/v0.1.0/results/sum-circuit-search-v1/code/",
+ "sha256": {
+  "job.py": "99d1440241e2891cf1ea1082eda854ef12504785c36faf5af4938472db2f798e",
+  "sumcore.py": "8c62338b16fdc65878abd1dc2f979725b4e574c285a7739a54b0a68aa3628cbb",
+  "known_blocks.py": "3a80e3f0f7baacf71d5f7bfec9ed6df4b9c7f81be04c3182334306e28bad83cf",
+  "solve_one.py": "a6f2bb4a39ef08599efcf7f18eba9ee473401e1160d5d27b4eb4e7c620cbd202",
+  "test_sumcore.py": "df8513134c84e3c505b1e05837c818f4671d976cfa23dc135bccd24dce769de1"
+ }
+}

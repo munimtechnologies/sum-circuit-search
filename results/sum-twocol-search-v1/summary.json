@@ -1,0 +1,59 @@
+{
+ "contract": "mv2-compete-result-v1",
+ "name": "sum-twocol-search-v1",
+ "id": "b27ab9c814ee",
+ "field": "research",
+ "run": "20261117T135018Z-research",
+ "kind": "compete",
+ "status": "ok",
+ "reason": "",
+ "host": "blade",
+ "image": "python:3.12",
+ "started_at": "2026-12-02T22:36:52.886799+00:00",
+ "finished_at": "2026-12-03T02:57:45.194690+00:00",
+ "duration_seconds": 15652,
+ "limits": {
+  "cpu": 2.0,
+  "memory_gb": 2.0,
+  "timeout_minutes": 380.0
+ },
+ "peak_memory_gb": 0.43,
+ "network": {
+  "setup": true,
+  "run": true
+ },
+ "steps": [
+  {
+   "step": "setup-01-pip",
+   "cmd": "pip install -r requirements.txt",
+   "exit": 0,
+   "seconds": 2
+  },
+  {
+   "step": "run-01-python",
+   "cmd": "python -m unittest -v",
+   "exit": 0,
+   "seconds": 0
+  },
+  {
+   "step": "run-02-python",
+   "cmd": "python job_twocol.py --out-dir /out --main-minutes 290 --longshot-minutes 50",
+   "exit": 0,
+   "seconds": 15480
+  }
+ ],
+ "out_files": [
+  "progress.jsonl",
+  "results.json"
+ ],
+ "out_files_total": 2,
+ "out_skipped": [],
+ "upload_skipped": [],
+ "summary_tail": "[run-02-python stdout] D@0+P@1 -> P@0+P@1+P@2 to=11 t=8 m=None timeout\n[shape] P@0+P@1+P@1+P@1+P@1+P@1 -> P@0+P@1+D@2 to=9 t=8 m=None timeout\n[shape] P@0+P@0+P@0+D@0+P@1 -> P@0+P@1+P@2 to=12 t=8 m=None timeout\n[shape] P@0+P@0+P@0+P@0+P@0+P@1 -> P@0+P@1+P@2 to=13 t=8 m=None timeout\n[longshot] mdfa_then_mdfa size 15 sat=False timeout=True (3000.2s)\n[longshot] mdfa_then_pair_mdfa size 16 sat=False timeout=True (3000.2s)\n[stats] {\"sanity_all_found\": true, \"full_adder_no_circuit_le_4\": true, \"n_inputs\": 49, \"n_shapes\": 1949, \"n_decided\": 1925, \"n_s_max_le_6\": 1854, \"n_s_max_le_6_decided\": 1854, \"by_s_max\": {\"0\": [664, 664], \"1\": [235, 235], \"2\": [164, 164], \"3\": [289, 289], \"4\": [292, 292], \"5\": [154, 154], \"6\": [56, 56], \"7\": [44, 44], \"8\": [36, 27], \"9\": [12, 0], \"11\": [1, 0], \"12\": [1, 0], \"13\": [1, 0]}, \"n_stuck\": 24, \"n_profitable\": 0, \"long_shots\": [{\"name\": \"mdfa_then_mdfa\", \"key\": \"P@0+D@0+D@0+P@1+D@1 -> P@0+P@1+D@2\", \"tried_size\": 15, \"sat\": false, \"verified\": false, \"timeout\": true, \"seconds\": 3000.2}, {\"name\": \"mdfa_then_pair_mdfa\", \"key\": \"P@0+D@0+D@0+P@1+P@1+P@1 -> P@0+P@1+D@2\", \"tried_size\": 16, \"sat\": false, \"verified\": false, \"timeout\": true, \"seconds\": 3000.2}], \"minutes\": 258.0}\n[profits] []\n",
+ "paths": {
+  "workdir": "/work (copy of E:\\MV2-Pursuit\\work\\20261117T135018Z-research\\compete\\sum-twocol-search)",
+  "out": "/out -> out/",
+  "data": "/data (docker volume mv2c-data-mcq-mmlu-pro-model-length-strata, kept for later jobs)"
+ },
+ "note": ""
+}
