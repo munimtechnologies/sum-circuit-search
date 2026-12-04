@@ -1,0 +1,66 @@
+{
+ "contract": "mv2-compete-result-v1",
+ "name": "sum-enc-search-v2",
+ "id": "d9aa1743e97f",
+ "field": "research",
+ "run": "20261204T080550Z-research",
+ "kind": "compete",
+ "status": "ok",
+ "reason": "",
+ "host": "tango",
+ "image": "python:3.12",
+ "started_at": "2026-12-04T08:42:17.853602+00:00",
+ "finished_at": "2026-12-04T14:15:29.759239+00:00",
+ "duration_seconds": 19991,
+ "limits": {
+  "cpu": 2.0,
+  "memory_gb": 1.0,
+  "timeout_minutes": 360.0
+ },
+ "peak_memory_gb": 0.17,
+ "network": {
+  "setup": true,
+  "run": true
+ },
+ "steps": [
+  {
+   "step": "setup-01-pip",
+   "cmd": "pip install -r requirements.txt",
+   "exit": 0,
+   "seconds": 1
+  },
+  {
+   "step": "setup-02-python",
+   "cmd": "python fetch_enc.py",
+   "exit": 0,
+   "seconds": 2
+  },
+  {
+   "step": "run-01-python",
+   "cmd": "python -m unittest -v",
+   "exit": 0,
+   "seconds": 1
+  },
+  {
+   "step": "run-02-python",
+   "cmd": "python job_enc.py --out-dir /out --minutes 330",
+   "exit": 0,
+   "seconds": 19800
+  }
+ ],
+ "out_files": [
+  "fetch-sha256.json",
+  "progress.jsonl",
+  "results.json"
+ ],
+ "out_files_total": 3,
+ "out_skipped": [],
+ "upload_skipped": [],
+ "summary_tail": "[run-02-python stdout] , \"key\": \"L3b@0+P@0+P@0+P@0 -> P@0+L3b@1\", \"s_max\": 8, \"min_size\": null, \"no_circuit_up_to\": 8, \"stuck\": \"\"}, {\"e\": \"L3c\", \"key\": \"L3c@0+L3c@0 -> P@0+L3c@1\", \"s_max\": 6, \"min_size\": null, \"no_circuit_up_to\": 6, \"stuck\": \"\"}, {\"e\": \"L3c\", \"key\": \"L3c@0+P@0+D@0 -> P@0+L3c@1\", \"s_max\": 7, \"min_size\": null, \"no_circuit_up_to\": 7, \"stuck\": \"\"}, {\"e\": \"L3c\", \"key\": \"L3c@0+P@0+P@0+P@0 -> P@0+L3c@1\", \"s_max\": 8, \"min_size\": null, \"no_circuit_up_to\": 8, \"stuck\": \"\"}, {\"e\": \"L3d\", \"key\": \"L3d@0+L3d@0 -> P@0+L3d@1\", \"s_max\": 6, \"min_size\": null, \"no_circuit_up_to\": 6, \"stuck\": \"\"}, {\"e\": \"L3d\", \"key\": \"L3d@0+P@0+D@0 -> P@0+L3d@1\", \"s_max\": 7, \"min_size\": null, \"no_circuit_up_to\": 7, \"stuck\": \"\"}, {\"e\": \"L3d\", \"key\": \"L3d@0+P@0+P@0+P@0 -> P@0+L3d@1\", \"s_max\": 8, \"min_size\": null, \"no_circuit_up_to\": 8, \"stuck\": \"\"}, {\"e\": \"L3e\", \"key\": \"L3e@0+L3e@0 -> P@0+L3e@1\", \"s_max\": 5, \"min_size\": null, \"no_circuit_up_to\": 5, \"stuck\": \"\"}, {\"e\": \"L3e\", \"key\": \"L3e@0+P@0+D@0 -> P@0+L3e@1\", \"s_max\": 7, \"min_size\": null, \"no_circuit_up_to\": 7, \"stuck\": \"\"}, {\"e\": \"L3e\", \"key\": \"L3e@0+P@0+P@0+P@0 -> P@0+L3e@1\", \"s_max\": 8, \"min_size\": null, \"no_circuit_up_to\": 8, \"stuck\": \"\"}], \"minutes\": 330.0}\n[profits] []\n",
+ "paths": {
+  "workdir": "/work (copy of E:\\MV2-Pursuit\\work\\20261204T080550Z-research\\compete\\sum-enc-search)",
+  "out": "/out -> out/",
+  "data": "/data (docker volume mv2c-data-sum-enc-search, kept for later jobs)"
+ },
+ "note": ""
+}

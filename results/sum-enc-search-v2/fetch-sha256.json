@@ -1,0 +1,11 @@
+{
+ "commit": "313ccf466d8a9140586655c2674ef3d1780eb163",
+ "base": "https://raw.githubusercontent.com/munimtechnologies/sum-circuit-search/313ccf466d8a9140586655c2674ef3d1780eb163/",
+ "sha256": {
+  "enccore.py": "551721b91d1ddee40a077eb9a2c2edf175fdcc8c8928438babdbd35bfb631a2f",
+  "known_blocks.py": "3a80e3f0f7baacf71d5f7bfec9ed6df4b9c7f81be04c3182334306e28bad83cf",
+  "solve_enc.py": "9ce57ce7afe0ffe9273846e88e0f77f09d744bcf3ba244845c77ef62e6c6557b",
+  "job_enc.py": "2b82a042381f7669f8c98e120c44ff99333bda15be39df643c9be6566e7d6bae",
+  "test_enccore.py": "6d3885321965553eeb08384ea7c4fbb3934278d9caeb5baadffcd66728cf9fcf"
+ }
+}
