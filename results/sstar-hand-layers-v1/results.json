@@ -1,0 +1,141 @@
+{
+ "labels": {
+  "A1": "A1",
+  "J1": "J1",
+  "U0": "U0"
+ },
+ "layers": [
+  {
+   "cin": "A1",
+   "cout": "A1",
+   "gates": 7,
+   "correct": true,
+   "phi_formula": 7,
+   "matches_phi": true
+  },
+  {
+   "cin": "A1",
+   "cout": "J1",
+   "gates": 8,
+   "correct": true,
+   "phi_formula": 8,
+   "matches_phi": true
+  },
+  {
+   "cin": "A1",
+   "cout": "U0",
+   "gates": 9,
+   "correct": true,
+   "phi_formula": 9,
+   "matches_phi": true
+  },
+  {
+   "cin": "J1",
+   "cout": "A1",
+   "gates": 6,
+   "correct": true,
+   "phi_formula": 6,
+   "matches_phi": true
+  },
+  {
+   "cin": "J1",
+   "cout": "J1",
+   "gates": 7,
+   "correct": true,
+   "phi_formula": 7,
+   "matches_phi": true
+  },
+  {
+   "cin": "J1",
+   "cout": "U0",
+   "gates": 8,
+   "correct": true,
+   "phi_formula": 8,
+   "matches_phi": true
+  },
+  {
+   "cin": "U0",
+   "cout": "A1",
+   "gates": 5,
+   "correct": true,
+   "phi_formula": 5,
+   "matches_phi": true
+  },
+  {
+   "cin": "U0",
+   "cout": "J1",
+   "gates": 6,
+   "correct": true,
+   "phi_formula": 6,
+   "matches_phi": true
+  },
+  {
+   "cin": "U0",
+   "cout": "U0",
+   "gates": 7,
+   "correct": true,
+   "phi_formula": 7,
+   "matches_phi": true
+  }
+ ],
+ "decoders": {
+  "A1": {
+   "gates": 2,
+   "correct": true,
+   "is_2_minus_phi": true
+  },
+  "J1": {
+   "gates": 1,
+   "correct": true,
+   "is_2_minus_phi": true
+  },
+  "U0": {
+   "gates": 0,
+   "correct": true,
+   "is_2_minus_phi": true
+  }
+ },
+ "chains": {
+  "1": {
+   "chains": 3,
+   "correct": 3,
+   "sizes": [
+    9
+   ],
+   "all_size_7L_plus_2": true
+  },
+  "2": {
+   "chains": 9,
+   "correct": 9,
+   "sizes": [
+    16
+   ],
+   "all_size_7L_plus_2": true
+  },
+  "3": {
+   "chains": 27,
+   "correct": 27,
+   "sizes": [
+    23
+   ],
+   "all_size_7L_plus_2": true
+  },
+  "4": {
+   "chains": 81,
+   "correct": 81,
+   "sizes": [
+    30
+   ],
+   "all_size_7L_plus_2": true
+  },
+  "5": {
+   "chains": 243,
+   "correct": 243,
+   "sizes": [
+    37
+   ],
+   "all_size_7L_plus_2": true
+  }
+ },
+ "all_ok": true
+}

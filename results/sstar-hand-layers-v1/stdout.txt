@@ -1,0 +1,18 @@
+===== run-01-python: python -m unittest -v
+
+===== run-02-python: python verify_layers.py --out-dir /out --max-layers 5
+layer A1 -> A1: 7 gates, correct=True, 7+phi(out)-phi(in)=7
+layer A1 -> J1: 8 gates, correct=True, 7+phi(out)-phi(in)=8
+layer A1 -> U0: 9 gates, correct=True, 7+phi(out)-phi(in)=9
+layer J1 -> A1: 6 gates, correct=True, 7+phi(out)-phi(in)=6
+layer J1 -> J1: 7 gates, correct=True, 7+phi(out)-phi(in)=7
+layer J1 -> U0: 8 gates, correct=True, 7+phi(out)-phi(in)=8
+layer U0 -> A1: 5 gates, correct=True, 7+phi(out)-phi(in)=5
+layer U0 -> J1: 6 gates, correct=True, 7+phi(out)-phi(in)=6
+layer U0 -> U0: 7 gates, correct=True, 7+phi(out)-phi(in)=7
+L=1: 3/3 chains correct, sizes [9]
+L=2: 9/9 chains correct, sizes [16]
+L=3: 27/27 chains correct, sizes [23]
+L=4: 81/81 chains correct, sizes [30]
+L=5: 243/243 chains correct, sizes [37]
+ALL_OK

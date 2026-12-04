@@ -1,0 +1,71 @@
+{
+ "what": "Potential certificate that every cycle of 2-wire-carry layers for s* costs at least 7 gates per layer (mu* >= 7). Built by hand on 2026-12-04 from search 4's table (results/sstar-stage-search-v1/results.json, 'matrix'); post-hoc. Re-check with: python check_sstar_potential.py",
+ "source": "results/sstar-stage-search-v1/results.json",
+ "grade": "GRADE-SSTAR-2026-12-04.md",
+ "made_by": "AI agents working in MV2's name (MV2, Munim, Inc.); no human has checked this yet",
+ "licence": "CC BY 4.0",
+ "order": ["J0", "A1", "A0", "J1", "J2", "U0", "U1", "A2", "U2"],
+ "phi": {"J0": 1, "A1": 0, "A0": 0, "J1": 1, "J2": 1, "U0": 2, "U1": 2, "A2": 0, "U2": 2},
+ "inequality": "lower[from][to] >= 7 + phi[to] - phi[from]",
+ "lower": [
+  [8, 6, 8, 7, 8, 8, 8, 8, 8],
+  [8, 7, 8, 8, 9, 9, 9, 9, 9],
+  [9, 7, 8, 8, 9, 9, 9, 9, 9],
+  [8, 6, 8, 7, 8, 8, 8, 8, 8],
+  [8, 6, 8, 7, 8, 8, 8, 8, 8],
+  [7, 5, 7, 6, 7, 7, 7, 7, 7],
+  [7, 6, 7, 6, 7, 7, 8, 7, 7],
+  [9, 7, 9, 8, 9, 9, 9, 9, 9],
+  [7, 5, 7, 6, 7, 7, 7, 7, 7]
+ ],
+ "exact": [
+  [true, true, true, true, true, true, true, true, true],
+  [false, true, false, true, true, true, true, true, true],
+  [true, true, false, true, true, true, true, true, true],
+  [true, true, true, true, true, true, true, true, true],
+  [true, true, true, true, true, true, true, true, true],
+  [true, true, true, true, true, true, true, true, true],
+  [true, true, true, true, true, true, true, true, true],
+  [true, true, true, true, true, true, true, true, true],
+  [true, true, true, true, true, true, true, true, true]
+ ],
+ "need": [
+  [7, 6, 6, 7, 7, 8, 8, 6, 8],
+  [8, 7, 7, 8, 8, 9, 9, 7, 9],
+  [8, 7, 7, 8, 8, 9, 9, 7, 9],
+  [7, 6, 6, 7, 7, 8, 8, 6, 8],
+  [7, 6, 6, 7, 7, 8, 8, 6, 8],
+  [6, 5, 5, 6, 6, 7, 7, 5, 7],
+  [6, 5, 5, 6, 6, 7, 7, 5, 7],
+  [8, 7, 7, 8, 8, 9, 9, 7, 9],
+  [6, 5, 5, 6, 6, 7, 7, 5, 7]
+ ],
+ "slack": [
+  [1, 0, 2, 0, 1, 0, 0, 2, 0],
+  [0, 0, 1, 0, 1, 0, 0, 2, 0],
+  [1, 0, 1, 0, 1, 0, 0, 2, 0],
+  [1, 0, 2, 0, 1, 0, 0, 2, 0],
+  [1, 0, 2, 0, 1, 0, 0, 2, 0],
+  [1, 0, 2, 0, 1, 0, 0, 2, 0],
+  [1, 1, 2, 0, 1, 0, 1, 2, 0],
+  [1, 0, 2, 0, 1, 0, 0, 2, 0],
+  [1, 0, 2, 0, 1, 0, 0, 2, 0]
+ ],
+ "pairs": 81,
+ "failing": 0,
+ "slack_counts": {"0": 44, "1": 21, "2": 16},
+ "slack_counts_note": "Slack of the 3 undecided entries is a lower bound: A1->J0 >= 0, A1->A0 >= 1, A0->A0 >= 1.",
+ "hand_layers": {
+  "note": "Exact costs on {A1, J1, U0} equal 7 + phi(out) - phi(in) (prediction H1, held); each has a hand-built layer checked by sstar-hand-layers-v1.",
+  "A1": {"A1": 7, "J1": 8, "U0": 9},
+  "J1": {"A1": 6, "J1": 7, "U0": 8},
+  "U0": {"A1": 5, "J1": 6, "U0": 7}
+ },
+ "chains": {
+  "note": "Gates in a chain of L layers that starts from the carry (a, b) in code A1 and ends with two plain output bits. hand_built: sstar-hand-layers-v1 (results/sstar-hand-layers-v1/stdout.txt, all 363 chains correct). lower_bound: 7L + phi(last code) - phi(A1) >= 7L, from the inequality above (decoder counted as >= 0); conditional on the solver's UNSAT answers.",
+  "L": [1, 2, 3, 4, 5],
+  "hand_built": [9, 16, 23, 30, 37],
+  "lower_bound": [7, 14, 21, 28, 35]
+ },
+ "consequence":"For s* with n = 2k + 4 inputs, a layered circuit with 2-wire carries has k + 1 layers starting from code A1 (phi 0), so at least 7(k + 1) = 3.5n - 7 gates; GKL's circuit and every chain of the hand-built layers have 3.5n - 5. Conditional on the solver's UNSAT answers (no proof certificate yet; job sstar-cert-v1)."
+}

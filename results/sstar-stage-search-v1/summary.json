@@ -1,0 +1,59 @@
+{
+ "contract": "mv2-compete-result-v1",
+ "name": "sstar-stage-search-v1",
+ "id": "8b70446a991e",
+ "field": "research",
+ "run": "20261117T184706Z-research",
+ "kind": "compete",
+ "status": "ok",
+ "reason": "",
+ "host": "blade",
+ "image": "python:3.12",
+ "started_at": "2026-12-02T22:37:02.039045+00:00",
+ "finished_at": "2026-12-03T03:48:47.975700+00:00",
+ "duration_seconds": 18705,
+ "limits": {
+  "cpu": 2.0,
+  "memory_gb": 2.0,
+  "timeout_minutes": 320.0
+ },
+ "peak_memory_gb": 0.19,
+ "network": {
+  "setup": true,
+  "run": true
+ },
+ "steps": [
+  {
+   "step": "setup-01-pip",
+   "cmd": "pip install -r requirements.txt",
+   "exit": 0,
+   "seconds": 2
+  },
+  {
+   "step": "run-01-python",
+   "cmd": "python -m unittest -v",
+   "exit": 0,
+   "seconds": 1
+  },
+  {
+   "step": "run-02-python",
+   "cmd": "python job_stage.py --out-dir /out --part2-minutes 90 --part3-minutes 150",
+   "exit": 0,
+   "seconds": 18442
+  }
+ ],
+ "out_files": [
+  "progress.jsonl",
+  "results.json"
+ ],
+ "out_files_total": 2,
+ "out_skipped": [],
+ "upload_skipped": [],
+ "summary_tail": "[run-02-python stdout] sitions\": [{\"stage_layers\": 1, \"n\": 6, \"size\": 16, \"ok\": true}, {\"stage_layers\": 2, \"n\": 8, \"size\": 23, \"ok\": true}, {\"stage_layers\": 3, \"n\": 10, \"size\": 30, \"ok\": true}, {\"stage_layers\": 4, \"n\": 12, \"size\": 37, \"ok\": true}], \"p2_cost_D_D\": 7, \"p2_cost_SUM2_SUM2\": 7, \"p3_classes\": 1260, \"p3_tables\": 46620, \"p3_decided\": 1260, \"p3_found_le_6\": 0, \"p4_per_code\": {\"J0\": {\"hi\": 13, \"min\": null, \"none_up_to\": 9, \"timeout\": true, \"seconds\": 2000.1}, \"A1\": {\"hi\": 13, \"min\": null, \"none_up_to\": 8, \"timeout\": true, \"seconds\": 2000.1}, \"A0\": {\"hi\": 13, \"min\": null, \"none_up_to\": 9, \"timeout\": true, \"seconds\": 2000.1}, \"J1\": {\"hi\": 13, \"min\": null, \"none_up_to\": 8, \"timeout\": true, \"seconds\": 2000.1}, \"J2\": {\"hi\": 13, \"min\": null, \"none_up_to\": 9, \"timeout\": true, \"seconds\": 2000.1}, \"U0\": {\"hi\": 13, \"min\": null, \"none_up_to\": 9, \"timeout\": true, \"seconds\": 2000.1}, \"U1\": {\"hi\": 13, \"min\": null, \"none_up_to\": 9, \"timeout\": true, \"seconds\": 2190.7}, \"A2\": {\"hi\": 13, \"min\": null, \"none_up_to\": 9, \"timeout\": true, \"seconds\": 2190.7}, \"U2\": {\"hi\": 13, \"min\": null, \"none_up_to\": 9, \"timeout\": true, \"seconds\": 2000.1}}, \"p4_found\": 0, \"p4_decided\": 0, \"p5_min_entry\": 5, \"wow\": [], \"minutes\": 307.4}\n",
+ "paths": {
+  "workdir": "/work (copy of E:\\MV2-Pursuit\\work\\20261117T184706Z-research\\compete\\sstar-stage-search)",
+  "out": "/out -> out/",
+  "data": "/data (docker volume mv2c-data-mcq-mmlu-pro-model-length-strata, kept for later jobs)"
+ },
+ "note": ""
+}

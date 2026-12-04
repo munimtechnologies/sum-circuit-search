@@ -1,0 +1,109 @@
+===== setup-01-pip: pip install -r requirements.txt
+Collecting python-sat (from -r requirements.txt (line 1))
+  Downloading python_sat-1.9.dev25-cp312-cp312-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl.metadata (1.8 kB)
+Collecting six (from python-sat->-r requirements.txt (line 1))
+  Downloading six-1.17.0-py2.py3-none-any.whl.metadata (1.7 kB)
+Downloading python_sat-1.9.dev25-cp312-cp312-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl (4.2 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 4.2/4.2 MB 34.0 MB/s eta 0:00:00
+Downloading six-1.17.0-py2.py3-none-any.whl (11 kB)
+Installing collected packages: six, python-sat
+Successfully installed python-sat-1.9.dev25 six-1.17.0
+
+===== run-01-python: python -m unittest -v
+
+===== run-02-python: python job_stage.py --out-dir /out --part2-minutes 90 --part3-minutes 150
+[C1] full adder min 5; explicit [{'name': 'stage_D', 'gates': 7, 'ok': True}, {'name': 'stage_SUM2', 'gates': 7, 'ok': True}, {'name': 'start_SUM2_D', 'gates': 8, 'ok': True}, {'name': 'decode_D', 'gates': 1, 'ok': True}, {'name': 'stage_D_twice', 'gates': 14, 'ok': True}]; gkl [{'stage_layers': 1, 'n': 6, 'size': 16, 'ok': True}, {'stage_layers': 2, 'n': 8, 'size': 23, 'ok': True}, {'stage_layers': 3, 'n': 10, 'size': 30, 'ok': True}, {'stage_layers': 4, 'n': 12, 'size': 37, 'ok': True}]
+[part1] 9 classes of 2-wire codes (60 tables): ['J0', 'A1', 'A0', 'J1', 'J2', 'U0', 'U1', 'A2', 'U2']
+[p1] J0 -> A1: min 6 (none <= 5) 
+[p1] J0 -> J0: min 8 (none <= 7) 
+[p1] J0 -> J1: min 7 (none <= 6) 
+[p1] J0 -> A0: min 8 (none <= 7) 
+[p1] J0 -> J2: min 8 (none <= 7) 
+[p1] J0 -> U0: min 8 (none <= 7) 
+[p1] J0 -> A2: min 8 (none <= 7) 
+[p1] J0 -> U2: min 8 (none <= 7) 
+[p1] J0 -> U1: min 8 (none <= 7) 
+[p1] A1 -> A1: min 7 (none <= 6) 
+[p1] A1 -> J0: min None (none <= 7) 
+[p1] A1 -> A0: min None (none <= 7) 
+[p1] A1 -> J1: min 8 (none <= 7) 
+[p1] A1 -> U0: min 9 (none <= 8) 
+[p1] A1 -> J2: min 9 (none <= 8) 
+[p1] A1 -> A2: min 9 (none <= 8) 
+[p1] A1 -> U1: min 9 (none <= 8) 
+[p1] A1 -> U2: min 9 (none <= 8) 
+[p1] A0 -> A1: min 7 (none <= 6) 
+[p1] A0 -> J0: min 9 (none <= 8) 
+[p1] A0 -> J1: min 8 (none <= 7) 
+[p1] A0 -> J2: min 9 (none <= 8) 
+[p1] A0 -> U0: min 9 (none <= 8) 
+[p1] A0 -> U1: min 9 (none <= 8) 
+[p1] A0 -> A0: min None (none <= 7) 
+[p1] A0 -> A2: min 9 (none <= 8) 
+[p1] J1 -> J0: min 8 (none <= 7) 
+[p1] J1 -> A1: min 6 (none <= 5) 
+[p1] A0 -> U2: min 9 (none <= 8) 
+[p1] J1 -> J1: min 7 (none <= 6) 
+[p1] J1 -> A0: min 8 (none <= 7) 
+[p1] J1 -> J2: min 8 (none <= 7) 
+[p1] J1 -> U0: min 8 (none <= 7) 
+[p1] J1 -> A2: min 8 (none <= 7) 
+[p1] J1 -> U1: min 8 (none <= 7) 
+[p1] J1 -> U2: min 8 (none <= 7) 
+[p1] J2 -> A1: min 6 (none <= 5) 
+[p1] J2 -> J0: min 8 (none <= 7) 
+[p1] J2 -> J1: min 7 (none <= 6) 
+[p1] J2 -> J2: min 8 (none <= 7) 
+[p1] J2 -> A0: min 8 (none <= 7) 
+[p1] J2 -> U0: min 8 (none <= 7) 
+[p1] J2 -> U1: min 8 (none <= 7) 
+[p1] J2 -> A2: min 8 (none <= 7) 
+[p1] J2 -> U2: min 8 (none <= 7) 
+[p1] U0 -> J0: min 7 (none <= 6) 
+[p1] U0 -> A1: min 5 (none <= 4) 
+[p1] U0 -> J1: min 6 (none <= 5) 
+[p1] U0 -> J2: min 7 (none <= 6) 
+[p1] U0 -> U0: min 7 (none <= 6) 
+[p1] U0 -> A0: min 7 (none <= 6) 
+[p1] U0 -> A2: min 7 (none <= 6) 
+[p1] U0 -> U1: min 7 (none <= 6) 
+[p1] U0 -> U2: min 7 (none <= 6) 
+[p1] U1 -> A1: min 6 (none <= 5) 
+[p1] U1 -> A0: min 7 (none <= 6) 
+[p1] U1 -> J1: min 6 (none <= 5) 
+[p1] U1 -> J0: min 7 (none <= 6) 
+[p1] U1 -> J2: min 7 (none <= 6) 
+[p1] U1 -> U0: min 7 (none <= 6) 
+[p1] U1 -> A2: min 7 (none <= 6) 
+[p1] U1 -> U2: min 7 (none <= 6) 
+[p1] U1 -> U1: min 8 (none <= 7) 
+[p1] A2 -> A1: min 7 (none <= 6) 
+[p1] A2 -> J0: min 9 (none <= 8) 
+[p1] A2 -> J1: min 8 (none <= 7) 
+[p1] A2 -> A0: min 9 (none <= 8) 
+[p1] A2 -> J2: min 9 (none <= 8) 
+[p1] A2 -> U0: min 9 (none <= 8) 
+[p1] A2 -> A2: min 9 (none <= 8) 
+[p1] A2 -> U1: min 9 (none <= 8) 
+[p1] U2 -> J0: min 7 (none <= 6) 
+[p1] U2 -> A1: min 5 (none <= 4) 
+[p1] U2 -> A0: min 7 (none <= 6) 
+[p1] U2 -> J1: min 6 (none <= 5) 
+[p1] U2 -> J2: min 7 (none <= 6) 
+[p1] U2 -> U0: min 7 (none <= 6) 
+[p1] U2 -> U1: min 7 (none <= 6) 
+[p1] U2 -> A2: min 7 (none <= 6) 
+[p1] U2 -> U2: min 7 (none <= 6) 
+[p1] A2 -> U2: min 9 (none <= 8) 
+[part1] mu* = 7, best short cycle ('7', ['A1']), compositions [{'stage_layers': 1, 'n': 6, 'size': 16, 'ok': True}, {'stage_layers': 2, 'n': 8, 'size': 23, 'ok': True}, {'stage_layers': 3, 'n': 10, 'size': 30, 'ok': True}, {'stage_layers': 4, 'n': 12, 'size': 37, 'ok': True}]
+[part2] 1260 classes of 3-wire codes (46620 tables)
+[p3] A1 two layers: min None, none <= 8 (hi 13) timeout=True 
+[p3] J0 two layers: min None, none <= 9 (hi 13) timeout=True 
+[p3] A0 two layers: min None, none <= 9 (hi 13) timeout=True 
+[p3] J1 two layers: min None, none <= 8 (hi 13) timeout=True 
+[p3] J2 two layers: min None, none <= 9 (hi 13) timeout=True 
+[p3] U0 two layers: min None, none <= 9 (hi 13) timeout=True 
+[p3] A2 two layers: min None, none <= 9 (hi 13) timeout=True 
+[p3] U1 two layers: min None, none <= 9 (hi 13) timeout=True 
+[p3] U2 two layers: min None, none <= 9 (hi 13) timeout=True 
+[stats] {"c1_full_adder_min": 5, "c1_full_adder_min_is_5": true, "c1_explicit_all_ok": true, "c1_gkl_composites": [{"stage_layers": 1, "n": 6, "size": 16, "ok": true}, {"stage_layers": 2, "n": 8, "size": 23, "ok": true}, {"stage_layers": 3, "n": 10, "size": 30, "ok": true}, {"stage_layers": 4, "n": 12, "size": 37, "ok": true}], "c1_gkl_ok": true, "c1_cost_D_D_le_7": true, "c1_cost_SUM2_SUM2_le_7": true, "p1_matrix_complete": false, "p1_mu_star": "7", "p1_mu_star_lower_bound": "7", "p1_mu_star_is_7": null, "p1_best_short_cycle": {"mean": "7", "codes": ["A1"]}, "p1_compositions": [{"stage_layers": 1, "n": 6, "size": 16, "ok": true}, {"stage_layers": 2, "n": 8, "size": 23, "ok": true}, {"stage_layers": 3, "n": 10, "size": 30, "ok": true}, {"stage_layers": 4, "n": 12, "size": 37, "ok": true}], "p2_cost_D_D": 7, "p2_cost_SUM2_SUM2": 7, "p3_classes": 1260, "p3_tables": 46620, "p3_decided": 1260, "p3_found_le_6": 0, "p4_per_code": {"J0": {"hi": 13, "min": null, "none_up_to": 9, "timeout": true, "seconds": 2000.1}, "A1": {"hi": 13, "min": null, "none_up_to": 8, "timeout": true, "seconds": 2000.1}, "A0": {"hi": 13, "min": null, "none_up_to": 9, "timeout": true, "seconds": 2000.1}, "J1": {"hi": 13, "min": null, "none_up_to": 8, "timeout": true, "seconds": 2000.1}, "J2": {"hi": 13, "min": null, "none_up_to": 9, "timeout": true, "seconds": 2000.1}, "U0": {"hi": 13, "min": null, "none_up_to": 9, "timeout": true, "seconds": 2000.1}, "U1": {"hi": 13, "min": null, "none_up_to": 9, "timeout": true, "seconds": 2190.7}, "A2": {"hi": 13, "min": null, "none_up_to": 9, "timeout": true, "seconds": 2190.7}, "U2": {"hi": 13, "min": null, "none_up_to": 9, "timeout": true, "seconds": 2000.1}}, "p4_found": 0, "p4_decided": 0, "p5_min_entry": 5, "wow": [], "minutes": 307.4}
