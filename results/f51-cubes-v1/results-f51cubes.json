@@ -1,0 +1,10537 @@
+{
+ "job": "f51-cubes-v1",
+ "workers": 6,
+ "control_limit": 300,
+ "main_limit": 300,
+ "budget_minutes": 300.0,
+ "f41_nine_ok": true,
+ "cube_counts": {
+  "3": 120,
+  "4": 200,
+  "5": 300
+ },
+ "families": {
+  "sum3@4": {
+   "cubes": 120,
+   "tally": {
+    "unsat": 120
+   },
+   "all_unsat": true,
+   "any_sat_verified": false,
+   "unsat_seconds": {
+    "min": 1.7,
+    "median": 2.8,
+    "max": 3.4,
+    "total": 333.1
+   },
+   "wall_seconds": 55.9
+  },
+  "sum3@5": {
+   "cubes": 120,
+   "tally": {
+    "unsat": 8,
+    "sat_verified": 2,
+    "not_run": 110
+   },
+   "all_unsat": false,
+   "any_sat_verified": true,
+   "unsat_seconds": {
+    "min": 1.8,
+    "median": 2.7,
+    "max": 3.0,
+    "total": 19.9
+   },
+   "wall_seconds": 4.8
+  },
+  "sum4@9": {
+   "cubes": 200,
+   "tally": {
+    "unsat": 4,
+    "sat_verified": 2,
+    "not_run": 194
+   },
+   "all_unsat": false,
+   "any_sat_verified": true,
+   "unsat_seconds": {
+    "min": 32.0,
+    "median": 38.6,
+    "max": 41.8,
+    "total": 150.5
+   },
+   "wall_seconds": 41.8
+  },
+  "f41@9": {
+   "cubes": 200,
+   "tally": {
+    "unsat": 4,
+    "sat_verified": 2,
+    "not_run": 194
+   },
+   "all_unsat": false,
+   "any_sat_verified": true,
+   "unsat_seconds": {
+    "min": 22.8,
+    "median": 27.9,
+    "max": 28.3,
+    "total": 106.6
+   },
+   "wall_seconds": 28.3
+  },
+  "sum4@8": {
+   "cubes": 200,
+   "tally": {
+    "unsat": 200
+   },
+   "all_unsat": true,
+   "any_sat_verified": false,
+   "unsat_seconds": {
+    "min": 3.7,
+    "median": 7.0,
+    "max": 16.4,
+    "total": 1486.4
+   },
+   "wall_seconds": 249.0
+  },
+  "f51@11": {
+   "cubes": 300,
+   "tally": {
+    "timeout": 300
+   },
+   "all_unsat": false,
+   "any_sat_verified": false,
+   "wall_seconds": 16254.9
+  }
+ },
+ "records": {
+  "sum3@4": [
+   {
+    "kind": "sum3",
+    "s": 4,
+    "cube": 0,
+    "limit": 300,
+    "seconds": 2.9,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 0.0,
+    "vars": 195,
+    "clauses": 1481,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum3",
+    "s": 4,
+    "cube": 1,
+    "limit": 300,
+    "seconds": 3.0,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 0.0,
+    "vars": 195,
+    "clauses": 1481,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum3",
+    "s": 4,
+    "cube": 2,
+    "limit": 300,
+    "seconds": 2.9,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 0.0,
+    "vars": 195,
+    "clauses": 1481,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum3",
+    "s": 4,
+    "cube": 3,
+    "limit": 300,
+    "seconds": 2.8,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 0.0,
+    "vars": 195,
+    "clauses": 1481,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum3",
+    "s": 4,
+    "cube": 4,
+    "limit": 300,
+    "seconds": 2.9,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 0.0,
+    "vars": 195,
+    "clauses": 1481,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum3",
+    "s": 4,
+    "cube": 5,
+    "limit": 300,
+    "seconds": 2.7,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 0.0,
+    "vars": 195,
+    "clauses": 1481,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum3",
+    "s": 4,
+    "cube": 6,
+    "limit": 300,
+    "seconds": 3.0,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 0.0,
+    "vars": 195,
+    "clauses": 1481,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum3",
+    "s": 4,
+    "cube": 7,
+    "limit": 300,
+    "seconds": 2.5,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 0.0,
+    "vars": 195,
+    "clauses": 1481,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum3",
+    "s": 4,
+    "cube": 8,
+    "limit": 300,
+    "seconds": 2.7,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 0.0,
+    "vars": 195,
+    "clauses": 1481,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum3",
+    "s": 4,
+    "cube": 9,
+    "limit": 300,
+    "seconds": 2.6,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 0.0,
+    "vars": 195,
+    "clauses": 1481,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum3",
+    "s": 4,
+    "cube": 10,
+    "limit": 300,
+    "seconds": 2.5,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 0.0,
+    "vars": 195,
+    "clauses": 1481,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum3",
+    "s": 4,
+    "cube": 11,
+    "limit": 300,
+    "seconds": 2.8,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 0.0,
+    "vars": 195,
+    "clauses": 1481,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum3",
+    "s": 4,
+    "cube": 12,
+    "limit": 300,
+    "seconds": 2.6,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 0.0,
+    "vars": 195,
+    "clauses": 1481,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum3",
+    "s": 4,
+    "cube": 13,
+    "limit": 300,
+    "seconds": 2.4,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 0.0,
+    "vars": 195,
+    "clauses": 1481,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum3",
+    "s": 4,
+    "cube": 14,
+    "limit": 300,
+    "seconds": 2.6,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 0.0,
+    "vars": 195,
+    "clauses": 1481,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum3",
+    "s": 4,
+    "cube": 15,
+    "limit": 300,
+    "seconds": 2.7,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 0.0,
+    "vars": 195,
+    "clauses": 1481,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum3",
+    "s": 4,
+    "cube": 16,
+    "limit": 300,
+    "seconds": 2.9,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 0.0,
+    "vars": 195,
+    "clauses": 1481,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum3",
+    "s": 4,
+    "cube": 17,
+    "limit": 300,
+    "seconds": 2.7,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 0.0,
+    "vars": 195,
+    "clauses": 1481,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum3",
+    "s": 4,
+    "cube": 18,
+    "limit": 300,
+    "seconds": 3.3,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 0.0,
+    "vars": 195,
+    "clauses": 1481,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum3",
+    "s": 4,
+    "cube": 19,
+    "limit": 300,
+    "seconds": 3.2,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 0.0,
+    "vars": 195,
+    "clauses": 1481,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum3",
+    "s": 4,
+    "cube": 20,
+    "limit": 300,
+    "seconds": 3.2,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 0.0,
+    "vars": 195,
+    "clauses": 1481,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum3",
+    "s": 4,
+    "cube": 21,
+    "limit": 300,
+    "seconds": 3.3,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 0.08,
+    "vars": 195,
+    "clauses": 1481,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum3",
+    "s": 4,
+    "cube": 22,
+    "limit": 300,
+    "seconds": 3.2,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 0.0,
+    "vars": 195,
+    "clauses": 1481,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum3",
+    "s": 4,
+    "cube": 23,
+    "limit": 300,
+    "seconds": 3.1,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 0.0,
+    "vars": 195,
+    "clauses": 1481,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum3",
+    "s": 4,
+    "cube": 24,
+    "limit": 300,
+    "seconds": 2.4,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 0.0,
+    "vars": 195,
+    "clauses": 1481,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum3",
+    "s": 4,
+    "cube": 25,
+    "limit": 300,
+    "seconds": 2.6,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 0.0,
+    "vars": 195,
+    "clauses": 1481,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum3",
+    "s": 4,
+    "cube": 26,
+    "limit": 300,
+    "seconds": 2.4,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 0.0,
+    "vars": 195,
+    "clauses": 1481,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum3",
+    "s": 4,
+    "cube": 27,
+    "limit": 300,
+    "seconds": 2.4,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 0.0,
+    "vars": 195,
+    "clauses": 1481,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum3",
+    "s": 4,
+    "cube": 28,
+    "limit": 300,
+    "seconds": 2.6,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 0.0,
+    "vars": 195,
+    "clauses": 1481,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum3",
+    "s": 4,
+    "cube": 29,
+    "limit": 300,
+    "seconds": 2.4,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 0.07,
+    "vars": 195,
+    "clauses": 1481,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum3",
+    "s": 4,
+    "cube": 30,
+    "limit": 300,
+    "seconds": 3.1,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 0.0,
+    "vars": 195,
+    "clauses": 1481,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum3",
+    "s": 4,
+    "cube": 31,
+    "limit": 300,
+    "seconds": 2.8,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 0.07,
+    "vars": 195,
+    "clauses": 1481,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum3",
+    "s": 4,
+    "cube": 32,
+    "limit": 300,
+    "seconds": 2.9,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 0.0,
+    "vars": 195,
+    "clauses": 1481,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum3",
+    "s": 4,
+    "cube": 33,
+    "limit": 300,
+    "seconds": 2.8,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 0.0,
+    "vars": 195,
+    "clauses": 1481,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum3",
+    "s": 4,
+    "cube": 34,
+    "limit": 300,
+    "seconds": 3.1,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 0.0,
+    "vars": 195,
+    "clauses": 1481,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum3",
+    "s": 4,
+    "cube": 35,
+    "limit": 300,
+    "seconds": 3.2,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 0.0,
+    "vars": 195,
+    "clauses": 1481,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum3",
+    "s": 4,
+    "cube": 36,
+    "limit": 300,
+    "seconds": 2.5,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 0.0,
+    "vars": 195,
+    "clauses": 1481,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum3",
+    "s": 4,
+    "cube": 37,
+    "limit": 300,
+    "seconds": 2.9,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 0.0,
+    "vars": 195,
+    "clauses": 1481,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum3",
+    "s": 4,
+    "cube": 38,
+    "limit": 300,
+    "seconds": 2.9,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 0.0,
+    "vars": 195,
+    "clauses": 1481,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum3",
+    "s": 4,
+    "cube": 39,
+    "limit": 300,
+    "seconds": 2.3,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 0.0,
+    "vars": 195,
+    "clauses": 1481,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum3",
+    "s": 4,
+    "cube": 40,
+    "limit": 300,
+    "seconds": 2.8,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 0.0,
+    "vars": 195,
+    "clauses": 1481,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum3",
+    "s": 4,
+    "cube": 41,
+    "limit": 300,
+    "seconds": 2.6,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 0.0,
+    "vars": 195,
+    "clauses": 1481,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum3",
+    "s": 4,
+    "cube": 42,
+    "limit": 300,
+    "seconds": 2.7,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 0.0,
+    "vars": 195,
+    "clauses": 1481,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum3",
+    "s": 4,
+    "cube": 43,
+    "limit": 300,
+    "seconds": 3.0,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 0.0,
+    "vars": 195,
+    "clauses": 1481,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum3",
+    "s": 4,
+    "cube": 44,
+    "limit": 300,
+    "seconds": 2.8,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 0.0,
+    "vars": 195,
+    "clauses": 1481,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum3",
+    "s": 4,
+    "cube": 45,
+    "limit": 300,
+    "seconds": 2.7,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 0.0,
+    "vars": 195,
+    "clauses": 1481,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum3",
+    "s": 4,
+    "cube": 46,
+    "limit": 300,
+    "seconds": 2.9,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 0.0,
+    "vars": 195,
+    "clauses": 1481,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum3",
+    "s": 4,
+    "cube": 47,
+    "limit": 300,
+    "seconds": 3.1,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 0.0,
+    "vars": 195,
+    "clauses": 1481,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum3",
+    "s": 4,
+    "cube": 48,
+    "limit": 300,
+    "seconds": 3.1,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 0.0,
+    "vars": 195,
+    "clauses": 1481,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum3",
+    "s": 4,
+    "cube": 49,
+    "limit": 300,
+    "seconds": 3.1,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 0.0,
+    "vars": 195,
+    "clauses": 1481,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum3",
+    "s": 4,
+    "cube": 50,
+    "limit": 300,
+    "seconds": 2.9,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 0.0,
+    "vars": 195,
+    "clauses": 1481,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum3",
+    "s": 4,
+    "cube": 51,
+    "limit": 300,
+    "seconds": 3.1,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 0.0,
+    "vars": 195,
+    "clauses": 1481,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum3",
+    "s": 4,
+    "cube": 52,
+    "limit": 300,
+    "seconds": 2.9,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 0.0,
+    "vars": 195,
+    "clauses": 1481,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum3",
+    "s": 4,
+    "cube": 53,
+    "limit": 300,
+    "seconds": 3.0,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 0.0,
+    "vars": 195,
+    "clauses": 1481,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum3",
+    "s": 4,
+    "cube": 54,
+    "limit": 300,
+    "seconds": 3.0,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 0.0,
+    "vars": 195,
+    "clauses": 1481,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum3",
+    "s": 4,
+    "cube": 55,
+    "limit": 300,
+    "seconds": 2.9,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 0.0,
+    "vars": 195,
+    "clauses": 1481,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum3",
+    "s": 4,
+    "cube": 56,
+    "limit": 300,
+    "seconds": 3.2,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 0.07,
+    "vars": 195,
+    "clauses": 1481,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum3",
+    "s": 4,
+    "cube": 57,
+    "limit": 300,
+    "seconds": 3.0,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 0.0,
+    "vars": 195,
+    "clauses": 1481,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum3",
+    "s": 4,
+    "cube": 58,
+    "limit": 300,
+    "seconds": 2.8,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 0.0,
+    "vars": 195,
+    "clauses": 1481,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum3",
+    "s": 4,
+    "cube": 59,
+    "limit": 300,
+    "seconds": 2.9,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 0.0,
+    "vars": 195,
+    "clauses": 1481,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum3",
+    "s": 4,
+    "cube": 60,
+    "limit": 300,
+    "seconds": 2.8,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 0.01,
+    "vars": 195,
+    "clauses": 1481,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum3",
+    "s": 4,
+    "cube": 61,
+    "limit": 300,
+    "seconds": 2.9,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 0.0,
+    "vars": 195,
+    "clauses": 1481,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum3",
+    "s": 4,
+    "cube": 62,
+    "limit": 300,
+    "seconds": 3.0,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 0.0,
+    "vars": 195,
+    "clauses": 1481,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum3",
+    "s": 4,
+    "cube": 63,
+    "limit": 300,
+    "seconds": 2.9,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 0.0,
+    "vars": 195,
+    "clauses": 1481,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum3",
+    "s": 4,
+    "cube": 64,
+    "limit": 300,
+    "seconds": 3.2,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 0.01,
+    "vars": 195,
+    "clauses": 1481,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum3",
+    "s": 4,
+    "cube": 65,
+    "limit": 300,
+    "seconds": 3.2,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 0.0,
+    "vars": 195,
+    "clauses": 1481,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum3",
+    "s": 4,
+    "cube": 66,
+    "limit": 300,
+    "seconds": 3.4,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 0.0,
+    "vars": 195,
+    "clauses": 1481,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum3",
+    "s": 4,
+    "cube": 67,
+    "limit": 300,
+    "seconds": 3.4,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 0.0,
+    "vars": 195,
+    "clauses": 1481,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum3",
+    "s": 4,
+    "cube": 68,
+    "limit": 300,
+    "seconds": 3.2,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 0.0,
+    "vars": 195,
+    "clauses": 1481,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum3",
+    "s": 4,
+    "cube": 69,
+    "limit": 300,
+    "seconds": 3.3,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 0.0,
+    "vars": 195,
+    "clauses": 1481,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum3",
+    "s": 4,
+    "cube": 70,
+    "limit": 300,
+    "seconds": 3.2,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 0.0,
+    "vars": 195,
+    "clauses": 1481,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum3",
+    "s": 4,
+    "cube": 71,
+    "limit": 300,
+    "seconds": 3.3,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 0.0,
+    "vars": 195,
+    "clauses": 1481,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum3",
+    "s": 4,
+    "cube": 72,
+    "limit": 300,
+    "seconds": 2.5,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 0.0,
+    "vars": 195,
+    "clauses": 1481,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum3",
+    "s": 4,
+    "cube": 73,
+    "limit": 300,
+    "seconds": 2.8,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 0.0,
+    "vars": 195,
+    "clauses": 1481,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum3",
+    "s": 4,
+    "cube": 74,
+    "limit": 300,
+    "seconds": 2.7,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 0.0,
+    "vars": 195,
+    "clauses": 1481,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum3",
+    "s": 4,
+    "cube": 75,
+    "limit": 300,
+    "seconds": 2.3,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 0.0,
+    "vars": 195,
+    "clauses": 1481,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum3",
+    "s": 4,
+    "cube": 76,
+    "limit": 300,
+    "seconds": 2.9,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 0.01,
+    "vars": 195,
+    "clauses": 1481,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum3",
+    "s": 4,
+    "cube": 77,
+    "limit": 300,
+    "seconds": 3.0,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 0.0,
+    "vars": 195,
+    "clauses": 1481,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum3",
+    "s": 4,
+    "cube": 78,
+    "limit": 300,
+    "seconds": 2.4,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 0.0,
+    "vars": 195,
+    "clauses": 1481,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum3",
+    "s": 4,
+    "cube": 79,
+    "limit": 300,
+    "seconds": 2.6,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 0.0,
+    "vars": 195,
+    "clauses": 1481,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum3",
+    "s": 4,
+    "cube": 80,
+    "limit": 300,
+    "seconds": 3.0,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 0.08,
+    "vars": 195,
+    "clauses": 1481,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum3",
+    "s": 4,
+    "cube": 81,
+    "limit": 300,
+    "seconds": 2.8,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 0.0,
+    "vars": 195,
+    "clauses": 1481,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum3",
+    "s": 4,
+    "cube": 82,
+    "limit": 300,
+    "seconds": 2.7,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 0.0,
+    "vars": 195,
+    "clauses": 1481,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum3",
+    "s": 4,
+    "cube": 83,
+    "limit": 300,
+    "seconds": 2.7,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 0.0,
+    "vars": 195,
+    "clauses": 1481,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum3",
+    "s": 4,
+    "cube": 84,
+    "limit": 300,
+    "seconds": 2.8,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 0.0,
+    "vars": 195,
+    "clauses": 1481,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum3",
+    "s": 4,
+    "cube": 85,
+    "limit": 300,
+    "seconds": 3.0,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 0.0,
+    "vars": 195,
+    "clauses": 1481,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum3",
+    "s": 4,
+    "cube": 86,
+    "limit": 300,
+    "seconds": 2.9,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 0.0,
+    "vars": 195,
+    "clauses": 1481,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum3",
+    "s": 4,
+    "cube": 87,
+    "limit": 300,
+    "seconds": 2.9,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 0.0,
+    "vars": 195,
+    "clauses": 1481,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum3",
+    "s": 4,
+    "cube": 88,
+    "limit": 300,
+    "seconds": 3.0,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 0.0,
+    "vars": 195,
+    "clauses": 1481,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum3",
+    "s": 4,
+    "cube": 89,
+    "limit": 300,
+    "seconds": 3.0,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 0.0,
+    "vars": 195,
+    "clauses": 1481,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum3",
+    "s": 4,
+    "cube": 90,
+    "limit": 300,
+    "seconds": 2.7,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 0.0,
+    "vars": 195,
+    "clauses": 1481,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum3",
+    "s": 4,
+    "cube": 91,
+    "limit": 300,
+    "seconds": 2.7,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 0.0,
+    "vars": 195,
+    "clauses": 1481,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum3",
+    "s": 4,
+    "cube": 92,
+    "limit": 300,
+    "seconds": 2.4,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 0.0,
+    "vars": 195,
+    "clauses": 1481,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum3",
+    "s": 4,
+    "cube": 93,
+    "limit": 300,
+    "seconds": 2.6,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 0.0,
+    "vars": 195,
+    "clauses": 1481,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum3",
+    "s": 4,
+    "cube": 94,
+    "limit": 300,
+    "seconds": 2.5,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 0.0,
+    "vars": 195,
+    "clauses": 1481,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum3",
+    "s": 4,
+    "cube": 95,
+    "limit": 300,
+    "seconds": 2.7,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 0.0,
+    "vars": 195,
+    "clauses": 1481,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum3",
+    "s": 4,
+    "cube": 96,
+    "limit": 300,
+    "seconds": 2.2,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 0.0,
+    "vars": 195,
+    "clauses": 1481,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum3",
+    "s": 4,
+    "cube": 97,
+    "limit": 300,
+    "seconds": 2.4,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 0.0,
+    "vars": 195,
+    "clauses": 1481,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum3",
+    "s": 4,
+    "cube": 98,
+    "limit": 300,
+    "seconds": 2.5,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 0.0,
+    "vars": 195,
+    "clauses": 1481,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum3",
+    "s": 4,
+    "cube": 99,
+    "limit": 300,
+    "seconds": 2.4,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 0.0,
+    "vars": 195,
+    "clauses": 1481,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum3",
+    "s": 4,
+    "cube": 100,
+    "limit": 300,
+    "seconds": 2.7,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 0.0,
+    "vars": 195,
+    "clauses": 1481,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum3",
+    "s": 4,
+    "cube": 101,
+    "limit": 300,
+    "seconds": 2.5,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 0.0,
+    "vars": 195,
+    "clauses": 1481,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum3",
+    "s": 4,
+    "cube": 102,
+    "limit": 300,
+    "seconds": 2.6,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 0.0,
+    "vars": 195,
+    "clauses": 1481,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum3",
+    "s": 4,
+    "cube": 103,
+    "limit": 300,
+    "seconds": 2.4,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 0.0,
+    "vars": 195,
+    "clauses": 1481,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum3",
+    "s": 4,
+    "cube": 104,
+    "limit": 300,
+    "seconds": 2.8,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 0.0,
+    "vars": 195,
+    "clauses": 1481,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum3",
+    "s": 4,
+    "cube": 105,
+    "limit": 300,
+    "seconds": 2.6,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 0.01,
+    "vars": 195,
+    "clauses": 1481,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum3",
+    "s": 4,
+    "cube": 106,
+    "limit": 300,
+    "seconds": 2.7,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 0.0,
+    "vars": 195,
+    "clauses": 1481,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum3",
+    "s": 4,
+    "cube": 107,
+    "limit": 300,
+    "seconds": 2.3,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 0.0,
+    "vars": 195,
+    "clauses": 1481,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum3",
+    "s": 4,
+    "cube": 108,
+    "limit": 300,
+    "seconds": 2.7,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 0.0,
+    "vars": 195,
+    "clauses": 1481,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum3",
+    "s": 4,
+    "cube": 109,
+    "limit": 300,
+    "seconds": 2.3,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 0.0,
+    "vars": 195,
+    "clauses": 1481,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum3",
+    "s": 4,
+    "cube": 110,
+    "limit": 300,
+    "seconds": 2.4,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 0.0,
+    "vars": 195,
+    "clauses": 1481,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum3",
+    "s": 4,
+    "cube": 111,
+    "limit": 300,
+    "seconds": 2.5,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 0.0,
+    "vars": 195,
+    "clauses": 1481,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum3",
+    "s": 4,
+    "cube": 112,
+    "limit": 300,
+    "seconds": 2.4,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 0.0,
+    "vars": 195,
+    "clauses": 1481,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum3",
+    "s": 4,
+    "cube": 113,
+    "limit": 300,
+    "seconds": 2.7,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 0.0,
+    "vars": 195,
+    "clauses": 1481,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum3",
+    "s": 4,
+    "cube": 114,
+    "limit": 300,
+    "seconds": 2.5,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 0.07,
+    "vars": 195,
+    "clauses": 1481,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum3",
+    "s": 4,
+    "cube": 115,
+    "limit": 300,
+    "seconds": 2.9,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 0.0,
+    "vars": 195,
+    "clauses": 1481,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum3",
+    "s": 4,
+    "cube": 116,
+    "limit": 300,
+    "seconds": 2.5,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 0.0,
+    "vars": 195,
+    "clauses": 1481,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum3",
+    "s": 4,
+    "cube": 117,
+    "limit": 300,
+    "seconds": 2.6,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 0.0,
+    "vars": 195,
+    "clauses": 1481,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum3",
+    "s": 4,
+    "cube": 118,
+    "limit": 300,
+    "seconds": 2.1,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 0.0,
+    "vars": 195,
+    "clauses": 1481,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum3",
+    "s": 4,
+    "cube": 119,
+    "limit": 300,
+    "seconds": 1.7,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 0.0,
+    "vars": 195,
+    "clauses": 1481,
+    "status": "unsat"
+   }
+  ],
+  "sum3@5": [
+   {
+    "kind": "sum3",
+    "s": 5,
+    "cube": 0,
+    "limit": 300,
+    "seconds": 2.9,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 0.01,
+    "vars": 239,
+    "clauses": 1909,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum3",
+    "s": 5,
+    "cube": 1,
+    "limit": 300,
+    "seconds": 2.8,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 0.0,
+    "vars": 239,
+    "clauses": 1909,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum3",
+    "s": 5,
+    "cube": 2,
+    "limit": 300,
+    "seconds": 2.7,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 0.08,
+    "vars": 239,
+    "clauses": 1909,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum3",
+    "s": 5,
+    "cube": 3,
+    "limit": 300,
+    "seconds": 3.0,
+    "sat": true,
+    "solver": "cadical195",
+    "solve_seconds": 0.0,
+    "vars": 239,
+    "clauses": 1909,
+    "verified": true,
+    "status": "sat_verified"
+   },
+   {
+    "kind": "sum3",
+    "s": 5,
+    "cube": 4,
+    "limit": 300,
+    "seconds": 3.0,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 0.08,
+    "vars": 239,
+    "clauses": 1909,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum3",
+    "s": 5,
+    "cube": 5,
+    "limit": 300,
+    "seconds": 2.5,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 0.07,
+    "vars": 239,
+    "clauses": 1909,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum3",
+    "s": 5,
+    "cube": 6,
+    "limit": 300,
+    "seconds": 2.2,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 0.01,
+    "vars": 239,
+    "clauses": 1909,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum3",
+    "s": 5,
+    "cube": 7,
+    "limit": 300,
+    "seconds": 2.0,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 0.01,
+    "vars": 239,
+    "clauses": 1909,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum3",
+    "s": 5,
+    "cube": 8,
+    "limit": 300,
+    "seconds": 2.0,
+    "sat": true,
+    "solver": "cadical195",
+    "solve_seconds": 0.0,
+    "vars": 239,
+    "clauses": 1909,
+    "verified": true,
+    "status": "sat_verified"
+   },
+   {
+    "kind": "sum3",
+    "s": 5,
+    "cube": 9,
+    "limit": 300,
+    "seconds": 1.8,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 0.0,
+    "vars": 239,
+    "clauses": 1909,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum3",
+    "s": 5,
+    "cube": 10,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum3",
+    "s": 5,
+    "cube": 11,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum3",
+    "s": 5,
+    "cube": 12,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum3",
+    "s": 5,
+    "cube": 13,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum3",
+    "s": 5,
+    "cube": 14,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum3",
+    "s": 5,
+    "cube": 15,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum3",
+    "s": 5,
+    "cube": 16,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum3",
+    "s": 5,
+    "cube": 17,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum3",
+    "s": 5,
+    "cube": 18,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum3",
+    "s": 5,
+    "cube": 19,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum3",
+    "s": 5,
+    "cube": 20,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum3",
+    "s": 5,
+    "cube": 21,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum3",
+    "s": 5,
+    "cube": 22,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum3",
+    "s": 5,
+    "cube": 23,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum3",
+    "s": 5,
+    "cube": 24,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum3",
+    "s": 5,
+    "cube": 25,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum3",
+    "s": 5,
+    "cube": 26,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum3",
+    "s": 5,
+    "cube": 27,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum3",
+    "s": 5,
+    "cube": 28,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum3",
+    "s": 5,
+    "cube": 29,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum3",
+    "s": 5,
+    "cube": 30,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum3",
+    "s": 5,
+    "cube": 31,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum3",
+    "s": 5,
+    "cube": 32,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum3",
+    "s": 5,
+    "cube": 33,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum3",
+    "s": 5,
+    "cube": 34,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum3",
+    "s": 5,
+    "cube": 35,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum3",
+    "s": 5,
+    "cube": 36,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum3",
+    "s": 5,
+    "cube": 37,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum3",
+    "s": 5,
+    "cube": 38,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum3",
+    "s": 5,
+    "cube": 39,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum3",
+    "s": 5,
+    "cube": 40,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum3",
+    "s": 5,
+    "cube": 41,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum3",
+    "s": 5,
+    "cube": 42,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum3",
+    "s": 5,
+    "cube": 43,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum3",
+    "s": 5,
+    "cube": 44,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum3",
+    "s": 5,
+    "cube": 45,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum3",
+    "s": 5,
+    "cube": 46,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum3",
+    "s": 5,
+    "cube": 47,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum3",
+    "s": 5,
+    "cube": 48,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum3",
+    "s": 5,
+    "cube": 49,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum3",
+    "s": 5,
+    "cube": 50,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum3",
+    "s": 5,
+    "cube": 51,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum3",
+    "s": 5,
+    "cube": 52,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum3",
+    "s": 5,
+    "cube": 53,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum3",
+    "s": 5,
+    "cube": 54,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum3",
+    "s": 5,
+    "cube": 55,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum3",
+    "s": 5,
+    "cube": 56,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum3",
+    "s": 5,
+    "cube": 57,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum3",
+    "s": 5,
+    "cube": 58,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum3",
+    "s": 5,
+    "cube": 59,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum3",
+    "s": 5,
+    "cube": 60,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum3",
+    "s": 5,
+    "cube": 61,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum3",
+    "s": 5,
+    "cube": 62,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum3",
+    "s": 5,
+    "cube": 63,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum3",
+    "s": 5,
+    "cube": 64,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum3",
+    "s": 5,
+    "cube": 65,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum3",
+    "s": 5,
+    "cube": 66,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum3",
+    "s": 5,
+    "cube": 67,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum3",
+    "s": 5,
+    "cube": 68,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum3",
+    "s": 5,
+    "cube": 69,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum3",
+    "s": 5,
+    "cube": 70,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum3",
+    "s": 5,
+    "cube": 71,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum3",
+    "s": 5,
+    "cube": 72,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum3",
+    "s": 5,
+    "cube": 73,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum3",
+    "s": 5,
+    "cube": 74,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum3",
+    "s": 5,
+    "cube": 75,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum3",
+    "s": 5,
+    "cube": 76,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum3",
+    "s": 5,
+    "cube": 77,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum3",
+    "s": 5,
+    "cube": 78,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum3",
+    "s": 5,
+    "cube": 79,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum3",
+    "s": 5,
+    "cube": 80,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum3",
+    "s": 5,
+    "cube": 81,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum3",
+    "s": 5,
+    "cube": 82,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum3",
+    "s": 5,
+    "cube": 83,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum3",
+    "s": 5,
+    "cube": 84,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum3",
+    "s": 5,
+    "cube": 85,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum3",
+    "s": 5,
+    "cube": 86,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum3",
+    "s": 5,
+    "cube": 87,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum3",
+    "s": 5,
+    "cube": 88,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum3",
+    "s": 5,
+    "cube": 89,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum3",
+    "s": 5,
+    "cube": 90,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum3",
+    "s": 5,
+    "cube": 91,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum3",
+    "s": 5,
+    "cube": 92,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum3",
+    "s": 5,
+    "cube": 93,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum3",
+    "s": 5,
+    "cube": 94,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum3",
+    "s": 5,
+    "cube": 95,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum3",
+    "s": 5,
+    "cube": 96,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum3",
+    "s": 5,
+    "cube": 97,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum3",
+    "s": 5,
+    "cube": 98,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum3",
+    "s": 5,
+    "cube": 99,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum3",
+    "s": 5,
+    "cube": 100,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum3",
+    "s": 5,
+    "cube": 101,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum3",
+    "s": 5,
+    "cube": 102,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum3",
+    "s": 5,
+    "cube": 103,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum3",
+    "s": 5,
+    "cube": 104,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum3",
+    "s": 5,
+    "cube": 105,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum3",
+    "s": 5,
+    "cube": 106,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum3",
+    "s": 5,
+    "cube": 107,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum3",
+    "s": 5,
+    "cube": 108,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum3",
+    "s": 5,
+    "cube": 109,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum3",
+    "s": 5,
+    "cube": 110,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum3",
+    "s": 5,
+    "cube": 111,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum3",
+    "s": 5,
+    "cube": 112,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum3",
+    "s": 5,
+    "cube": 113,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum3",
+    "s": 5,
+    "cube": 114,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum3",
+    "s": 5,
+    "cube": 115,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum3",
+    "s": 5,
+    "cube": 116,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum3",
+    "s": 5,
+    "cube": 117,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum3",
+    "s": 5,
+    "cube": 118,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum3",
+    "s": 5,
+    "cube": 119,
+    "status": "not_run"
+   }
+  ],
+  "sum4@9": [
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 0,
+    "limit": 300,
+    "seconds": 38.6,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 36.16,
+    "vars": 696,
+    "clauses": 8042,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 1,
+    "limit": 300,
+    "seconds": 41.8,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 38.79,
+    "vars": 696,
+    "clauses": 8042,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 2,
+    "limit": 300,
+    "seconds": 32.0,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 29.6,
+    "vars": 696,
+    "clauses": 8042,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 3,
+    "limit": 300,
+    "seconds": 4.1,
+    "sat": true,
+    "solver": "cadical195",
+    "solve_seconds": 0.99,
+    "vars": 696,
+    "clauses": 8042,
+    "verified": true,
+    "status": "sat_verified"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 4,
+    "limit": 300,
+    "seconds": 4.5,
+    "sat": true,
+    "solver": "cadical195",
+    "solve_seconds": 1.3,
+    "vars": 696,
+    "clauses": 8042,
+    "verified": true,
+    "status": "sat_verified"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 5,
+    "limit": 300,
+    "seconds": 38.1,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 34.83,
+    "vars": 696,
+    "clauses": 8042,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 6,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 7,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 8,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 9,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 10,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 11,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 12,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 13,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 14,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 15,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 16,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 17,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 18,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 19,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 20,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 21,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 22,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 23,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 24,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 25,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 26,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 27,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 28,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 29,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 30,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 31,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 32,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 33,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 34,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 35,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 36,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 37,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 38,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 39,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 40,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 41,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 42,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 43,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 44,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 45,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 46,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 47,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 48,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 49,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 50,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 51,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 52,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 53,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 54,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 55,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 56,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 57,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 58,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 59,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 60,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 61,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 62,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 63,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 64,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 65,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 66,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 67,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 68,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 69,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 70,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 71,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 72,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 73,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 74,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 75,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 76,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 77,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 78,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 79,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 80,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 81,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 82,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 83,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 84,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 85,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 86,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 87,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 88,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 89,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 90,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 91,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 92,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 93,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 94,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 95,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 96,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 97,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 98,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 99,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 100,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 101,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 102,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 103,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 104,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 105,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 106,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 107,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 108,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 109,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 110,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 111,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 112,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 113,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 114,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 115,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 116,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 117,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 118,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 119,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 120,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 121,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 122,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 123,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 124,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 125,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 126,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 127,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 128,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 129,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 130,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 131,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 132,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 133,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 134,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 135,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 136,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 137,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 138,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 139,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 140,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 141,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 142,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 143,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 144,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 145,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 146,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 147,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 148,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 149,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 150,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 151,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 152,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 153,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 154,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 155,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 156,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 157,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 158,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 159,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 160,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 161,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 162,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 163,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 164,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 165,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 166,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 167,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 168,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 169,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 170,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 171,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 172,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 173,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 174,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 175,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 176,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 177,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 178,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 179,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 180,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 181,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 182,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 183,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 184,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 185,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 186,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 187,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 188,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 189,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 190,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 191,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 192,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 193,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 194,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 195,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 196,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 197,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 198,
+    "status": "not_run"
+   },
+   {
+    "kind": "sum4",
+    "s": 9,
+    "cube": 199,
+    "status": "not_run"
+   }
+  ],
+  "f41@9": [
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 0,
+    "limit": 300,
+    "seconds": 22.8,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 20.41,
+    "vars": 696,
+    "clauses": 8042,
+    "status": "unsat"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 1,
+    "limit": 300,
+    "seconds": 27.9,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 26.12,
+    "vars": 696,
+    "clauses": 8042,
+    "status": "unsat"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 2,
+    "limit": 300,
+    "seconds": 27.6,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 24.97,
+    "vars": 696,
+    "clauses": 8042,
+    "status": "unsat"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 3,
+    "limit": 300,
+    "seconds": 2.6,
+    "sat": true,
+    "solver": "cadical195",
+    "solve_seconds": 0.13,
+    "vars": 696,
+    "clauses": 8042,
+    "verified": true,
+    "status": "sat_verified"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 4,
+    "limit": 300,
+    "seconds": 3.3,
+    "sat": true,
+    "solver": "cadical195",
+    "solve_seconds": 1.12,
+    "vars": 696,
+    "clauses": 8042,
+    "verified": true,
+    "status": "sat_verified"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 5,
+    "limit": 300,
+    "seconds": 28.3,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 26.12,
+    "vars": 696,
+    "clauses": 8042,
+    "status": "unsat"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 6,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 7,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 8,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 9,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 10,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 11,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 12,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 13,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 14,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 15,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 16,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 17,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 18,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 19,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 20,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 21,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 22,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 23,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 24,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 25,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 26,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 27,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 28,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 29,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 30,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 31,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 32,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 33,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 34,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 35,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 36,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 37,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 38,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 39,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 40,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 41,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 42,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 43,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 44,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 45,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 46,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 47,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 48,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 49,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 50,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 51,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 52,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 53,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 54,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 55,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 56,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 57,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 58,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 59,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 60,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 61,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 62,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 63,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 64,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 65,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 66,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 67,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 68,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 69,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 70,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 71,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 72,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 73,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 74,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 75,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 76,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 77,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 78,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 79,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 80,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 81,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 82,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 83,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 84,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 85,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 86,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 87,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 88,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 89,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 90,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 91,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 92,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 93,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 94,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 95,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 96,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 97,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 98,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 99,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 100,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 101,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 102,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 103,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 104,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 105,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 106,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 107,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 108,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 109,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 110,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 111,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 112,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 113,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 114,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 115,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 116,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 117,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 118,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 119,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 120,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 121,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 122,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 123,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 124,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 125,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 126,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 127,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 128,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 129,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 130,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 131,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 132,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 133,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 134,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 135,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 136,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 137,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 138,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 139,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 140,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 141,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 142,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 143,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 144,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 145,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 146,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 147,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 148,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 149,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 150,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 151,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 152,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 153,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 154,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 155,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 156,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 157,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 158,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 159,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 160,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 161,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 162,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 163,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 164,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 165,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 166,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 167,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 168,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 169,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 170,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 171,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 172,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 173,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 174,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 175,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 176,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 177,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 178,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 179,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 180,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 181,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 182,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 183,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 184,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 185,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 186,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 187,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 188,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 189,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 190,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 191,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 192,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 193,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 194,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 195,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 196,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 197,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 198,
+    "status": "not_run"
+   },
+   {
+    "kind": "f41",
+    "s": 9,
+    "cube": 199,
+    "status": "not_run"
+   }
+  ],
+  "sum4@8": [
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 0,
+    "limit": 300,
+    "seconds": 5.8,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 3.38,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 1,
+    "limit": 300,
+    "seconds": 6.5,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 3.98,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 2,
+    "limit": 300,
+    "seconds": 6.2,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 3.82,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 3,
+    "limit": 300,
+    "seconds": 8.2,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 5.89,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 4,
+    "limit": 300,
+    "seconds": 5.5,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 3.39,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 5,
+    "limit": 300,
+    "seconds": 4.1,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 1.99,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 6,
+    "limit": 300,
+    "seconds": 8.1,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 5.42,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 7,
+    "limit": 300,
+    "seconds": 6.8,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 4.09,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 8,
+    "limit": 300,
+    "seconds": 11.5,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 8.91,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 9,
+    "limit": 300,
+    "seconds": 7.3,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 4.38,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 10,
+    "limit": 300,
+    "seconds": 8.2,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 5.51,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 11,
+    "limit": 300,
+    "seconds": 8.0,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 4.62,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 12,
+    "limit": 300,
+    "seconds": 8.5,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 5.12,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 13,
+    "limit": 300,
+    "seconds": 9.9,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 6.67,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 14,
+    "limit": 300,
+    "seconds": 6.9,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 3.68,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 15,
+    "limit": 300,
+    "seconds": 6.5,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 3.72,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 16,
+    "limit": 300,
+    "seconds": 6.6,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 4.0,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 17,
+    "limit": 300,
+    "seconds": 6.4,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 3.6,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 18,
+    "limit": 300,
+    "seconds": 9.4,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 6.32,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 19,
+    "limit": 300,
+    "seconds": 6.6,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 3.9,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 20,
+    "limit": 300,
+    "seconds": 6.9,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 4.28,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 21,
+    "limit": 300,
+    "seconds": 5.7,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 3.08,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 22,
+    "limit": 300,
+    "seconds": 6.5,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 3.68,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 23,
+    "limit": 300,
+    "seconds": 8.1,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 5.31,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 24,
+    "limit": 300,
+    "seconds": 7.1,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 4.3,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 25,
+    "limit": 300,
+    "seconds": 8.9,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 6.28,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 26,
+    "limit": 300,
+    "seconds": 7.9,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 5.01,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 27,
+    "limit": 300,
+    "seconds": 7.1,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 4.01,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 28,
+    "limit": 300,
+    "seconds": 10.3,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 7.78,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 29,
+    "limit": 300,
+    "seconds": 7.0,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 4.0,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 30,
+    "limit": 300,
+    "seconds": 6.1,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 3.48,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 31,
+    "limit": 300,
+    "seconds": 7.0,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 3.88,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 32,
+    "limit": 300,
+    "seconds": 6.7,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 3.89,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 33,
+    "limit": 300,
+    "seconds": 6.9,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 3.99,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 34,
+    "limit": 300,
+    "seconds": 7.3,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 4.48,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 35,
+    "limit": 300,
+    "seconds": 6.3,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 3.67,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 36,
+    "limit": 300,
+    "seconds": 7.7,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 4.69,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 37,
+    "limit": 300,
+    "seconds": 7.8,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 4.6,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 38,
+    "limit": 300,
+    "seconds": 8.1,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 4.91,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 39,
+    "limit": 300,
+    "seconds": 7.0,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 3.82,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 40,
+    "limit": 300,
+    "seconds": 8.5,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 5.1,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 41,
+    "limit": 300,
+    "seconds": 6.1,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 2.51,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 42,
+    "limit": 300,
+    "seconds": 6.9,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 3.51,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 43,
+    "limit": 300,
+    "seconds": 7.6,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 4.91,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 44,
+    "limit": 300,
+    "seconds": 6.9,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 4.37,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 45,
+    "limit": 300,
+    "seconds": 10.6,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 7.9,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 46,
+    "limit": 300,
+    "seconds": 9.1,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 6.0,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 47,
+    "limit": 300,
+    "seconds": 8.8,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 5.7,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 48,
+    "limit": 300,
+    "seconds": 8.4,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 5.1,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 49,
+    "limit": 300,
+    "seconds": 7.8,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 4.29,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 50,
+    "limit": 300,
+    "seconds": 9.0,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 5.49,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 51,
+    "limit": 300,
+    "seconds": 6.8,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 3.21,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 52,
+    "limit": 300,
+    "seconds": 8.9,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 5.49,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 53,
+    "limit": 300,
+    "seconds": 9.6,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 6.21,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 54,
+    "limit": 300,
+    "seconds": 6.6,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 3.2,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 55,
+    "limit": 300,
+    "seconds": 7.3,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 4.28,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 56,
+    "limit": 300,
+    "seconds": 7.0,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 3.7,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 57,
+    "limit": 300,
+    "seconds": 7.2,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 3.52,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 58,
+    "limit": 300,
+    "seconds": 9.0,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 5.7,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 59,
+    "limit": 300,
+    "seconds": 6.9,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 4.0,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 60,
+    "limit": 300,
+    "seconds": 6.0,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 3.21,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 61,
+    "limit": 300,
+    "seconds": 6.3,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 3.26,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 62,
+    "limit": 300,
+    "seconds": 5.9,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 2.8,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 63,
+    "limit": 300,
+    "seconds": 9.9,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 6.8,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 64,
+    "limit": 300,
+    "seconds": 6.9,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 3.68,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 65,
+    "limit": 300,
+    "seconds": 6.9,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 3.62,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 66,
+    "limit": 300,
+    "seconds": 7.1,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 3.72,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 67,
+    "limit": 300,
+    "seconds": 6.3,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 3.08,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 68,
+    "limit": 300,
+    "seconds": 9.6,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 6.3,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 69,
+    "limit": 300,
+    "seconds": 7.1,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 3.72,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 70,
+    "limit": 300,
+    "seconds": 7.7,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 4.31,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 71,
+    "limit": 300,
+    "seconds": 7.2,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 4.12,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 72,
+    "limit": 300,
+    "seconds": 6.3,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 2.92,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 73,
+    "limit": 300,
+    "seconds": 8.6,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 5.5,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 74,
+    "limit": 300,
+    "seconds": 5.9,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 3.4,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 75,
+    "limit": 300,
+    "seconds": 6.4,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 3.59,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 76,
+    "limit": 300,
+    "seconds": 5.9,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 3.11,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 77,
+    "limit": 300,
+    "seconds": 5.3,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 2.9,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 78,
+    "limit": 300,
+    "seconds": 8.6,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 6.27,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 79,
+    "limit": 300,
+    "seconds": 5.4,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 2.87,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 80,
+    "limit": 300,
+    "seconds": 5.1,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 2.4,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 81,
+    "limit": 300,
+    "seconds": 5.7,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 3.27,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 82,
+    "limit": 300,
+    "seconds": 6.7,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 3.88,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 83,
+    "limit": 300,
+    "seconds": 5.9,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 3.21,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 84,
+    "limit": 300,
+    "seconds": 6.4,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 3.61,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 85,
+    "limit": 300,
+    "seconds": 6.7,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 3.9,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 86,
+    "limit": 300,
+    "seconds": 6.6,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 3.91,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 87,
+    "limit": 300,
+    "seconds": 5.0,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 2.3,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 88,
+    "limit": 300,
+    "seconds": 5.2,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 2.62,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 89,
+    "limit": 300,
+    "seconds": 5.9,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 3.21,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 90,
+    "limit": 300,
+    "seconds": 5.9,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 3.29,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 91,
+    "limit": 300,
+    "seconds": 6.2,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 3.42,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 92,
+    "limit": 300,
+    "seconds": 5.0,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 2.32,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 93,
+    "limit": 300,
+    "seconds": 6.9,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 4.29,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 94,
+    "limit": 300,
+    "seconds": 6.0,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 3.7,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 95,
+    "limit": 300,
+    "seconds": 6.6,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 3.8,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 96,
+    "limit": 300,
+    "seconds": 7.9,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 4.92,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 97,
+    "limit": 300,
+    "seconds": 7.0,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 3.8,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 98,
+    "limit": 300,
+    "seconds": 6.7,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 3.91,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 99,
+    "limit": 300,
+    "seconds": 6.3,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 3.11,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 100,
+    "limit": 300,
+    "seconds": 8.7,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 5.91,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 101,
+    "limit": 300,
+    "seconds": 7.5,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 4.71,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 102,
+    "limit": 300,
+    "seconds": 6.6,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 4.2,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 103,
+    "limit": 300,
+    "seconds": 7.4,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 5.28,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 104,
+    "limit": 300,
+    "seconds": 9.3,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 6.8,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 105,
+    "limit": 300,
+    "seconds": 9.6,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 7.3,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 106,
+    "limit": 300,
+    "seconds": 10.5,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 7.71,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 107,
+    "limit": 300,
+    "seconds": 9.1,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 6.21,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 108,
+    "limit": 300,
+    "seconds": 12.8,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 9.33,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 109,
+    "limit": 300,
+    "seconds": 8.8,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 5.2,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 110,
+    "limit": 300,
+    "seconds": 9.4,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 6.31,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 111,
+    "limit": 300,
+    "seconds": 8.3,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 5.41,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 112,
+    "limit": 300,
+    "seconds": 8.5,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 5.79,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 113,
+    "limit": 300,
+    "seconds": 10.8,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 8.2,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 114,
+    "limit": 300,
+    "seconds": 10.5,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 8.02,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 115,
+    "limit": 300,
+    "seconds": 9.3,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 6.4,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 116,
+    "limit": 300,
+    "seconds": 9.9,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 7.2,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 117,
+    "limit": 300,
+    "seconds": 9.2,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 6.49,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 118,
+    "limit": 300,
+    "seconds": 12.9,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 9.39,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 119,
+    "limit": 300,
+    "seconds": 8.9,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 5.52,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 120,
+    "limit": 300,
+    "seconds": 9.2,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 6.39,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 121,
+    "limit": 300,
+    "seconds": 7.0,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 4.3,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 122,
+    "limit": 300,
+    "seconds": 7.9,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 5.4,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 123,
+    "limit": 300,
+    "seconds": 12.0,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 8.9,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 124,
+    "limit": 300,
+    "seconds": 9.5,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 7.02,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 125,
+    "limit": 300,
+    "seconds": 10.5,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 7.92,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 126,
+    "limit": 300,
+    "seconds": 7.8,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 5.32,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 127,
+    "limit": 300,
+    "seconds": 9.6,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 6.6,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 128,
+    "limit": 300,
+    "seconds": 16.4,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 13.91,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 129,
+    "limit": 300,
+    "seconds": 9.3,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 6.31,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 130,
+    "limit": 300,
+    "seconds": 8.3,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 5.58,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 131,
+    "limit": 300,
+    "seconds": 9.2,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 5.99,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 132,
+    "limit": 300,
+    "seconds": 8.3,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 5.27,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 133,
+    "limit": 300,
+    "seconds": 9.1,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 5.79,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 134,
+    "limit": 300,
+    "seconds": 10.4,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 7.48,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 135,
+    "limit": 300,
+    "seconds": 9.9,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 6.9,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 136,
+    "limit": 300,
+    "seconds": 10.4,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 7.32,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 137,
+    "limit": 300,
+    "seconds": 9.9,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 6.22,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 138,
+    "limit": 300,
+    "seconds": 9.2,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 6.01,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 139,
+    "limit": 300,
+    "seconds": 10.6,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 7.08,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 140,
+    "limit": 300,
+    "seconds": 8.6,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 5.41,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 141,
+    "limit": 300,
+    "seconds": 9.1,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 6.39,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 142,
+    "limit": 300,
+    "seconds": 8.6,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 5.98,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 143,
+    "limit": 300,
+    "seconds": 15.0,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 12.91,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 144,
+    "limit": 300,
+    "seconds": 8.6,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 6.42,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 145,
+    "limit": 300,
+    "seconds": 7.6,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 4.78,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 146,
+    "limit": 300,
+    "seconds": 9.5,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 6.0,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 147,
+    "limit": 300,
+    "seconds": 7.1,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 3.82,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 148,
+    "limit": 300,
+    "seconds": 14.4,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 11.59,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 149,
+    "limit": 300,
+    "seconds": 7.6,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 4.9,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 150,
+    "limit": 300,
+    "seconds": 6.9,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 3.81,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 151,
+    "limit": 300,
+    "seconds": 5.5,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 2.5,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 152,
+    "limit": 300,
+    "seconds": 6.8,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 3.6,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 153,
+    "limit": 300,
+    "seconds": 8.4,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 5.59,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 154,
+    "limit": 300,
+    "seconds": 5.7,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 2.8,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 155,
+    "limit": 300,
+    "seconds": 6.8,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 3.89,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 156,
+    "limit": 300,
+    "seconds": 5.6,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 2.89,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 157,
+    "limit": 300,
+    "seconds": 6.2,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 3.31,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 158,
+    "limit": 300,
+    "seconds": 9.0,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 6.51,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 159,
+    "limit": 300,
+    "seconds": 5.6,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 3.09,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 160,
+    "limit": 300,
+    "seconds": 6.3,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 3.4,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 161,
+    "limit": 300,
+    "seconds": 6.9,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 4.08,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 162,
+    "limit": 300,
+    "seconds": 5.6,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 2.8,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 163,
+    "limit": 300,
+    "seconds": 8.7,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 5.98,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 164,
+    "limit": 300,
+    "seconds": 4.5,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 2.28,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 165,
+    "limit": 300,
+    "seconds": 5.6,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 3.39,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 166,
+    "limit": 300,
+    "seconds": 5.5,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 3.27,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 167,
+    "limit": 300,
+    "seconds": 4.6,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 2.41,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 168,
+    "limit": 300,
+    "seconds": 8.5,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 6.1,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 169,
+    "limit": 300,
+    "seconds": 5.5,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 3.1,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 170,
+    "limit": 300,
+    "seconds": 6.7,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 3.99,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 171,
+    "limit": 300,
+    "seconds": 7.3,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 4.61,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 172,
+    "limit": 300,
+    "seconds": 5.7,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 3.1,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 173,
+    "limit": 300,
+    "seconds": 8.1,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 5.22,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 174,
+    "limit": 300,
+    "seconds": 5.6,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 2.49,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 175,
+    "limit": 300,
+    "seconds": 6.4,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 3.21,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 176,
+    "limit": 300,
+    "seconds": 4.8,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 2.6,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 177,
+    "limit": 300,
+    "seconds": 4.6,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 2.6,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 178,
+    "limit": 300,
+    "seconds": 7.5,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 5.29,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 179,
+    "limit": 300,
+    "seconds": 5.2,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 2.9,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 180,
+    "limit": 300,
+    "seconds": 5.0,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 2.59,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 181,
+    "limit": 300,
+    "seconds": 5.9,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 3.6,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 182,
+    "limit": 300,
+    "seconds": 6.1,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 3.38,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 183,
+    "limit": 300,
+    "seconds": 6.2,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 3.6,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 184,
+    "limit": 300,
+    "seconds": 5.0,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 2.51,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 185,
+    "limit": 300,
+    "seconds": 4.8,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 2.2,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 186,
+    "limit": 300,
+    "seconds": 6.0,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 3.19,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 187,
+    "limit": 300,
+    "seconds": 4.9,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 2.33,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 188,
+    "limit": 300,
+    "seconds": 4.1,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 2.09,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 189,
+    "limit": 300,
+    "seconds": 4.8,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 2.39,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 190,
+    "limit": 300,
+    "seconds": 5.1,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 2.79,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 191,
+    "limit": 300,
+    "seconds": 5.7,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 3.5,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 192,
+    "limit": 300,
+    "seconds": 4.9,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 2.3,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 193,
+    "limit": 300,
+    "seconds": 5.1,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 2.58,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 194,
+    "limit": 300,
+    "seconds": 6.3,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 3.6,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 195,
+    "limit": 300,
+    "seconds": 5.7,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 2.9,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 196,
+    "limit": 300,
+    "seconds": 4.4,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 2.38,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 197,
+    "limit": 300,
+    "seconds": 4.6,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 1.81,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 198,
+    "limit": 300,
+    "seconds": 4.0,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 1.51,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   },
+   {
+    "kind": "sum4",
+    "s": 8,
+    "cube": 199,
+    "limit": 300,
+    "seconds": 3.7,
+    "sat": false,
+    "solver": "cadical195",
+    "solve_seconds": 1.52,
+    "vars": 618,
+    "clauses": 6843,
+    "status": "unsat"
+   }
+  ],
+  "f51@11": [
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 0,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.1
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 1,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.2
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 2,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.1
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 3,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.1
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 4,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.1
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 5,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.1
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 6,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.1
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 7,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.2
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 8,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.2
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 9,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.1
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 10,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.2
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 11,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.1
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 12,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.2
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 13,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.2
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 14,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.2
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 15,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.2
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 16,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.1
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 17,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.2
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 18,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.6
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 19,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.6
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 20,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.7
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 21,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.6
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 22,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.7
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 23,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.6
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 24,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.1
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 25,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.1
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 26,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.1
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 27,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.2
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 28,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.1
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 29,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.1
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 30,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.1
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 31,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.1
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 32,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.2
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 33,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.2
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 34,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.1
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 35,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.1
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 36,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.1
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 37,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.0
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 38,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.1
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 39,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.2
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 40,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.1
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 41,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.1
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 42,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.2
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 43,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.1
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 44,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.1
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 45,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.2
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 46,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.1
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 47,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.2
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 48,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 762.0
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 49,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 762.0
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 50,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 761.8
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 51,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 761.7
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 52,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 761.7
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 53,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 761.6
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 54,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.6
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 55,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.6
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 56,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.6
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 57,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.6
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 58,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.6
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 59,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.6
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 60,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.1
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 61,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.1
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 62,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.1
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 63,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.1
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 64,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.2
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 65,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.2
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 66,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.1
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 67,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.1
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 68,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.1
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 69,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.2
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 70,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.1
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 71,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.1
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 72,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.2
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 73,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.2
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 74,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.2
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 75,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.1
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 76,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.1
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 77,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.2
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 78,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.1
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 79,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.2
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 80,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.2
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 81,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.2
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 82,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.1
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 83,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.0
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 84,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.5
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 85,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.6
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 86,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.6
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 87,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.6
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 88,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.6
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 89,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.5
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 90,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.2
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 91,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.1
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 92,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.2
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 93,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.2
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 94,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.1
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 95,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.2
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 96,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.1
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 97,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.2
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 98,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.1
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 99,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.1
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 100,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.2
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 101,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.1
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 102,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.1
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 103,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.1
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 104,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.1
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 105,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.2
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 106,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.2
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 107,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.2
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 108,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.1
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 109,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.1
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 110,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.2
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 111,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.1
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 112,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.1
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 113,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.1
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 114,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.1
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 115,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.2
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 116,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.2
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 117,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.1
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 118,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.1
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 119,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.1
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 120,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 301.3
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 121,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 301.3
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 122,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 301.4
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 123,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 301.3
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 124,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 301.3
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 125,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 301.3
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 126,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 304.0
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 127,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 304.0
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 128,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 304.0
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 129,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 304.0
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 130,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 304.0
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 131,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 304.0
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 132,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 305.3
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 133,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 305.3
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 134,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 305.3
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 135,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 305.3
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 136,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 305.3
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 137,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 305.3
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 138,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 304.6
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 139,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 304.7
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 140,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 304.6
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 141,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 304.6
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 142,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 304.6
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 143,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 304.7
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 144,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 1031.1
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 145,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 1030.8
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 146,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 1030.8
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 147,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 1030.7
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 148,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 1030.7
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 149,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 1030.6
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 150,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 304.8
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 151,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 304.8
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 152,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 304.9
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 153,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 304.9
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 154,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 304.9
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 155,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 304.9
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 156,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 334.9
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 157,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 334.9
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 158,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 334.8
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 159,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 334.8
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 160,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 334.8
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 161,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 334.8
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 162,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.7
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 163,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.7
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 164,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.7
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 165,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.7
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 166,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.6
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 167,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.7
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 168,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.1
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 169,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.1
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 170,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.2
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 171,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.2
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 172,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.1
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 173,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.1
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 174,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.1
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 175,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.1
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 176,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.1
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 177,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.1
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 178,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.1
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 179,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.1
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 180,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.1
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 181,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.1
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 182,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.1
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 183,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.1
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 184,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.2
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 185,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.1
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 186,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.1
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 187,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.1
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 188,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.1
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 189,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.1
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 190,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.2
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 191,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.1
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 192,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.1
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 193,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.1
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 194,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.1
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 195,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.1
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 196,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.1
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 197,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.1
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 198,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.1
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 199,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.1
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 200,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.2
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 201,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.1
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 202,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.1
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 203,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.1
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 204,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.1
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 205,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.1
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 206,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.2
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 207,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.1
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 208,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.1
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 209,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.1
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 210,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.1
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 211,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.1
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 212,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.1
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 213,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.1
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 214,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.1
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 215,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.2
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 216,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.1
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 217,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.1
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 218,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.1
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 219,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.1
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 220,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.2
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 221,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.1
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 222,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.1
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 223,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.1
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 224,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.1
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 225,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.2
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 226,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.1
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 227,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.1
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 228,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.1
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 229,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.1
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 230,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.1
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 231,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.1
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 232,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.1
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 233,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.1
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 234,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.1
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 235,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.2
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 236,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.1
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 237,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.1
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 238,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.1
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 239,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.1
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 240,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.1
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 241,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.1
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 242,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.1
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 243,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.1
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 244,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.2
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 245,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.2
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 246,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.1
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 247,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.1
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 248,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.1
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 249,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.1
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 250,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.1
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 251,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.1
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 252,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.1
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 253,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.1
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 254,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.1
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 255,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.1
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 256,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.1
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 257,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.1
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 258,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.1
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 259,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.1
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 260,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.1
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 261,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.1
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 262,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.1
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 263,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.1
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 264,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.1
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 265,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.1
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 266,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.1
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 267,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.1
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 268,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.1
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 269,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.1
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 270,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.1
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 271,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.1
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 272,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.1
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 273,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.1
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 274,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.1
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 275,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.1
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 276,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.1
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 277,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.1
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 278,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.1
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 279,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.1
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 280,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.1
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 281,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.2
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 282,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.1
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 283,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.0
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 284,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.1
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 285,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.1
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 286,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.1
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 287,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.1
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 288,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.1
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 289,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.1
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 290,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.1
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 291,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.2
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 292,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.2
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 293,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.1
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 294,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.1
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 295,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.1
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 296,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.1
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 297,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.1
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 298,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.1
+   },
+   {
+    "kind": "f51",
+    "s": 11,
+    "cube": 299,
+    "limit": 300,
+    "status": "timeout",
+    "seconds": 300.1
+   }
+  ]
+ },
+ "circuits": {
+  "sum3@5/cube3": {
+   "n": 3,
+   "gates": [
+    [
+     0,
+     1,
+     [
+      0,
+      0,
+      0,
+      1
+     ]
+    ],
+    [
+     0,
+     1,
+     [
+      0,
+      1,
+      1,
+      0
+     ]
+    ],
+    [
+     2,
+     4,
+     [
+      0,
+      0,
+      0,
+      1
+     ]
+    ],
+    [
+     2,
+     4,
+     [
+      0,
+      1,
+      1,
+      0
+     ]
+    ],
+    [
+     3,
+     5,
+     [
+      0,
+      1,
+      1,
+      1
+     ]
+    ]
+   ],
+   "outs": [
+    [
+     6,
+     0
+    ],
+    [
+     7,
+     0
+    ],
+    [
+     -1,
+     0
+    ]
+   ]
+  },
+  "sum3@5/cube8": {
+   "n": 3,
+   "gates": [
+    [
+     0,
+     1,
+     [
+      0,
+      0,
+      0,
+      1
+     ]
+    ],
+    [
+     0,
+     2,
+     [
+      0,
+      1,
+      1,
+      0
+     ]
+    ],
+    [
+     1,
+     4,
+     [
+      0,
+      1,
+      1,
+      0
+     ]
+    ],
+    [
+     2,
+     5,
+     [
+      0,
+      0,
+      1,
+      0
+     ]
+    ],
+    [
+     3,
+     6,
+     [
+      0,
+      1,
+      1,
+      0
+     ]
+    ]
+   ],
+   "outs": [
+    [
+     5,
+     0
+    ],
+    [
+     7,
+     0
+    ],
+    [
+     -1,
+     0
+    ]
+   ]
+  },
+  "sum4@9/cube3": {
+   "n": 4,
+   "gates": [
+    [
+     0,
+     1,
+     [
+      0,
+      0,
+      0,
+      1
+     ]
+    ],
+    [
+     0,
+     1,
+     [
+      0,
+      1,
+      1,
+      0
+     ]
+    ],
+    [
+     2,
+     3,
+     [
+      0,
+      0,
+      0,
+      1
+     ]
+    ],
+    [
+     4,
+     6,
+     [
+      0,
+      1,
+      1,
+      0
+     ]
+    ],
+    [
+     4,
+     6,
+     [
+      0,
+      0,
+      0,
+      1
+     ]
+    ],
+    [
+     2,
+     3,
+     [
+      0,
+      1,
+      1,
+      0
+     ]
+    ],
+    [
+     5,
+     9,
+     [
+      0,
+      1,
+      1,
+      0
+     ]
+    ],
+    [
+     9,
+     10,
+     [
+      0,
+      0,
+      1,
+      0
+     ]
+    ],
+    [
+     7,
+     11,
+     [
+      0,
+      1,
+      1,
+      0
+     ]
+    ]
+   ],
+   "outs": [
+    [
+     10,
+     0
+    ],
+    [
+     12,
+     0
+    ],
+    [
+     8,
+     0
+    ]
+   ]
+  },
+  "sum4@9/cube4": {
+   "n": 4,
+   "gates": [
+    [
+     0,
+     1,
+     [
+      0,
+      0,
+      0,
+      1
+     ]
+    ],
+    [
+     0,
+     1,
+     [
+      0,
+      1,
+      1,
+      1
+     ]
+    ],
+    [
+     1,
+     2,
+     [
+      0,
+      1,
+      1,
+      0
+     ]
+    ],
+    [
+     0,
+     6,
+     [
+      0,
+      1,
+      1,
+      0
+     ]
+    ],
+    [
+     3,
+     7,
+     [
+      0,
+      1,
+      1,
+      0
+     ]
+    ],
+    [
+     2,
+     8,
+     [
+      0,
+      1,
+      1,
+      0
+     ]
+    ],
+    [
+     7,
+     9,
+     [
+      0,
+      0,
+      0,
+      1
+     ]
+    ],
+    [
+     4,
+     10,
+     [
+      0,
+      0,
+      0,
+      1
+     ]
+    ],
+    [
+     5,
+     10,
+     [
+      0,
+      1,
+      1,
+      0
+     ]
+    ]
+   ],
+   "outs": [
+    [
+     8,
+     0
+    ],
+    [
+     12,
+     0
+    ],
+    [
+     11,
+     0
+    ]
+   ]
+  },
+  "f41@9/cube3": {
+   "n": 4,
+   "gates": [
+    [
+     0,
+     1,
+     [
+      0,
+      0,
+      0,
+      1
+     ]
+    ],
+    [
+     0,
+     1,
+     [
+      0,
+      1,
+      1,
+      0
+     ]
+    ],
+    [
+     3,
+     5,
+     [
+      0,
+      1,
+      1,
+      0
+     ]
+    ],
+    [
+     2,
+     6,
+     [
+      0,
+      1,
+      1,
+      0
+     ]
+    ],
+    [
+     0,
+     7,
+     [
+      0,
+      1,
+      1,
+      1
+     ]
+    ],
+    [
+     5,
+     7,
+     [
+      0,
+      1,
+      1,
+      0
+     ]
+    ],
+    [
+     6,
+     9,
+     [
+      0,
+      1,
+      1,
+      1
+     ]
+    ],
+    [
+     4,
+     10,
+     [
+      0,
+      1,
+      1,
+      0
+     ]
+    ],
+    [
+     8,
+     11,
+     [
+      0,
+      0,
+      1,
+      0
+     ]
+    ]
+   ],
+   "outs": [
+    [
+     7,
+     1
+    ],
+    [
+     11,
+     0
+    ],
+    [
+     12,
+     0
+    ]
+   ]
+  },
+  "f41@9/cube4": {
+   "n": 4,
+   "gates": [
+    [
+     0,
+     1,
+     [
+      0,
+      0,
+      0,
+      1
+     ]
+    ],
+    [
+     0,
+     1,
+     [
+      0,
+      1,
+      1,
+      1
+     ]
+    ],
+    [
+     2,
+     5,
+     [
+      0,
+      1,
+      1,
+      0
+     ]
+    ],
+    [
+     2,
+     3,
+     [
+      0,
+      1,
+      1,
+      0
+     ]
+    ],
+    [
+     4,
+     6,
+     [
+      0,
+      1,
+      1,
+      0
+     ]
+    ],
+    [
+     7,
+     8,
+     [
+      0,
+      0,
+      1,
+      0
+     ]
+    ],
+    [
+     3,
+     8,
+     [
+      0,
+      1,
+      1,
+      0
+     ]
+    ],
+    [
+     6,
+     9,
+     [
+      0,
+      1,
+      1,
+      0
+     ]
+    ],
+    [
+     5,
+     11,
+     [
+      0,
+      0,
+      1,
+      0
+     ]
+    ]
+   ],
+   "outs": [
+    [
+     10,
+     1
+    ],
+    [
+     11,
+     0
+    ],
+    [
+     12,
+     0
+    ]
+   ]
+  }
+ },
+ "verdict": "PARTIAL",
+ "minutes": 277.3
+}

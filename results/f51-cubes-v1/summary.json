@@ -1,0 +1,64 @@
+{
+ "contract": "mv2-compete-result-v1",
+ "name": "f51-cubes-v1",
+ "id": "2d54bc7ea25f",
+ "field": "research",
+ "run": "20261203T210915Z-research",
+ "kind": "compete",
+ "status": "ok",
+ "reason": "",
+ "host": "dell",
+ "image": "python:3.12",
+ "started_at": "2026-12-05T02:27:24.102355+00:00",
+ "finished_at": "2026-12-05T07:37:18.953932+00:00",
+ "duration_seconds": 18594,
+ "limits": {
+  "cpu": 2.0,
+  "memory_gb": 2.0,
+  "timeout_minutes": 330.0
+ },
+ "peak_memory_gb": 0.22,
+ "network": {
+  "setup": true,
+  "run": true
+ },
+ "steps": [
+  {
+   "step": "setup-01-pip",
+   "cmd": "pip install python-sat",
+   "exit": 0,
+   "seconds": 10
+  },
+  {
+   "step": "setup-02-python",
+   "cmd": "python -c \"import urllib.request as u; u.urlretrieve('https://raw.githubusercontent.com/munimtechnologies/sum-circuit-search/313ccf466d8a9140586655c2674ef3d1780eb163/stagecore.py', 'stagecore.py')\"",
+   "exit": 0,
+   "seconds": 0
+  },
+  {
+   "step": "run-01-python",
+   "cmd": "python -m unittest -v test_f51cubes",
+   "exit": 0,
+   "seconds": 3
+  },
+  {
+   "step": "run-02-python",
+   "cmd": "python job_f51cubes.py --out-dir /out --workers 6 --control-limit 300 --main-limit 300 --budget-minutes 300",
+   "exit": 0,
+   "seconds": 16642
+  }
+ ],
+ "out_files": [
+  "results-f51cubes.json"
+ ],
+ "out_files_total": 1,
+ "out_skipped": [],
+ "upload_skipped": [],
+ "summary_tail": "[run-02-python stdout] 8, \"limit\": 300, \"status\": \"timeout\", \"seconds\": 300.1}\n{\"kind\": \"f51\", \"s\": 11, \"cube\": 289, \"limit\": 300, \"status\": \"timeout\", \"seconds\": 300.1}\n{\"kind\": \"f51\", \"s\": 11, \"cube\": 290, \"limit\": 300, \"status\": \"timeout\", \"seconds\": 300.1}\n{\"kind\": \"f51\", \"s\": 11, \"cube\": 291, \"limit\": 300, \"status\": \"timeout\", \"seconds\": 300.2}\n{\"kind\": \"f51\", \"s\": 11, \"cube\": 292, \"limit\": 300, \"status\": \"timeout\", \"seconds\": 300.2}\n{\"kind\": \"f51\", \"s\": 11, \"cube\": 293, \"limit\": 300, \"status\": \"timeout\", \"seconds\": 300.1}\n{\"kind\": \"f51\", \"s\": 11, \"cube\": 295, \"limit\": 300, \"status\": \"timeout\", \"seconds\": 300.1}\n{\"kind\": \"f51\", \"s\": 11, \"cube\": 294, \"limit\": 300, \"status\": \"timeout\", \"seconds\": 300.1}\n{\"kind\": \"f51\", \"s\": 11, \"cube\": 296, \"limit\": 300, \"status\": \"timeout\", \"seconds\": 300.1}\n{\"kind\": \"f51\", \"s\": 11, \"cube\": 297, \"limit\": 300, \"status\": \"timeout\", \"seconds\": 300.1}\n{\"kind\": \"f51\", \"s\": 11, \"cube\": 299, \"limit\": 300, \"status\": \"timeout\", \"seconds\": 300.1}\n{\"kind\": \"f51\", \"s\": 11, \"cube\": 298, \"limit\": 300, \"status\": \"timeout\", \"seconds\": 300.1}\nFAMILY f51@11 {\"cubes\": 300, \"tally\": {\"timeout\": 300}, \"all_unsat\": false, \"any_sat_verified\": false, \"wall_seconds\": 16254.9}\nVERDICT PARTIAL\n",
+ "paths": {
+  "workdir": "/work (copy of E:\\MV2-Pursuit\\work\\20261203T210915Z-research\\compete\\f51-cubes)",
+  "out": "/out -> out/",
+  "data": "/data (docker volume mv2c-data-f51-cubes, kept for later jobs)"
+ },
+ "note": ""
+}
