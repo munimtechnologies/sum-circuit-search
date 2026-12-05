@@ -1,0 +1,48 @@
+{
+ "about": "Sandwich bound on the 24 two-column shapes search 3 (sum-twocol-search-v1) left open. Written by hand on 2026-12-05 from the derivation in THEORY-TWOCOL-OPEN24.md; twocol24_sandwich.py recomputes every field and test_twocol24_sandwich.py checks that they agree. MV2 of Munim, Inc.; made with AI agents working in MV2's name; not checked by a human expert. CC BY 4.0.",
+ "facts": {
+  "S4": 9,
+  "S5": 11,
+  "lower_bounds": {
+   "1,5": {"value": 11, "why": "set the weight-0 bit to 0: the rest counts 5 bits, size(SUM_5) = 11"},
+   "2,4": {"value": 11, "why": "identify the two weight-0 bits: the rest counts 5 bits, size(SUM_5) = 11"},
+   "3,3": {"value": 10, "why": "fix one weight-0 bit to 0 (one gate), identify the other two weight-0 bits: the rest counts 4 bits, size(SUM_4) = 9"},
+   "4,2": {"value": 11, "why": "size(SUM_4) + 2: fix both weight-1 bits to 0 (gate elimination)"},
+   "5,1": {"value": 12, "why": "size(SUM_5) + 1: fix the weight-1 bit to 0 (gate elimination)"}
+  }
+ },
+ "counts": {
+  "closed": 7,
+  "closed_if_L3_3_ge_11": 1,
+  "closed_if_L3_3_ge_13": 3,
+  "closed_if_L4_2_ge_13": 2,
+  "closed_if_L4_2_ge_15": 2,
+  "closed_if_L5_1_ge_14": 9
+ },
+ "shapes": [
+  {"id": 1, "inputs": "P@0+D@0+P@1+P@1+P@1", "outputs": "P@0+D@1+P@2", "a": 3, "b": 3, "max_value": 9, "n_d_in": 1, "s_max": 8, "sat_no_circuit_up_to": 7, "dec": 3, "lb_composite": 10, "lb_sandwich": 6, "threshold": 13, "status": "closed_if_L3_3_ge_13", "window": [8, 8], "decoder_checked": true},
+  {"id": 2, "inputs": "P@0+P@0+P@0+D@0+P@1", "outputs": "P@0+P@1+D@1", "a": 5, "b": 1, "max_value": 7, "n_d_in": 1, "s_max": 8, "sat_no_circuit_up_to": 7, "dec": 4, "lb_composite": 12, "lb_sandwich": 7, "threshold": 14, "status": "closed_if_L5_1_ge_14", "window": [8, 8], "decoder_checked": true},
+  {"id": 3, "inputs": "P@0+P@0+P@0+P@0+P@0+P@1", "outputs": "P@0+P@0+P@1+P@2", "a": 5, "b": 1, "max_value": 7, "n_d_in": 0, "s_max": 8, "sat_no_circuit_up_to": 7, "dec": 5, "lb_composite": 12, "lb_sandwich": 7, "threshold": 14, "status": "closed_if_L5_1_ge_14", "window": [8, 8], "decoder_checked": true},
+  {"id": 4, "inputs": "P@0+P@0+P@0+P@0+P@0+P@1", "outputs": "P@0+P@1+P@1+P@1", "a": 5, "b": 1, "max_value": 7, "n_d_in": 0, "s_max": 8, "sat_no_circuit_up_to": 7, "dec": 5, "lb_composite": 12, "lb_sandwich": 7, "threshold": 14, "status": "closed_if_L5_1_ge_14", "window": [8, 8], "decoder_checked": true},
+  {"id": 5, "inputs": "P@0+P@0+P@0+P@0+P@0+P@1", "outputs": "P@0+P@1+P@1+P@2", "a": 5, "b": 1, "max_value": 7, "n_d_in": 0, "s_max": 8, "sat_no_circuit_up_to": 7, "dec": 3, "lb_composite": 12, "lb_sandwich": 9, "threshold": 12, "status": "closed", "window": null, "decoder_checked": true},
+  {"id": 6, "inputs": "P@0+P@0+P@0+P@0+P@1+P@1", "outputs": "P@0+P@0+P@1+P@2", "a": 4, "b": 2, "max_value": 8, "n_d_in": 0, "s_max": 8, "sat_no_circuit_up_to": 7, "dec": 6, "lb_composite": 11, "lb_sandwich": 5, "threshold": 15, "status": "closed_if_L4_2_ge_15", "window": [8, 8], "decoder_checked": true},
+  {"id": 7, "inputs": "P@0+P@0+P@0+P@0+P@1+P@1", "outputs": "P@0+P@1+P@1+P@2", "a": 4, "b": 2, "max_value": 8, "n_d_in": 0, "s_max": 8, "sat_no_circuit_up_to": 7, "dec": 4, "lb_composite": 11, "lb_sandwich": 7, "threshold": 13, "status": "closed_if_L4_2_ge_13", "window": [8, 8], "decoder_checked": true},
+  {"id": 8, "inputs": "P@0+P@0+P@0+P@1+P@1+P@1", "outputs": "P@0+P@1+P@1+P@2", "a": 3, "b": 3, "max_value": 9, "n_d_in": 0, "s_max": 8, "sat_no_circuit_up_to": 7, "dec": 4, "lb_composite": 10, "lb_sandwich": 6, "threshold": 13, "status": "closed_if_L3_3_ge_13", "window": [8, 8], "decoder_checked": true},
+  {"id": 9, "inputs": "P@0+P@1+P@1+P@1+P@1+P@1", "outputs": "P@0+P@1+P@2+P@2", "a": 1, "b": 5, "max_value": 11, "n_d_in": 0, "s_max": 8, "sat_no_circuit_up_to": 7, "dec": 2, "lb_composite": 11, "lb_sandwich": 9, "threshold": 11, "status": "closed", "window": null, "decoder_checked": true},
+  {"id": 10, "inputs": "P@0+P@0+P@0+P@0+P@0+P@1", "outputs": "D@0+P@1+P@2", "a": 5, "b": 1, "max_value": 7, "n_d_in": 0, "s_max": 9, "sat_no_circuit_up_to": 8, "dec": 4, "lb_composite": 12, "lb_sandwich": 8, "threshold": 14, "status": "closed_if_L5_1_ge_14", "window": [9, 9], "decoder_checked": true},
+  {"id": 11, "inputs": "P@0+P@0+P@0+P@0+P@0+P@1", "outputs": "P@0+D@0+P@2", "a": 5, "b": 1, "max_value": 7, "n_d_in": 0, "s_max": 9, "sat_no_circuit_up_to": 8, "dec": 4, "lb_composite": 12, "lb_sandwich": 8, "threshold": 14, "status": "closed_if_L5_1_ge_14", "window": [9, 9], "decoder_checked": true},
+  {"id": 12, "inputs": "P@0+P@0+P@0+P@0+P@0+P@1", "outputs": "P@0+D@1+P@2", "a": 5, "b": 1, "max_value": 7, "n_d_in": 0, "s_max": 9, "sat_no_circuit_up_to": 8, "dec": 2, "lb_composite": 12, "lb_sandwich": 10, "threshold": 12, "status": "closed", "window": null, "decoder_checked": true},
+  {"id": 13, "inputs": "P@0+P@0+P@0+P@0+P@0+P@1", "outputs": "P@0+P@1+D@1", "a": 5, "b": 1, "max_value": 7, "n_d_in": 0, "s_max": 9, "sat_no_circuit_up_to": 7, "dec": 4, "lb_composite": 12, "lb_sandwich": 8, "threshold": 14, "status": "closed_if_L5_1_ge_14", "window": [8, 9], "decoder_checked": true},
+  {"id": 14, "inputs": "P@0+P@0+P@0+P@0+P@0+P@1", "outputs": "P@0+P@1+D@2", "a": 5, "b": 1, "max_value": 7, "n_d_in": 0, "s_max": 9, "sat_no_circuit_up_to": 8, "dec": 0, "lb_composite": 12, "lb_sandwich": 12, "threshold": 10, "status": "closed", "window": null, "decoder_checked": true},
+  {"id": 15, "inputs": "P@0+P@0+P@0+P@0+P@1+P@1", "outputs": "D@0+P@1+P@2", "a": 4, "b": 2, "max_value": 8, "n_d_in": 0, "s_max": 9, "sat_no_circuit_up_to": 8, "dec": 5, "lb_composite": 11, "lb_sandwich": 6, "threshold": 15, "status": "closed_if_L4_2_ge_15", "window": [9, 9], "decoder_checked": true},
+  {"id": 16, "inputs": "P@0+P@0+P@0+P@0+P@1+P@1", "outputs": "P@0+D@1+P@2", "a": 4, "b": 2, "max_value": 8, "n_d_in": 0, "s_max": 9, "sat_no_circuit_up_to": 6, "dec": 3, "lb_composite": 11, "lb_sandwich": 8, "threshold": 13, "status": "closed_if_L4_2_ge_13", "window": [8, 9], "decoder_checked": true},
+  {"id": 17, "inputs": "P@0+P@0+P@0+P@0+P@1+P@1", "outputs": "P@0+P@1+D@2", "a": 4, "b": 2, "max_value": 8, "n_d_in": 0, "s_max": 9, "sat_no_circuit_up_to": 8, "dec": 1, "lb_composite": 11, "lb_sandwich": 10, "threshold": 11, "status": "closed", "window": null, "decoder_checked": true},
+  {"id": 18, "inputs": "P@0+P@0+P@0+P@1+P@1+P@1", "outputs": "P@0+D@1+P@2", "a": 3, "b": 3, "max_value": 9, "n_d_in": 0, "s_max": 9, "sat_no_circuit_up_to": 8, "dec": 3, "lb_composite": 10, "lb_sandwich": 7, "threshold": 13, "status": "closed_if_L3_3_ge_13", "window": [9, 9], "decoder_checked": true},
+  {"id": 19, "inputs": "P@0+P@0+P@0+P@1+P@1+P@1", "outputs": "P@0+P@1+D@2", "a": 3, "b": 3, "max_value": 9, "n_d_in": 0, "s_max": 9, "sat_no_circuit_up_to": 8, "dec": 1, "lb_composite": 10, "lb_sandwich": 9, "threshold": 11, "status": "closed_if_L3_3_ge_11", "window": [9, 9], "decoder_checked": true},
+  {"id": 20, "inputs": "P@0+P@0+P@1+P@1+P@1+P@1", "outputs": "P@0+P@1+D@2", "a": 2, "b": 4, "max_value": 10, "n_d_in": 0, "s_max": 9, "sat_no_circuit_up_to": 8, "dec": 1, "lb_composite": 11, "lb_sandwich": 10, "threshold": 11, "status": "closed", "window": null, "decoder_checked": true},
+  {"id": 21, "inputs": "P@0+D@0+D@0+P@1", "outputs": "P@0+P@1+P@2", "a": 5, "b": 1, "max_value": 7, "n_d_in": 2, "s_max": 11, "sat_no_circuit_up_to": 8, "dec": 0, "lb_composite": 12, "lb_sandwich": 10, "threshold": 14, "status": "closed_if_L5_1_ge_14", "window": [10, 11], "decoder_checked": true},
+  {"id": 22, "inputs": "P@0+P@1+P@1+P@1+P@1+P@1", "outputs": "P@0+P@1+D@2", "a": 1, "b": 5, "max_value": 11, "n_d_in": 0, "s_max": 9, "sat_no_circuit_up_to": 8, "dec": 1, "lb_composite": 11, "lb_sandwich": 10, "threshold": 11, "status": "closed", "window": null, "decoder_checked": true},
+  {"id": 23, "inputs": "P@0+P@0+P@0+D@0+P@1", "outputs": "P@0+P@1+P@2", "a": 5, "b": 1, "max_value": 7, "n_d_in": 1, "s_max": 12, "sat_no_circuit_up_to": 8, "dec": 0, "lb_composite": 12, "lb_sandwich": 11, "threshold": 14, "status": "closed_if_L5_1_ge_14", "window": [11, 12], "decoder_checked": true},
+  {"id": 24, "inputs": "P@0+P@0+P@0+P@0+P@0+P@1", "outputs": "P@0+P@1+P@2", "a": 5, "b": 1, "max_value": 7, "n_d_in": 0, "s_max": 13, "sat_no_circuit_up_to": 8, "dec": 0, "lb_composite": 12, "lb_sandwich": 12, "threshold": 14, "status": "closed_if_L5_1_ge_14", "window": [12, 13], "decoder_checked": true}
+ ]
+}
