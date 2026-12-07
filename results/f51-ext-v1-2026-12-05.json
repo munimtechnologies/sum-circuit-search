@@ -1,0 +1,20 @@
+{
+ "job": "f51-ext-v1",
+ "plan": "PLAN-F51-EXT-2026-12-05.md",
+ "machine": "Inspiron (Ubuntu, 4 threads), systemd unit mv2-f51-ext-v1, started 2026-12-05T20:08:10Z, finished 2026-12-05T20:30:10Z, DONE exit=0",
+ "source": "Transcribed verbatim from the job's printed result lines, relayed by MV2's hands (MT Code thread on the Inspiron) on 2026-12-06; the job's own results-f51ext.json (7,219 bytes) and f51ext_B.cnf (1,086,808 bytes) stay on the Inspiron. Hands-relayed, not copied file-for-file.",
+ "B_cnf_sha256": "3e7abf4936a9c79816e6ca6bd5b426d4d30b2033399503864a87a26d9a08263d",
+ "B_cnf_size": [710, 55134],
+ "controls_ok": true,
+ "runs": [
+  {"step": "A1", "spec": {"n": 2, "k": 3, "m": 2, "c1": 0, "c2": 1, "solver": "cadical195"}, "limit": 300, "seconds": 0.4, "sat": true, "solver": "cadical195", "vars": 81, "clauses": 661, "lifted_gates": 5, "phases_ok": true, "lifted_ok": true, "status": "sat_verified"},
+  {"step": "A2", "spec": {"n": 2, "k": 2, "m": 2, "c1": 0, "c2": 1, "solver": "cadical195"}, "limit": 300, "seconds": 0.5, "sat": false, "solver": "cadical195", "vars": 55, "clauses": 339, "status": "unsat"},
+  {"step": "A3", "spec": {"n": 4, "k": 9, "m": 3, "c1": 0, "c2": 1, "solver": "cadical195"}, "limit": 1800, "seconds": 52.3, "sat": true, "solver": "cadical195", "vars": 710, "clauses": 55134, "lifted_gates": 11, "phases_ok": true, "lifted_ok": true, "status": "sat_verified"},
+  {"step": "A4", "spec": {"n": 4, "k": 8, "m": 3, "c1": 0, "c2": 1, "solver": "cadical195"}, "limit": 1800, "seconds": 43.8, "sat": false, "solver": "cadical195", "vars": 599, "clauses": 40026, "status": "unsat"},
+  {"step": "A5", "spec": {"n": 4, "k": 8, "m": 3, "c1": 1, "c2": 2, "solver": "cadical195"}, "limit": 1800, "seconds": 36.8, "sat": false, "solver": "cadical195", "vars": 599, "clauses": 40026, "status": "unsat"},
+  {"step": "B", "spec": {"n": 4, "k": 9, "m": 3, "c1": 1, "c2": 2, "solver": "cadical195"}, "limit": 18000, "seconds": 805.1, "sat": false, "solver": "cadical195", "vars": 710, "clauses": 55134, "status": "unsat"},
+  {"step": "B", "spec": {"n": 4, "k": 9, "m": 3, "c1": 1, "c2": 2, "solver": "glucose4"}, "limit": 18000, "seconds": 1185.6, "sat": false, "solver": "glucose4", "vars": 710, "clauses": 55134, "status": "unsat"}
+ ],
+ "verdict": "F51_GE_12_SO_SUM6_GE_14",
+ "verdict_meaning": "Both solvers answered UNSAT for Ext(4,9,3; 1->2). By Lemma E and Lemma 0' this says size(F(5,1)) >= 12 and size(SUM_6) >= 14. Uncertified solver answers; proof checking is job f51-cert-v1 (PLAN-F51-CERT-2026-12-07.md)."
+}

@@ -1,0 +1,355 @@
+{
+ "version": "sum-circuit-search v1",
+ "params": {
+  "out_dir": "/out",
+  "max_wires": 6,
+  "minutes": 1080.0,
+  "step_timeout": 14400.0,
+  "shape_budget": 21600.0,
+  "workers": 4,
+  "solvers": "cadical195,glucose4"
+ },
+ "sanity": [
+  {
+   "name": "full_adder",
+   "s": 5,
+   "found": true,
+   "seconds": 0.3,
+   "solver": "cadical195",
+   "timeout": false,
+   "error": ""
+  },
+  {
+   "name": "stockmeyer",
+   "s": 4,
+   "found": true,
+   "seconds": 0.3,
+   "solver": "cadical195",
+   "timeout": false,
+   "error": ""
+  },
+  {
+   "name": "mdfa_prime",
+   "s": 6,
+   "found": true,
+   "seconds": 0.3,
+   "solver": "cadical195",
+   "timeout": false,
+   "error": ""
+  },
+  {
+   "name": "mdfa",
+   "s": 8,
+   "found": true,
+   "seconds": 3.3,
+   "solver": "cadical195",
+   "timeout": false,
+   "error": ""
+  },
+  {
+   "name": "pair_xor",
+   "s": 1,
+   "found": true,
+   "seconds": 0.3,
+   "solver": "cadical195",
+   "timeout": false,
+   "error": ""
+  }
+ ],
+ "extend": [
+  {
+   "name": "mdfa_prime",
+   "known_size": 6,
+   "searched": [
+    4,
+    5
+   ],
+   "status": "unsat_all",
+   "found_size": null,
+   "circuit": null,
+   "no_circuit_up_to": 5,
+   "steps": [
+    {
+     "s": 4,
+     "sat": false,
+     "seconds": 0.2,
+     "solver": "cadical195",
+     "vars": 326,
+     "clauses": 3007
+    },
+    {
+     "s": 5,
+     "sat": false,
+     "seconds": 0.2,
+     "solver": "cadical195",
+     "vars": 396,
+     "clauses": 3820
+    }
+   ]
+  }
+ ],
+ "stats_for_verdicts": {
+  "n_shapes": 10,
+  "by_status": {
+   "barrier_holds": 3,
+   "open": 7
+  },
+  "n_profitable": 0,
+  "profitable": [],
+  "sanity_all_found": true,
+  "full_adder_shape": null,
+  "mdfa_shape": null,
+  "n_s_max_le_8": 3,
+  "n_s_max_le_8_decided": 2,
+  "by_in_wires": {
+   "1": {
+    "n": 0,
+    "decided": 0,
+    "profitable": 0
+   },
+   "2": {
+    "n": 0,
+    "decided": 0,
+    "profitable": 0
+   },
+   "3": {
+    "n": 0,
+    "decided": 0,
+    "profitable": 0
+   },
+   "4": {
+    "n": 0,
+    "decided": 0,
+    "profitable": 0
+   },
+   "5": {
+    "n": 0,
+    "decided": 0,
+    "profitable": 0
+   },
+   "6": {
+    "n": 10,
+    "decided": 3,
+    "profitable": 0
+   }
+  },
+  "minutes": 681.1
+ },
+ "shapes": [
+  {
+   "inputs": "P@0+P@0+P@0+P@0+D@0",
+   "outputs": "P@0+P@0+D@1",
+   "in_wires": 6,
+   "out_wires": 4,
+   "phi_diff": 9.0,
+   "s_max": 8,
+   "status": "barrier_holds",
+   "no_circuit_up_to": 8,
+   "found_size": null,
+   "circuit": null,
+   "steps": [
+    {
+     "s": 8,
+     "sat": false,
+     "seconds": 14310.1,
+     "solver": "cadical195",
+     "vars": 2032,
+     "clauses": 31080
+    }
+   ]
+  },
+  {
+   "inputs": "P@0+P@0+P@0+P@0+D@0",
+   "outputs": "P@0+P@1+D@1",
+   "in_wires": 6,
+   "out_wires": 4,
+   "phi_diff": 9.0,
+   "s_max": 8,
+   "status": "barrier_holds",
+   "no_circuit_up_to": 8,
+   "found_size": null,
+   "circuit": null,
+   "steps": [
+    {
+     "s": 8,
+     "sat": false,
+     "seconds": 4311.7,
+     "solver": "cadical195",
+     "vars": 2032,
+     "clauses": 31100
+    }
+   ]
+  },
+  {
+   "inputs": "P@0+P@0+P@0+P@0+P@0+P@0",
+   "outputs": "P@0+P@0+P@1+P@1",
+   "in_wires": 6,
+   "out_wires": 4,
+   "phi_diff": 9.0,
+   "s_max": 8,
+   "status": "open",
+   "no_circuit_up_to": 7,
+   "found_size": null,
+   "circuit": null,
+   "steps": [
+    {
+     "s": 8,
+     "timeout": true,
+     "seconds": 14400.1
+    }
+   ]
+  },
+  {
+   "inputs": "P@0+P@0+P@0+P@0+D@0",
+   "outputs": "D@0+D@1",
+   "in_wires": 6,
+   "out_wires": 4,
+   "phi_diff": 10.0,
+   "s_max": 9,
+   "status": "open",
+   "no_circuit_up_to": 8,
+   "found_size": null,
+   "circuit": null,
+   "steps": [
+    {
+     "s": 9,
+     "timeout": true,
+     "seconds": 14400.0
+    }
+   ]
+  },
+  {
+   "inputs": "P@0+P@0+P@0+P@0+P@0+P@0",
+   "outputs": "D@0+P@1+P@1",
+   "in_wires": 6,
+   "out_wires": 4,
+   "phi_diff": 10.0,
+   "s_max": 9,
+   "status": "open",
+   "no_circuit_up_to": 8,
+   "found_size": null,
+   "circuit": null,
+   "steps": [
+    {
+     "s": 9,
+     "timeout": true,
+     "seconds": 14441.4
+    }
+   ]
+  },
+  {
+   "inputs": "P@0+P@0+P@0+P@0+P@0+P@0",
+   "outputs": "D@0+P@1+P@2",
+   "in_wires": 6,
+   "out_wires": 4,
+   "phi_diff": 10.0,
+   "s_max": 9,
+   "status": "open",
+   "no_circuit_up_to": 8,
+   "found_size": null,
+   "circuit": null,
+   "steps": [
+    {
+     "s": 9,
+     "timeout": true,
+     "seconds": 16035.8
+    }
+   ]
+  },
+  {
+   "inputs": "P@0+P@0+P@0+P@0+P@0+P@0",
+   "outputs": "P@0+D@0+P@2",
+   "in_wires": 6,
+   "out_wires": 4,
+   "phi_diff": 10.0,
+   "s_max": 9,
+   "status": "barrier_holds",
+   "no_circuit_up_to": 9,
+   "found_size": null,
+   "circuit": null,
+   "steps": [
+    {
+     "s": 9,
+     "sat": false,
+     "seconds": 12063.3,
+     "solver": "cadical195",
+     "vars": 2259,
+     "clauses": 35797
+    }
+   ]
+  },
+  {
+   "inputs": "P@0+P@0+P@0+P@0+P@0+P@0",
+   "outputs": "P@0+P@0+D@1",
+   "in_wires": 6,
+   "out_wires": 4,
+   "phi_diff": 10.0,
+   "s_max": 9,
+   "status": "open",
+   "no_circuit_up_to": 8,
+   "found_size": null,
+   "circuit": null,
+   "steps": [
+    {
+     "s": 8,
+     "sat": false,
+     "seconds": 8504.5,
+     "solver": "cadical195",
+     "vars": 2032,
+     "clauses": 31080
+    },
+    {
+     "s": 9,
+     "timeout": true,
+     "seconds": 13095.6
+    }
+   ]
+  },
+  {
+   "inputs": "P@0+P@0+P@0+P@0+P@0+P@0",
+   "outputs": "P@0+P@1+D@1",
+   "in_wires": 6,
+   "out_wires": 4,
+   "phi_diff": 10.0,
+   "s_max": 9,
+   "status": "open",
+   "no_circuit_up_to": 8,
+   "found_size": null,
+   "circuit": null,
+   "steps": [
+    {
+     "s": 8,
+     "sat": false,
+     "seconds": 1978.2,
+     "solver": "cadical195",
+     "vars": 2032,
+     "clauses": 31100
+    },
+    {
+     "s": 9,
+     "timeout": true,
+     "seconds": 14400.1
+    }
+   ]
+  },
+  {
+   "inputs": "P@0+P@0+P@0+P@0+P@0+P@0",
+   "outputs": "D@0+D@1",
+   "in_wires": 6,
+   "out_wires": 4,
+   "phi_diff": 11.0,
+   "s_max": 10,
+   "status": "open",
+   "no_circuit_up_to": 8,
+   "found_size": null,
+   "circuit": null,
+   "steps": [
+    {
+     "s": 9,
+     "timeout": true,
+     "seconds": 14400.0
+    }
+   ]
+  }
+ ]
+}
