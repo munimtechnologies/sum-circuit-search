@@ -1,0 +1,8 @@
+inputs x0..x2
+g0 = AND(x0, x1)
+g1 = XOR(x0, x1)
+g2 = XNOR(g1, x2)
+g3 = AND(g1, x2)
+g4 = XOR(g0, g3)
+out0 = NOT g2
+out1 = g4

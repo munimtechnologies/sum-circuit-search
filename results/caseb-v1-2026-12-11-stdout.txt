@@ -1,0 +1,20 @@
+===== setup-01-pip: pip install python-sat
+Collecting python-sat
+  Downloading python_sat-1.9.dev27-cp312-cp312-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl.metadata (1.8 kB)
+Collecting six (from python-sat)
+  Downloading six-1.17.0-py2.py3-none-any.whl.metadata (1.7 kB)
+Downloading python_sat-1.9.dev27-cp312-cp312-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl (4.2 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 4.2/4.2 MB 17.4 MB/s eta 0:00:00
+Downloading six-1.17.0-py2.py3-none-any.whl (11 kB)
+Installing collected packages: six, python-sat
+Successfully installed python-sat-1.9.dev27 six-1.17.0
+
+===== run-01-python: python -m unittest -v test_caseb test_casebcore
+
+===== run-02-python: python job_caseb.py --out-dir /out
+CODE {"casebcore.py": "c29504448c22c47ffac9b635d58103b064eb80e508865d9664522f859e537e4f", "job_caseb.py": "00f995d6bc3c65f944810f2b23263c0c067ee853d1eda33bf32d7048f38cf08f", "test_caseb.py": "1ca3104a3c5b0336c434d7360694741ec664fd3e0d65a9ef458547945e1cceab", "test_casebcore.py": "29843c8d692e6970f8639b027cdad8c35cec07b229a962de32331ca533d6d245"}
+{"step": "T1", "spec": {"label": "T1", "n": 2, "k": 2, "m": 2, "c1": 1, "c2": 0, "leaf": false, "solver": "cadical195"}, "limit": 900, "seconds": 0.6, "sat": false, "solver": "cadical195", "vars": 59, "clauses": 459, "status": "unsat_in_family"}
+{"step": "T2", "spec": {"label": "T2", "n": 2, "k": 3, "m": 2, "c1": 1, "c2": 0, "leaf": false, "solver": "cadical195"}, "limit": 900, "seconds": 0.6, "sat": true, "solver": "cadical195", "vars": 86, "clauses": 839, "lifted_gates": 5, "leaf": {"max_leaf_fanout": 2, "leaf_all_xor": false}, "phases_ok": true, "lifted_ok": true, "independent_ok": true, "status": "sat_verified"}
+{"step": "T3", "spec": {"label": "T3", "n": 3, "k": 6, "m": 3, "c1": 1, "c2": 0, "leaf": false, "solver": "cadical195"}, "limit": 900, "seconds": 0.9, "sat": false, "solver": "cadical195", "vars": 284, "clauses": 8758, "status": "unsat_in_family"}
+{"step": "T4", "spec": {"label": "T4", "n": 4, "k": 10, "m": 3, "c1": 1, "c2": 0, "leaf": false, "solver": "cadical195"}, "limit": 6000, "seconds": 53.2, "sat": true, "solver": "cadical195", "vars": 845, "clauses": 74552, "lifted_gates": 12, "leaf": {"max_leaf_fanout": 2, "leaf_all_xor": false}, "phases_ok": true, "lifted_ok": true, "independent_ok": true, "status": "sat_verified"}
+{"step": "T5", "spec": {"label": "T5", "n": 4, "k": 9, "m": 3, "c1": 1, "c2": 0, "leaf": false, "solver": "cadical195"}, "limit": 6000, "seconds": 339.9, "sat": false, "solver": "cadical195", "vars": 721, "clauses": 55485, "status": "unsat_in_family"}

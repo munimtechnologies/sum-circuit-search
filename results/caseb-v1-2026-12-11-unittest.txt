@@ -1,0 +1,56 @@
+===== setup-01-pip: pip install python-sat
+
+===== run-01-python: python -m unittest -v test_caseb test_casebcore
+test_forward_reference_rejected (test_caseb.Checker.test_forward_reference_rejected) ... ok
+test_full_adder_passes (test_caseb.Checker.test_full_adder_passes) ... ok
+test_lifted_case_b_full_adder_passes (test_caseb.Checker.test_lifted_case_b_full_adder_passes) ... ok
+test_netlist (test_caseb.Checker.test_netlist) ... ok
+test_netlist_unnamed_gate (test_caseb.Checker.test_netlist_unnamed_gate) ... ok
+test_offset_one_fails (test_caseb.Checker.test_offset_one_fails) ... ok
+test_wrong_output_count_rejected (test_caseb.Checker.test_wrong_output_count_rejected) ... ok
+test_wrong_polarity_fails (test_caseb.Checker.test_wrong_polarity_fails) ... ok
+test_build (test_caseb.Plan.test_build) ... ok
+test_code_hashes (test_caseb.Plan.test_code_hashes) ... ok
+test_specs (test_caseb.Plan.test_specs) ... ok
+test_status (test_caseb.Plan.test_status) ... ok
+test_targets_fit (test_caseb.Plan.test_targets_fit) ... ok
+test_bug (test_caseb.Verdicts.test_bug) ... ok
+test_conflicts (test_caseb.Verdicts.test_conflicts) ... ok
+test_control_state (test_caseb.Verdicts.test_control_state) ... ok
+test_controls_not_ok (test_caseb.Verdicts.test_controls_not_ok) ... ok
+test_empty (test_caseb.Verdicts.test_empty) ... ok
+test_found (test_caseb.Verdicts.test_found) ... ok
+test_open (test_caseb.Verdicts.test_open) ... ok
+test_bypass_constant_one_lifts_to_or_not (test_casebcore.Basics.test_bypass_constant_one_lifts_to_or_not) ... ok
+test_full_adder_lift (test_casebcore.Basics.test_full_adder_lift) ... ok
+test_full_adder_phases (test_casebcore.Basics.test_full_adder_phases) ... ok
+test_leaf_report (test_casebcore.Basics.test_leaf_report) ... ok
+test_pairs (test_casebcore.Basics.test_pairs) ... ok
+test_phase1_entry (test_casebcore.Basics.test_phase1_entry) ... ok
+test_targets (test_casebcore.Basics.test_targets) ... ok
+test_w410 (test_casebcore.Basics.test_w410) ... ok
+test_all_used_clause (test_casebcore.Encoding.test_all_used_clause) ... ok
+test_colex_clause (test_casebcore.Encoding.test_colex_clause) ... ok
+test_dimacs_header (test_casebcore.Encoding.test_dimacs_header) ... ok
+test_flag_on_bypassed_operand_rejected (test_casebcore.Encoding.test_flag_on_bypassed_operand_rejected) ... ok
+test_full_adder_is_a_model (test_casebcore.Encoding.test_full_adder_is_a_model) ... ok
+test_leaf_fanout_clauses (test_casebcore.Encoding.test_leaf_fanout_clauses) ... ok
+test_leaf_xor_clauses (test_casebcore.Encoding.test_leaf_xor_clauses) ... ok
+test_leaf_xor_exempts_h (test_casebcore.Encoding.test_leaf_xor_exempts_h) ... ok
+test_second_source_rejected (test_casebcore.Encoding.test_second_source_rejected) ... ok
+test_sizes (test_casebcore.Encoding.test_sizes) ... ok
+test_w410_is_a_model (test_casebcore.Encoding.test_w410_is_a_model) ... ok
+test_wrong_constant_is_not_a_model (test_casebcore.Encoding.test_wrong_constant_is_not_a_model) ... ok
+test_wrong_h_is_not_a_model (test_casebcore.Encoding.test_wrong_h_is_not_a_model) ... ok
+test_wrong_slot_is_not_a_model (test_casebcore.Encoding.test_wrong_slot_is_not_a_model) ... ok
+test_wrong_targets_are_not_a_model (test_casebcore.Encoding.test_wrong_targets_are_not_a_model) ... ok
+test_no_sum3_from_two_gates (test_casebcore.Solving.test_no_sum3_from_two_gates) ... ok
+test_no_sum3_without_a_flip_source (test_casebcore.Solving.test_no_sum3_without_a_flip_source) ... ok
+test_sum3_from_three_gates (test_casebcore.Solving.test_sum3_from_three_gates) ... ok
+
+----------------------------------------------------------------------
+Ran 46 tests in 0.451s
+
+OK
+
+===== run-02-python: python job_caseb.py --out-dir /out

@@ -1,0 +1,601 @@
+{
+ "job": "caseb-v1",
+ "code_sha256": {
+  "casebcore.py": "c29504448c22c47ffac9b635d58103b064eb80e508865d9664522f859e537e4f",
+  "job_caseb.py": "00f995d6bc3c65f944810f2b23263c0c067ee853d1eda33bf32d7048f38cf08f",
+  "test_casebcore.py": "29843c8d692e6970f8639b027cdad8c35cec07b229a962de32331ca533d6d245",
+  "test_caseb.py": "1ca3104a3c5b0336c434d7360694741ec664fd3e0d65a9ef458547945e1cceab"
+ },
+ "started": "2026-12-11T03:19:20Z",
+ "runs": {
+  "T1": [
+   {
+    "step": "T1",
+    "spec": {
+     "label": "T1",
+     "n": 2,
+     "k": 2,
+     "m": 2,
+     "c1": 1,
+     "c2": 0,
+     "leaf": false,
+     "solver": "cadical195"
+    },
+    "limit": 900,
+    "seconds": 0.6,
+    "sat": false,
+    "solver": "cadical195",
+    "vars": 59,
+    "clauses": 459,
+    "status": "unsat_in_family"
+   }
+  ],
+  "T2": [
+   {
+    "step": "T2",
+    "spec": {
+     "label": "T2",
+     "n": 2,
+     "k": 3,
+     "m": 2,
+     "c1": 1,
+     "c2": 0,
+     "leaf": false,
+     "solver": "cadical195"
+    },
+    "limit": 900,
+    "seconds": 0.6,
+    "sat": true,
+    "solver": "cadical195",
+    "vars": 86,
+    "clauses": 839,
+    "d": {
+     "n": 2,
+     "gates": [
+      {
+       "pair": [
+        0,
+        1
+       ],
+       "f": [
+        0,
+        0,
+        0,
+        1
+       ],
+       "flip": [
+        0,
+        0
+       ]
+      },
+      {
+       "pair": [
+        0,
+        1
+       ],
+       "f": [
+        0,
+        1,
+        1,
+        0
+       ],
+       "flip": [
+        0,
+        0
+       ]
+      },
+      {
+       "pair": [
+        2,
+        3
+       ],
+       "f": [
+        0,
+        1,
+        1,
+        0
+       ],
+       "flip": [
+        0,
+        0
+       ]
+      }
+     ],
+     "outs": [
+      {
+       "node": 3,
+       "neg": 1,
+       "flip": 1
+      },
+      {
+       "node": 4,
+       "neg": 0,
+       "flip": 0
+      }
+     ],
+     "h": 2,
+     "slot": 1,
+     "c0": 0
+    },
+    "lifted": {
+     "n": 3,
+     "gates": [
+      [
+       0,
+       1,
+       [
+        0,
+        0,
+        0,
+        1
+       ]
+      ],
+      [
+       0,
+       1,
+       [
+        0,
+        1,
+        1,
+        0
+       ]
+      ],
+      [
+       4,
+       2,
+       [
+        1,
+        0,
+        0,
+        1
+       ]
+      ],
+      [
+       4,
+       2,
+       [
+        0,
+        0,
+        0,
+        1
+       ]
+      ],
+      [
+       3,
+       6,
+       [
+        0,
+        1,
+        1,
+        0
+       ]
+      ]
+     ],
+     "outs": [
+      [
+       5,
+       1
+      ],
+      [
+       7,
+       0
+      ]
+     ],
+     "sources": [
+      3
+     ]
+    },
+    "lifted_gates": 5,
+    "leaf": {
+     "max_leaf_fanout": 2,
+     "leaf_all_xor": false
+    },
+    "phases_ok": true,
+    "lifted_ok": true,
+    "independent_ok": true,
+    "status": "sat_verified"
+   }
+  ],
+  "T3": [
+   {
+    "step": "T3",
+    "spec": {
+     "label": "T3",
+     "n": 3,
+     "k": 6,
+     "m": 3,
+     "c1": 1,
+     "c2": 0,
+     "leaf": false,
+     "solver": "cadical195"
+    },
+    "limit": 900,
+    "seconds": 0.9,
+    "sat": false,
+    "solver": "cadical195",
+    "vars": 284,
+    "clauses": 8758,
+    "status": "unsat_in_family"
+   }
+  ],
+  "T4": [
+   {
+    "step": "T4",
+    "spec": {
+     "label": "T4",
+     "n": 4,
+     "k": 10,
+     "m": 3,
+     "c1": 1,
+     "c2": 0,
+     "leaf": false,
+     "solver": "cadical195"
+    },
+    "limit": 6000,
+    "seconds": 53.2,
+    "sat": true,
+    "solver": "cadical195",
+    "vars": 845,
+    "clauses": 74552,
+    "d": {
+     "n": 4,
+     "gates": [
+      {
+       "pair": [
+        0,
+        1
+       ],
+       "f": [
+        0,
+        1,
+        1,
+        0
+       ],
+       "flip": [
+        0,
+        0
+       ]
+      },
+      {
+       "pair": [
+        1,
+        4
+       ],
+       "f": [
+        0,
+        0,
+        1,
+        0
+       ],
+       "flip": [
+        0,
+        0
+       ]
+      },
+      {
+       "pair": [
+        2,
+        4
+       ],
+       "f": [
+        0,
+        1,
+        1,
+        0
+       ],
+       "flip": [
+        0,
+        0
+       ]
+      },
+      {
+       "pair": [
+        3,
+        6
+       ],
+       "f": [
+        0,
+        1,
+        0,
+        0
+       ],
+       "flip": [
+        1,
+        0
+       ]
+      },
+      {
+       "pair": [
+        3,
+        6
+       ],
+       "f": [
+        0,
+        1,
+        1,
+        0
+       ],
+       "flip": [
+        1,
+        0
+       ]
+      },
+      {
+       "pair": [
+        4,
+        6
+       ],
+       "f": [
+        0,
+        0,
+        1,
+        0
+       ],
+       "flip": [
+        0,
+        0
+       ]
+      },
+      {
+       "pair": [
+        3,
+        7
+       ],
+       "f": [
+        0,
+        1,
+        1,
+        1
+       ],
+       "flip": [
+        0,
+        0
+       ]
+      },
+      {
+       "pair": [
+        5,
+        10
+       ],
+       "f": [
+        0,
+        1,
+        1,
+        0
+       ],
+       "flip": [
+        0,
+        0
+       ]
+      },
+      {
+       "pair": [
+        9,
+        11
+       ],
+       "f": [
+        0,
+        1,
+        1,
+        0
+       ],
+       "flip": [
+        0,
+        0
+       ]
+      },
+      {
+       "pair": [
+        10,
+        12
+       ],
+       "f": [
+        0,
+        0,
+        1,
+        0
+       ],
+       "flip": [
+        0,
+        0
+       ]
+      }
+     ],
+     "outs": [
+      {
+       "node": 8,
+       "neg": 1,
+       "flip": 0
+      },
+      {
+       "node": 12,
+       "neg": 0,
+       "flip": 0
+      },
+      {
+       "node": 13,
+       "neg": 0,
+       "flip": 0
+      }
+     ],
+     "h": 6,
+     "slot": 0,
+     "c0": 0
+    },
+    "lifted": {
+     "n": 5,
+     "gates": [
+      [
+       3,
+       4,
+       [
+        1,
+        0,
+        0,
+        1
+       ]
+      ],
+      [
+       0,
+       1,
+       [
+        0,
+        1,
+        1,
+        0
+       ]
+      ],
+      [
+       1,
+       6,
+       [
+        0,
+        0,
+        1,
+        0
+       ]
+      ],
+      [
+       2,
+       6,
+       [
+        0,
+        1,
+        1,
+        0
+       ]
+      ],
+      [
+       5,
+       8,
+       [
+        0,
+        1,
+        0,
+        0
+       ]
+      ],
+      [
+       5,
+       8,
+       [
+        0,
+        1,
+        1,
+        0
+       ]
+      ],
+      [
+       6,
+       8,
+       [
+        0,
+        0,
+        1,
+        0
+       ]
+      ],
+      [
+       3,
+       4,
+       [
+        0,
+        0,
+        0,
+        1
+       ]
+      ],
+      [
+       12,
+       9,
+       [
+        0,
+        1,
+        1,
+        1
+       ]
+      ],
+      [
+       7,
+       13,
+       [
+        0,
+        1,
+        1,
+        0
+       ]
+      ],
+      [
+       11,
+       14,
+       [
+        0,
+        1,
+        1,
+        0
+       ]
+      ],
+      [
+       13,
+       15,
+       [
+        0,
+        0,
+        1,
+        0
+       ]
+      ]
+     ],
+     "outs": [
+      [
+       10,
+       1
+      ],
+      [
+       15,
+       0
+      ],
+      [
+       16,
+       0
+      ]
+     ],
+     "sources": [
+      3
+     ]
+    },
+    "lifted_gates": 12,
+    "leaf": {
+     "max_leaf_fanout": 2,
+     "leaf_all_xor": false
+    },
+    "phases_ok": true,
+    "lifted_ok": true,
+    "independent_ok": true,
+    "status": "sat_verified"
+   }
+  ],
+  "T5": [
+   {
+    "step": "T5",
+    "spec": {
+     "label": "T5",
+     "n": 4,
+     "k": 9,
+     "m": 3,
+     "c1": 1,
+     "c2": 0,
+     "leaf": false,
+     "solver": "cadical195"
+    },
+    "limit": 6000,
+    "seconds": 339.9,
+    "sat": false,
+    "solver": "cadical195",
+    "vars": 721,
+    "clauses": 55485,
+    "status": "unsat_in_family"
+   }
+  ]
+ }
+}
