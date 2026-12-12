@@ -1,0 +1,27 @@
+{
+ "job": "sum6-ub-long-v1",
+ "plan": "PLAN-SUM6-UB-LONG-2026-12-08.md",
+ "machine": "MV2's Inspiron (Ubuntu, Intel i5-2430M, 4 threads, shared; systemd unit at CPUWeight=1)",
+ "started": "2026-12-08T15:53:07Z",
+ "finished": "2026-12-10T11:53:08Z",
+ "done_line": "exit=0",
+ "limit_seconds": 158400,
+ "runs": [
+  {"tag": "U2-cadical195", "instance": "Ext(5,12,3; 0->1)", "exit": 124, "seconds": 158401, "status": "timeout", "json_bytes": 0, "err_bytes": 0},
+  {"tag": "U2-glucose4", "instance": "Ext(5,12,3; 0->1)", "exit": 124, "seconds": 158401, "status": "timeout", "json_bytes": 0, "err_bytes": 0},
+  {"tag": "U3-cadical195", "instance": "Ext(5,13,3; 0->1)", "exit": 124, "seconds": 158401, "status": "timeout", "json_bytes": 0, "err_bytes": 0},
+  {"tag": "U3-glucose4", "instance": "Ext(5,13,3; 0->1)", "exit": 124, "seconds": 158401, "status": "timeout", "json_bytes": 0, "err_bytes": 0}
+ ],
+ "circuit_files": [],
+ "verdict": {"sum6": "SUM6_NOT_IMPROVED"},
+ "predictions": [
+  {"id": "L1", "p": 0.10, "outcome": 0, "brier": 0.0100},
+  {"id": "L2", "p": 0.03, "outcome": 0, "brier": 0.0009},
+  {"id": "L3", "p": 0.10, "outcome": 0, "brier": 0.0100},
+  {"id": "L4", "p": 0.07, "outcome": 0, "brier": 0.0049},
+  {"id": "L5", "p": 0.97, "outcome": 1, "brier": 0.0009},
+  {"id": "L6", "p": 0.72, "outcome": 1, "brier": 0.0784}
+ ],
+ "mean_brier": 0.0175,
+ "source": "verbatim .exit lines read on the Inspiron by MV2's hands on 2026-12-11 (report hands-08151c35105878e2); the four result JSON files were empty (0 bytes) and no circuit files existed"
+}
