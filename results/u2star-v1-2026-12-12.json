@@ -1,0 +1,1155 @@
+{
+ "job": "u2star-v1",
+ "code_sha256": {
+  "extcore.py": "729de04e022f872966081a84cbacf8a161e4c39e883d28eca811a2e3ffc6482f",
+  "job_sum6ub.py": "d30398008b7b526a65972597d788de8551e631b1cdc511142c7e4c0ba5b2c7ce",
+  "u2star.py": "0716b9a7c936c9a65514a5382e59c5f639f74c404f837d394b9fa9eb0a03c8db",
+  "job_u2star.py": "79736a7e7c7fc702754afa8eb3a99f8355a2d08a84465548640a953c157dc181",
+  "test_u2star.py": "5e5f779de5204b5e7e27caf60cb2458df8727be5593e03a74467c70a0031fca0"
+ },
+ "workers": 3,
+ "limits": {
+  "small": 600,
+  "v4": 3600,
+  "pass1": 1800,
+  "pass2": 7200
+ },
+ "started": "2026-12-12T12:46:00Z",
+ "runs": {
+  "V2": [
+   {
+    "step": "V2",
+    "spec": {
+     "label": "V2",
+     "n": 2,
+     "k": 2,
+     "m": 2,
+     "c1": 0,
+     "c2": 1,
+     "cube": null,
+     "solver": "cadical195"
+    },
+    "limit": 600,
+    "seconds": 0.8,
+    "sat": false,
+    "solver": "cadical195",
+    "vars": 63,
+    "clauses": 387,
+    "status": "unsat_in_family"
+   }
+  ],
+  "V1": [
+   {
+    "step": "V1",
+    "spec": {
+     "label": "V1",
+     "n": 2,
+     "k": 3,
+     "m": 2,
+     "c1": 0,
+     "c2": 1,
+     "cube": null,
+     "solver": "cadical195"
+    },
+    "limit": 600,
+    "seconds": 1.2,
+    "sat": true,
+    "solver": "cadical195",
+    "vars": 93,
+    "clauses": 759,
+    "cprime": {
+     "n": 2,
+     "gates": [
+      {
+       "pair": [
+        0,
+        1
+       ],
+       "f": [
+        0,
+        1,
+        0,
+        0
+       ],
+       "flip": [
+        1,
+        1
+       ]
+      },
+      {
+       "pair": [
+        0,
+        1
+       ],
+       "f": [
+        0,
+        1,
+        1,
+        0
+       ],
+       "flip": [
+        0,
+        1
+       ]
+      },
+      {
+       "pair": [
+        1,
+        2
+       ],
+       "f": [
+        0,
+        1,
+        1,
+        0
+       ],
+       "flip": [
+        0,
+        0
+       ]
+      }
+     ],
+     "outs": [
+      {
+       "node": 3,
+       "neg": 0,
+       "flip": 0
+      },
+      {
+       "node": 4,
+       "neg": 0,
+       "flip": 0
+      }
+     ]
+    },
+    "lifted": {
+     "n": 3,
+     "gates": [
+      [
+       0,
+       2,
+       [
+        0,
+        1,
+        1,
+        0
+       ]
+      ],
+      [
+       1,
+       2,
+       [
+        0,
+        1,
+        1,
+        0
+       ]
+      ],
+      [
+       3,
+       4,
+       [
+        0,
+        1,
+        0,
+        0
+       ]
+      ],
+      [
+       0,
+       4,
+       [
+        0,
+        1,
+        1,
+        0
+       ]
+      ],
+      [
+       1,
+       5,
+       [
+        0,
+        1,
+        1,
+        0
+       ]
+      ]
+     ],
+     "outs": [
+      [
+       6,
+       0
+      ],
+      [
+       7,
+       0
+      ]
+     ],
+     "sources": [
+      0,
+      1
+     ]
+    },
+    "lifted_gates": 5,
+    "phases_ok": true,
+    "lifted_ok": true,
+    "independent_ok": true,
+    "cube_ok": true,
+    "status": "sat_verified"
+   }
+  ],
+  "V3": [
+   {
+    "step": "V3",
+    "spec": {
+     "label": "V3",
+     "n": 3,
+     "k": 6,
+     "m": 3,
+     "c1": 0,
+     "c2": 1,
+     "cube": null,
+     "solver": "cadical195"
+    },
+    "limit": 600,
+    "seconds": 1.2,
+    "sat": false,
+    "solver": "cadical195",
+    "vars": 312,
+    "clauses": 9132,
+    "status": "unsat_in_family"
+   }
+  ],
+  "V4": [
+   {
+    "step": "V4",
+    "spec": {
+     "label": "V4",
+     "n": 4,
+     "k": 9,
+     "m": 3,
+     "c1": 0,
+     "c2": 1,
+     "cube": null,
+     "solver": "cadical195"
+    },
+    "limit": 3600,
+    "seconds": 15.0,
+    "sat": true,
+    "solver": "cadical195",
+    "vars": 782,
+    "clauses": 57414,
+    "cprime": {
+     "n": 4,
+     "gates": [
+      {
+       "pair": [
+        0,
+        1
+       ],
+       "f": [
+        0,
+        1,
+        1,
+        0
+       ],
+       "flip": [
+        0,
+        0
+       ]
+      },
+      {
+       "pair": [
+        2,
+        3
+       ],
+       "f": [
+        0,
+        1,
+        1,
+        0
+       ],
+       "flip": [
+        0,
+        1
+       ]
+      },
+      {
+       "pair": [
+        0,
+        5
+       ],
+       "f": [
+        0,
+        1,
+        1,
+        0
+       ],
+       "flip": [
+        0,
+        0
+       ]
+      },
+      {
+       "pair": [
+        3,
+        5
+       ],
+       "f": [
+        0,
+        1,
+        1,
+        1
+       ],
+       "flip": [
+        1,
+        1
+       ]
+      },
+      {
+       "pair": [
+        1,
+        6
+       ],
+       "f": [
+        0,
+        1,
+        1,
+        0
+       ],
+       "flip": [
+        0,
+        0
+       ]
+      },
+      {
+       "pair": [
+        4,
+        6
+       ],
+       "f": [
+        0,
+        1,
+        0,
+        0
+       ],
+       "flip": [
+        0,
+        0
+       ]
+      },
+      {
+       "pair": [
+        5,
+        7
+       ],
+       "f": [
+        0,
+        1,
+        1,
+        0
+       ],
+       "flip": [
+        0,
+        0
+       ]
+      },
+      {
+       "pair": [
+        7,
+        9
+       ],
+       "f": [
+        0,
+        1,
+        1,
+        0
+       ],
+       "flip": [
+        0,
+        0
+       ]
+      },
+      {
+       "pair": [
+        10,
+        11
+       ],
+       "f": [
+        0,
+        0,
+        1,
+        0
+       ],
+       "flip": [
+        0,
+        0
+       ]
+      }
+     ],
+     "outs": [
+      {
+       "node": 8,
+       "neg": 0,
+       "flip": 0
+      },
+      {
+       "node": 11,
+       "neg": 0,
+       "flip": 0
+      },
+      {
+       "node": 12,
+       "neg": 0,
+       "flip": 0
+      }
+     ]
+    },
+    "lifted": {
+     "n": 5,
+     "gates": [
+      [
+       3,
+       4,
+       [
+        0,
+        1,
+        1,
+        0
+       ]
+      ],
+      [
+       0,
+       1,
+       [
+        0,
+        1,
+        1,
+        0
+       ]
+      ],
+      [
+       2,
+       5,
+       [
+        0,
+        1,
+        1,
+        0
+       ]
+      ],
+      [
+       7,
+       4,
+       [
+        0,
+        1,
+        1,
+        0
+       ]
+      ],
+      [
+       0,
+       7,
+       [
+        0,
+        1,
+        1,
+        0
+       ]
+      ],
+      [
+       5,
+       8,
+       [
+        0,
+        1,
+        1,
+        1
+       ]
+      ],
+      [
+       1,
+       9,
+       [
+        0,
+        1,
+        1,
+        0
+       ]
+      ],
+      [
+       6,
+       9,
+       [
+        0,
+        1,
+        0,
+        0
+       ]
+      ],
+      [
+       7,
+       10,
+       [
+        0,
+        1,
+        1,
+        0
+       ]
+      ],
+      [
+       10,
+       12,
+       [
+        0,
+        1,
+        1,
+        0
+       ]
+      ],
+      [
+       13,
+       14,
+       [
+        0,
+        0,
+        1,
+        0
+       ]
+      ]
+     ],
+     "outs": [
+      [
+       11,
+       0
+      ],
+      [
+       14,
+       0
+      ],
+      [
+       15,
+       0
+      ]
+     ],
+     "sources": [
+      3,
+      5
+     ]
+    },
+    "lifted_gates": 11,
+    "phases_ok": true,
+    "lifted_ok": true,
+    "independent_ok": true,
+    "cube_ok": true,
+    "status": "sat_verified"
+   }
+  ],
+  "M-f00-m000": [
+   {
+    "step": "M-f00-m000",
+    "spec": {
+     "label": "M-f00-m000",
+     "n": 5,
+     "k": 12,
+     "m": 3,
+     "c1": 0,
+     "c2": 1,
+     "cube": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "solver": "cadical195"
+    },
+    "limit": 1800,
+    "seconds": 1800.9,
+    "status": "timeout"
+   },
+   {
+    "step": "M-f00-m000",
+    "spec": {
+     "label": "M-f00-m000",
+     "n": 5,
+     "k": 12,
+     "m": 3,
+     "c1": 0,
+     "c2": 1,
+     "cube": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "solver": "cadical195"
+    },
+    "limit": 7200,
+    "seconds": 7201.6,
+    "status": "timeout"
+   }
+  ],
+  "M-f00-m001": [
+   {
+    "step": "M-f00-m001",
+    "spec": {
+     "label": "M-f00-m001",
+     "n": 5,
+     "k": 12,
+     "m": 3,
+     "c1": 0,
+     "c2": 1,
+     "cube": [
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     "solver": "cadical195"
+    },
+    "limit": 1800,
+    "seconds": 1801.0,
+    "status": "timeout"
+   },
+   {
+    "step": "M-f00-m001",
+    "spec": {
+     "label": "M-f00-m001",
+     "n": 5,
+     "k": 12,
+     "m": 3,
+     "c1": 0,
+     "c2": 1,
+     "cube": [
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     "solver": "cadical195"
+    },
+    "limit": 7200,
+    "seconds": 7202.1,
+    "status": "timeout"
+   }
+  ],
+  "M-f00-m010": [
+   {
+    "step": "M-f00-m010",
+    "spec": {
+     "label": "M-f00-m010",
+     "n": 5,
+     "k": 12,
+     "m": 3,
+     "c1": 0,
+     "c2": 1,
+     "cube": [
+      0,
+      0,
+      0,
+      1,
+      0
+     ],
+     "solver": "cadical195"
+    },
+    "limit": 1800,
+    "seconds": 1801.0,
+    "status": "timeout"
+   },
+   {
+    "step": "M-f00-m010",
+    "spec": {
+     "label": "M-f00-m010",
+     "n": 5,
+     "k": 12,
+     "m": 3,
+     "c1": 0,
+     "c2": 1,
+     "cube": [
+      0,
+      0,
+      0,
+      1,
+      0
+     ],
+     "solver": "cadical195"
+    },
+    "limit": 7200,
+    "seconds": 7202.6,
+    "status": "timeout"
+   }
+  ],
+  "M-f00-m011": [
+   {
+    "step": "M-f00-m011",
+    "spec": {
+     "label": "M-f00-m011",
+     "n": 5,
+     "k": 12,
+     "m": 3,
+     "c1": 0,
+     "c2": 1,
+     "cube": [
+      0,
+      0,
+      0,
+      1,
+      1
+     ],
+     "solver": "cadical195"
+    },
+    "limit": 1800,
+    "seconds": 1801.8,
+    "status": "timeout"
+   },
+   {
+    "step": "M-f00-m011",
+    "spec": {
+     "label": "M-f00-m011",
+     "n": 5,
+     "k": 12,
+     "m": 3,
+     "c1": 0,
+     "c2": 1,
+     "cube": [
+      0,
+      0,
+      0,
+      1,
+      1
+     ],
+     "solver": "cadical195"
+    },
+    "limit": 7200,
+    "seconds": 7216.1,
+    "status": "timeout"
+   }
+  ],
+  "M-f00-m100": [
+   {
+    "step": "M-f00-m100",
+    "spec": {
+     "label": "M-f00-m100",
+     "n": 5,
+     "k": 12,
+     "m": 3,
+     "c1": 0,
+     "c2": 1,
+     "cube": [
+      0,
+      0,
+      1,
+      0,
+      0
+     ],
+     "solver": "cadical195"
+    },
+    "limit": 1800,
+    "seconds": 1801.9,
+    "status": "timeout"
+   },
+   {
+    "step": "M-f00-m100",
+    "spec": {
+     "label": "M-f00-m100",
+     "n": 5,
+     "k": 12,
+     "m": 3,
+     "c1": 0,
+     "c2": 1,
+     "cube": [
+      0,
+      0,
+      1,
+      0,
+      0
+     ],
+     "solver": "cadical195"
+    },
+    "limit": 7200,
+    "seconds": 7216.6,
+    "status": "timeout"
+   }
+  ],
+  "M-f00-m101": [
+   {
+    "step": "M-f00-m101",
+    "spec": {
+     "label": "M-f00-m101",
+     "n": 5,
+     "k": 12,
+     "m": 3,
+     "c1": 0,
+     "c2": 1,
+     "cube": [
+      0,
+      0,
+      1,
+      0,
+      1
+     ],
+     "solver": "cadical195"
+    },
+    "limit": 1800,
+    "seconds": 1801.9,
+    "status": "timeout"
+   },
+   {
+    "step": "M-f00-m101",
+    "spec": {
+     "label": "M-f00-m101",
+     "n": 5,
+     "k": 12,
+     "m": 3,
+     "c1": 0,
+     "c2": 1,
+     "cube": [
+      0,
+      0,
+      1,
+      0,
+      1
+     ],
+     "solver": "cadical195"
+    },
+    "limit": 7200,
+    "seconds": 7216.7,
+    "status": "timeout"
+   }
+  ],
+  "M-f00-m110": [
+   {
+    "step": "M-f00-m110",
+    "spec": {
+     "label": "M-f00-m110",
+     "n": 5,
+     "k": 12,
+     "m": 3,
+     "c1": 0,
+     "c2": 1,
+     "cube": [
+      0,
+      0,
+      1,
+      1,
+      0
+     ],
+     "solver": "cadical195"
+    },
+    "limit": 1800,
+    "seconds": 4.2,
+    "sat": false,
+    "solver": "cadical195",
+    "vars": 1741,
+    "clauses": 260149,
+    "status": "unsat_in_family"
+   }
+  ],
+  "M-f01-m010": [
+   {
+    "step": "M-f01-m010",
+    "spec": {
+     "label": "M-f01-m010",
+     "n": 5,
+     "k": 12,
+     "m": 3,
+     "c1": 0,
+     "c2": 1,
+     "cube": [
+      0,
+      1,
+      0,
+      1,
+      0
+     ],
+     "solver": "cadical195"
+    },
+    "limit": 1800,
+    "seconds": 1800.6,
+    "status": "timeout"
+   },
+   {
+    "step": "M-f01-m010",
+    "spec": {
+     "label": "M-f01-m010",
+     "n": 5,
+     "k": 12,
+     "m": 3,
+     "c1": 0,
+     "c2": 1,
+     "cube": [
+      0,
+      1,
+      0,
+      1,
+      0
+     ],
+     "solver": "cadical195"
+    },
+    "limit": 7200,
+    "seconds": 7200.5,
+    "status": "timeout"
+   }
+  ],
+  "M-f01-m011": [
+   {
+    "step": "M-f01-m011",
+    "spec": {
+     "label": "M-f01-m011",
+     "n": 5,
+     "k": 12,
+     "m": 3,
+     "c1": 0,
+     "c2": 1,
+     "cube": [
+      0,
+      1,
+      0,
+      1,
+      1
+     ],
+     "solver": "cadical195"
+    },
+    "limit": 1800,
+    "seconds": 1800.4,
+    "status": "timeout"
+   },
+   {
+    "step": "M-f01-m011",
+    "spec": {
+     "label": "M-f01-m011",
+     "n": 5,
+     "k": 12,
+     "m": 3,
+     "c1": 0,
+     "c2": 1,
+     "cube": [
+      0,
+      1,
+      0,
+      1,
+      1
+     ],
+     "solver": "cadical195"
+    },
+    "limit": 7200,
+    "seconds": 7200.5,
+    "status": "timeout"
+   }
+  ],
+  "M-f01-m110": [
+   {
+    "step": "M-f01-m110",
+    "spec": {
+     "label": "M-f01-m110",
+     "n": 5,
+     "k": 12,
+     "m": 3,
+     "c1": 0,
+     "c2": 1,
+     "cube": [
+      0,
+      1,
+      1,
+      1,
+      0
+     ],
+     "solver": "cadical195"
+    },
+    "limit": 1800,
+    "seconds": 1800.3,
+    "status": "timeout"
+   },
+   {
+    "step": "M-f01-m110",
+    "spec": {
+     "label": "M-f01-m110",
+     "n": 5,
+     "k": 12,
+     "m": 3,
+     "c1": 0,
+     "c2": 1,
+     "cube": [
+      0,
+      1,
+      1,
+      1,
+      0
+     ],
+     "solver": "cadical195"
+    },
+    "limit": 7200,
+    "seconds": 7200.6,
+    "status": "timeout"
+   }
+  ],
+  "M-f10-m100": [
+   {
+    "step": "M-f10-m100",
+    "spec": {
+     "label": "M-f10-m100",
+     "n": 5,
+     "k": 12,
+     "m": 3,
+     "c1": 0,
+     "c2": 1,
+     "cube": [
+      1,
+      0,
+      1,
+      0,
+      0
+     ],
+     "solver": "cadical195"
+    },
+    "limit": 1800,
+    "seconds": 1880.2,
+    "status": "timeout"
+   },
+   {
+    "step": "M-f10-m100",
+    "spec": {
+     "label": "M-f10-m100",
+     "n": 5,
+     "k": 12,
+     "m": 3,
+     "c1": 0,
+     "c2": 1,
+     "cube": [
+      1,
+      0,
+      1,
+      0,
+      0
+     ],
+     "solver": "cadical195"
+    },
+    "limit": 7200,
+    "seconds": 7201.4,
+    "status": "timeout"
+   }
+  ],
+  "M-f10-m101": [
+   {
+    "step": "M-f10-m101",
+    "spec": {
+     "label": "M-f10-m101",
+     "n": 5,
+     "k": 12,
+     "m": 3,
+     "c1": 0,
+     "c2": 1,
+     "cube": [
+      1,
+      0,
+      1,
+      0,
+      1
+     ],
+     "solver": "cadical195"
+    },
+    "limit": 1800,
+    "seconds": 1931.7,
+    "status": "timeout"
+   },
+   {
+    "step": "M-f10-m101",
+    "spec": {
+     "label": "M-f10-m101",
+     "n": 5,
+     "k": 12,
+     "m": 3,
+     "c1": 0,
+     "c2": 1,
+     "cube": [
+      1,
+      0,
+      1,
+      0,
+      1
+     ],
+     "solver": "cadical195"
+    },
+    "limit": 7200,
+    "seconds": 7201.5,
+    "status": "timeout"
+   }
+  ],
+  "M-f10-m110": [
+   {
+    "step": "M-f10-m110",
+    "spec": {
+     "label": "M-f10-m110",
+     "n": 5,
+     "k": 12,
+     "m": 3,
+     "c1": 0,
+     "c2": 1,
+     "cube": [
+      1,
+      0,
+      1,
+      1,
+      0
+     ],
+     "solver": "cadical195"
+    },
+    "limit": 1800,
+    "seconds": 1943.5,
+    "status": "timeout"
+   },
+   {
+    "step": "M-f10-m110",
+    "spec": {
+     "label": "M-f10-m110",
+     "n": 5,
+     "k": 12,
+     "m": 3,
+     "c1": 0,
+     "c2": 1,
+     "cube": [
+      1,
+      0,
+      1,
+      1,
+      0
+     ],
+     "solver": "cadical195"
+    },
+    "limit": 7200,
+    "seconds": 7201.6,
+    "status": "timeout"
+   }
+  ],
+  "M-f11-m110": [
+   {
+    "step": "M-f11-m110",
+    "spec": {
+     "label": "M-f11-m110",
+     "n": 5,
+     "k": 12,
+     "m": 3,
+     "c1": 0,
+     "c2": 1,
+     "cube": [
+      1,
+      1,
+      1,
+      1,
+      0
+     ],
+     "solver": "cadical195"
+    },
+    "limit": 1800,
+    "seconds": 1802.2,
+    "status": "timeout"
+   }
+  ]
+ }
+}

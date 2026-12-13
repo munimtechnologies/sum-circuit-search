@@ -1,0 +1,49 @@
+===== setup-01-pip: pip install python-sat
+Collecting python-sat
+  Downloading python_sat-1.9.dev27-cp312-cp312-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl.metadata (1.8 kB)
+Collecting six (from python-sat)
+  Downloading six-1.17.0-py2.py3-none-any.whl.metadata (1.7 kB)
+Downloading python_sat-1.9.dev27-cp312-cp312-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl (4.2 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 4.2/4.2 MB 2.5 MB/s eta 0:00:00
+Downloading six-1.17.0-py2.py3-none-any.whl (11 kB)
+Installing collected packages: six, python-sat
+Successfully installed python-sat-1.9.dev27 six-1.17.0
+
+===== setup-02-python: python -c "import urllib.request as u; [u.urlretrieve('https://raw.githubusercontent.com/munimtechnologies/sum-circuit-search/v0.2.16/' + f, f) for f in ('extcore.py', 'job_sum6ub.py')]"
+
+===== run-01-python: python -m unittest -v test_u2star
+
+===== run-02-python: python job_u2star.py --out-dir /out --workers 3
+CODE {"extcore.py": "729de04e022f872966081a84cbacf8a161e4c39e883d28eca811a2e3ffc6482f", "job_sum6ub.py": "d30398008b7b526a65972597d788de8551e631b1cdc511142c7e4c0ba5b2c7ce", "job_u2star.py": "79736a7e7c7fc702754afa8eb3a99f8355a2d08a84465548640a953c157dc181", "test_u2star.py": "5e5f779de5204b5e7e27caf60cb2458df8727be5593e03a74467c70a0031fca0", "u2star.py": "0716b9a7c936c9a65514a5382e59c5f639f74c404f837d394b9fa9eb0a03c8db"}
+{"step": "V2", "limit": 600, "seconds": 0.8, "sat": false, "solver": "cadical195", "vars": 63, "clauses": 387, "status": "unsat_in_family"}
+{"step": "V1", "limit": 600, "seconds": 1.2, "sat": true, "solver": "cadical195", "vars": 93, "clauses": 759, "lifted_gates": 5, "phases_ok": true, "lifted_ok": true, "independent_ok": true, "cube_ok": true, "status": "sat_verified"}
+{"step": "V3", "limit": 600, "seconds": 1.2, "sat": false, "solver": "cadical195", "vars": 312, "clauses": 9132, "status": "unsat_in_family"}
+{"step": "V4", "limit": 3600, "seconds": 15.0, "sat": true, "solver": "cadical195", "vars": 782, "clauses": 57414, "lifted_gates": 11, "phases_ok": true, "lifted_ok": true, "independent_ok": true, "cube_ok": true, "status": "sat_verified"}
+CONTROLS {"V1": "OK", "V2": "OK", "V3": "OK", "V4": "OK"}
+{"step": "M-f00-m000", "limit": 1800, "seconds": 1800.9, "status": "timeout"}
+{"step": "M-f00-m001", "limit": 1800, "seconds": 1801.0, "status": "timeout"}
+{"step": "M-f00-m010", "limit": 1800, "seconds": 1801.0, "status": "timeout"}
+{"step": "M-f00-m011", "limit": 1800, "seconds": 1801.8, "status": "timeout"}
+{"step": "M-f00-m100", "limit": 1800, "seconds": 1801.9, "status": "timeout"}
+{"step": "M-f00-m101", "limit": 1800, "seconds": 1801.9, "status": "timeout"}
+{"step": "M-f00-m110", "limit": 1800, "seconds": 4.2, "sat": false, "solver": "cadical195", "vars": 1741, "clauses": 260149, "status": "unsat_in_family"}
+{"step": "M-f01-m010", "limit": 1800, "seconds": 1800.6, "status": "timeout"}
+{"step": "M-f01-m011", "limit": 1800, "seconds": 1800.4, "status": "timeout"}
+{"step": "M-f01-m110", "limit": 1800, "seconds": 1800.3, "status": "timeout"}
+{"step": "M-f10-m100", "limit": 1800, "seconds": 1880.2, "status": "timeout"}
+{"step": "M-f10-m101", "limit": 1800, "seconds": 1931.7, "status": "timeout"}
+{"step": "M-f10-m110", "limit": 1800, "seconds": 1943.5, "status": "timeout"}
+{"step": "M-f11-m110", "limit": 1800, "seconds": 1802.2, "status": "timeout"}
+PASS1 answered=1 timeout=13
+{"step": "M-f00-m000", "limit": 7200, "seconds": 7201.6, "status": "timeout"}
+{"step": "M-f00-m001", "limit": 7200, "seconds": 7202.1, "status": "timeout"}
+{"step": "M-f00-m010", "limit": 7200, "seconds": 7202.6, "status": "timeout"}
+{"step": "M-f00-m011", "limit": 7200, "seconds": 7216.1, "status": "timeout"}
+{"step": "M-f00-m100", "limit": 7200, "seconds": 7216.6, "status": "timeout"}
+{"step": "M-f00-m101", "limit": 7200, "seconds": 7216.7, "status": "timeout"}
+{"step": "M-f01-m010", "limit": 7200, "seconds": 7200.5, "status": "timeout"}
+{"step": "M-f01-m011", "limit": 7200, "seconds": 7200.5, "status": "timeout"}
+{"step": "M-f01-m110", "limit": 7200, "seconds": 7200.6, "status": "timeout"}
+{"step": "M-f10-m100", "limit": 7200, "seconds": 7201.4, "status": "timeout"}
+{"step": "M-f10-m101", "limit": 7200, "seconds": 7201.5, "status": "timeout"}
+{"step": "M-f10-m110", "limit": 7200, "seconds": 7201.6, "status": "timeout"}
