@@ -1,0 +1,70 @@
+# Job casebcube-v1 on MV2's Inspiron: lines of stdout.txt, relayed verbatim by a read-only MT Code
+# thread on 2026-12-15 (hands report): the CODE line, every control line, CONTROLS, PASS1 and VERDICT
+# lines, then the last 40 lines. Pass-1 lines for M-h00 to M-h04 were outside the excerpt. The full
+# results JSON stays on the Inspiron (~/mv2-research-runs/casebcube-v1-inspiron/out/results-casebcube.json;
+# status counts there: timeout 24, unsat_in_family 16, sat_verified 3). DONE: exit=0. stderr: empty.
+# Made with AI agents working in MV2's name (MV2, Munim, Inc.). CC BY 4.0.
+CODE {"casebcore.py": "c29504448c22c47ffac9b635d58103b064eb80e508865d9664522f859e537e4f", "casebcube.py": "add46e52523b8369a1b08c6e34c6054a59087e834be4760ad4f1289a29e6f712", "job_caseb.py": "00f995d6bc3c65f944810f2b23263c0c067ee853d1eda33bf32d7048f38cf08f", "job_casebcube.py": "332bc6352b19a949d4d98b98f2ee4cb386f45d444e3e8eece2ef30ff8ffaa778", "test_casebcube.py": "e05beb8a699c0192ac67c85f14b007aebc714a0ca2fbc3a0237817f791c4e3d0"}
+{"step": "K1-h00-s0", "limit": 300, "seconds": 0.8, "sat": false, "solver": "cadical195", "vars": 92, "clauses": 885, "status": "unsat_in_family"}
+{"step": "K1-h00-s1", "limit": 300, "seconds": 1.2, "sat": false, "solver": "cadical195", "vars": 92, "clauses": 885, "status": "unsat_in_family"}
+{"step": "K1-h01-s0", "limit": 300, "seconds": 0.8, "sat": false, "solver": "cadical195", "vars": 92, "clauses": 885, "status": "unsat_in_family"}
+{"step": "K1-h01-s1", "limit": 300, "seconds": 1.0, "sat": false, "solver": "cadical195", "vars": 92, "clauses": 885, "status": "unsat_in_family"}
+{"step": "K1-h02-s0", "limit": 300, "seconds": 0.9, "sat": true, "solver": "cadical195", "vars": 92, "clauses": 885, "lifted_gates": 5, "phases_ok": true, "lifted_ok": true, "independent_ok": true, "cube_ok": true, "status": "sat_verified"}
+{"step": "K1-h02-s1", "limit": 300, "seconds": 1.2, "sat": true, "solver": "cadical195", "vars": 92, "clauses": 885, "lifted_gates": 5, "phases_ok": true, "lifted_ok": true, "independent_ok": true, "cube_ok": true, "status": "sat_verified"}
+{"step": "K2-h00-s1", "limit": 600, "seconds": 3.1, "sat": false, "solver": "cadical195", "vars": 284, "clauses": 8760, "status": "unsat_in_family"}
+{"step": "K2-h00-s0", "limit": 600, "seconds": 3.4, "sat": false, "solver": "cadical195", "vars": 284, "clauses": 8760, "status": "unsat_in_family"}
+{"step": "K2-h01-s0", "limit": 600, "seconds": 2.2, "sat": false, "solver": "cadical195", "vars": 284, "clauses": 8760, "status": "unsat_in_family"}
+{"step": "K2-h01-s1", "limit": 600, "seconds": 3.5, "sat": false, "solver": "cadical195", "vars": 284, "clauses": 8760, "status": "unsat_in_family"}
+{"step": "K2-h02-s0", "limit": 600, "seconds": 2.9, "sat": false, "solver": "cadical195", "vars": 284, "clauses": 8760, "status": "unsat_in_family"}
+{"step": "K2-h02-s1", "limit": 600, "seconds": 3.7, "sat": false, "solver": "cadical195", "vars": 284, "clauses": 8760, "status": "unsat_in_family"}
+{"step": "K2-h03-s0", "limit": 600, "seconds": 2.5, "sat": false, "solver": "cadical195", "vars": 284, "clauses": 8760, "status": "unsat_in_family"}
+{"step": "K2-h03-s1", "limit": 600, "seconds": 1.9, "sat": false, "solver": "cadical195", "vars": 284, "clauses": 8760, "status": "unsat_in_family"}
+{"step": "K2-h04-s0", "limit": 600, "seconds": 2.3, "sat": false, "solver": "cadical195", "vars": 284, "clauses": 8760, "status": "unsat_in_family"}
+{"step": "K2-h04-s1", "limit": 600, "seconds": 2.3, "sat": false, "solver": "cadical195", "vars": 284, "clauses": 8760, "status": "unsat_in_family"}
+{"step": "K2-h05-s0", "limit": 600, "seconds": 2.3, "sat": false, "solver": "cadical195", "vars": 284, "clauses": 8760, "status": "unsat_in_family"}
+{"step": "K2-h05-s1", "limit": 600, "seconds": 2.1, "sat": false, "solver": "cadical195", "vars": 284, "clauses": 8760, "status": "unsat_in_family"}
+{"step": "K3-h07-s0", "limit": 3000, "seconds": 290.1, "sat": true, "solver": "cadical195", "vars": 885, "clauses": 75854, "lifted_gates": 12, "phases_ok": true, "lifted_ok": true, "independent_ok": true, "cube_ok": true, "status": "sat_verified"}
+CONTROLS {"K1": "OK", "K2": "OK", "K3": "OK"}
+PASS1 answered=0 timeout=24
+VERDICT caseb=CASEB_OPEN closed_cubes=0 control=CONTROL_OK open_cubes=["M-h00-s0", "M-h00-s1", "M-h01-s0", "M-h01-s1", "M-h02-s0", "M-h02-s1", "M-h03-s0", "M-h03-s1", "M-h04-s0", "M-h04-s1", "M-h05-s0", "M-h05-s1", "M-h06-s0", "M-h06-s1", "M-h07-s0", "M-h07-s1", "M-h08-s0", "M-h08-s1", "M-h09-s0", "M-h09-s1", "M-h10-s0", "M-h10-s1", "M-h11-s0", "M-h11-s1"]
+# ---- last 40 lines of stdout.txt ----
+{"step": "M-h05-s0", "limit": 1200, "seconds": 1201.3, "status": "timeout"}
+{"step": "M-h05-s1", "limit": 1200, "seconds": 1201.7, "status": "timeout"}
+{"step": "M-h06-s0", "limit": 1200, "seconds": 1202.1, "status": "timeout"}
+{"step": "M-h06-s1", "limit": 1200, "seconds": 1202.3, "status": "timeout"}
+{"step": "M-h07-s0", "limit": 1200, "seconds": 1202.1, "status": "timeout"}
+{"step": "M-h07-s1", "limit": 1200, "seconds": 1202.3, "status": "timeout"}
+{"step": "M-h08-s0", "limit": 1200, "seconds": 1200.3, "status": "timeout"}
+{"step": "M-h08-s1", "limit": 1200, "seconds": 1200.5, "status": "timeout"}
+{"step": "M-h09-s0", "limit": 1200, "seconds": 1201.0, "status": "timeout"}
+{"step": "M-h09-s1", "limit": 1200, "seconds": 1201.2, "status": "timeout"}
+{"step": "M-h10-s0", "limit": 1200, "seconds": 1200.5, "status": "timeout"}
+{"step": "M-h10-s1", "limit": 1200, "seconds": 1200.7, "status": "timeout"}
+{"step": "M-h11-s0", "limit": 1200, "seconds": 1200.5, "status": "timeout"}
+{"step": "M-h11-s1", "limit": 1200, "seconds": 1200.7, "status": "timeout"}
+PASS1 answered=0 timeout=24
+{"step": "M-h00-s0", "limit": 10800, "seconds": 10801.9, "status": "timeout"}
+{"step": "M-h00-s1", "limit": 10800, "seconds": 10802.6, "status": "timeout"}
+{"step": "M-h01-s0", "limit": 10800, "seconds": 10800.9, "status": "timeout"}
+{"step": "M-h01-s1", "limit": 10800, "seconds": 10801.0, "status": "timeout"}
+{"step": "M-h02-s0", "limit": 10800, "seconds": 10801.4, "status": "timeout"}
+{"step": "M-h02-s1", "limit": 10800, "seconds": 10801.8, "status": "timeout"}
+{"step": "M-h03-s0", "limit": 10800, "seconds": 10800.6, "status": "timeout"}
+{"step": "M-h03-s1", "limit": 10800, "seconds": 10801.1, "status": "timeout"}
+{"step": "M-h04-s0", "limit": 10800, "seconds": 10801.9, "status": "timeout"}
+{"step": "M-h04-s1", "limit": 10800, "seconds": 10802.2, "status": "timeout"}
+{"step": "M-h05-s0", "limit": 10800, "seconds": 10800.5, "status": "timeout"}
+{"step": "M-h05-s1", "limit": 10800, "seconds": 10800.8, "status": "timeout"}
+{"step": "M-h06-s0", "limit": 10800, "seconds": 10801.1, "status": "timeout"}
+{"step": "M-h06-s1", "limit": 10800, "seconds": 10801.3, "status": "timeout"}
+{"step": "M-h07-s0", "limit": 10800, "seconds": 10800.8, "status": "timeout"}
+{"step": "M-h07-s1", "limit": 10800, "seconds": 10801.3, "status": "timeout"}
+{"step": "M-h08-s0", "limit": 10800, "seconds": 10800.5, "status": "timeout"}
+{"step": "M-h08-s1", "limit": 10800, "seconds": 10800.7, "status": "timeout"}
+{"step": "M-h09-s0", "limit": 10800, "seconds": 10802.2, "status": "timeout"}
+{"step": "M-h09-s1", "limit": 10800, "seconds": 10802.5, "status": "timeout"}
+{"step": "M-h10-s0", "limit": 10800, "seconds": 10800.6, "status": "timeout"}
+{"step": "M-h10-s1", "limit": 10800, "seconds": 10800.9, "status": "timeout"}
+{"step": "M-h11-s0", "limit": 10800, "seconds": 10801.4, "status": "timeout"}
+{"step": "M-h11-s1", "limit": 10800, "seconds": 10801.6, "status": "timeout"}
+VERDICT caseb=CASEB_OPEN closed_cubes=0 control=CONTROL_OK open_cubes=["M-h00-s0", "M-h00-s1", "M-h01-s0", "M-h01-s1", "M-h02-s0", "M-h02-s1", "M-h03-s0", "M-h03-s1", "M-h04-s0", "M-h04-s1", "M-h05-s0", "M-h05-s1", "M-h06-s0", "M-h06-s1", "M-h07-s0", "M-h07-s1", "M-h08-s0", "M-h08-s1", "M-h09-s0", "M-h09-s1", "M-h10-s0", "M-h10-s1", "M-h11-s0", "M-h11-s1"]
