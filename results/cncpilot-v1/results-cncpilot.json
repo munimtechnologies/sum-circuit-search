@@ -1,0 +1,4180 @@
+{
+ "job": "cncpilot-v1",
+ "code_sha256": {
+  "cncpilot.py": "5b18f03a03b93d414f013e6e323a8181e1b036739d48ae336e56df3866ca75df",
+  "job_cncpilot.py": "d4668aac200a64d6e9cd88d0173b7a6e28526fc5d509d5b145018a8d5b36a0f6",
+  "test_cncpilot.py": "317c28b12ef96db2022b42f10e29ed89500a6bf0d4ac365f1bf03ff2cbd5956e",
+  "fetch_code.py": "1d6ac7f397facf95e77ba2898b3fe10e2f6e1ac18689f46477eea3bbe49d475d",
+  "build_march.py": "ab7da391deddec8a81e7d6c6eb96919aedffdb1308b90162589b113f94e9490c",
+  "extcore.py": "729de04e022f872966081a84cbacf8a161e4c39e883d28eca811a2e3ffc6482f",
+  "job_sum6ub.py": "d30398008b7b526a65972597d788de8551e631b1cdc511142c7e4c0ba5b2c7ce",
+  "u2star.py": "0716b9a7c936c9a65514a5382e59c5f639f74c404f837d394b9fa9eb0a03c8db",
+  "job_u2star.py": "79736a7e7c7fc702754afa8eb3a99f8355a2d08a84465548640a953c157dc181",
+  "u2star2.py": "ebdb36a9d71f4e635c4a40d591c99a378a33611e25f4e2bf55711d0dd026683e",
+  "job_u2star2.py": "fc4ad39229ba4e7356aa0a6cb9711b8e3b003ea7c8f92c79cd6cb03edbb3d09f",
+  "casebcore.py": "c29504448c22c47ffac9b635d58103b064eb80e508865d9664522f859e537e4f",
+  "job_caseb.py": "00f995d6bc3c65f944810f2b23263c0c067ee853d1eda33bf32d7048f38cf08f",
+  "casebcube.py": "add46e52523b8369a1b08c6e34c6054a59087e834be4760ad4f1289a29e6f712",
+  "job_casebcube.py": "332bc6352b19a949d4d98b98f2ee4cb386f45d444e3e8eece2ef30ff8ffaa778"
+ },
+ "machine": {
+  "cpu_model": "AMD Ryzen 9 5900HX with Radeon Graphics",
+  "cpus": 16,
+  "python": "3.12.15"
+ },
+ "args": {
+  "one": null,
+  "out_dir": "/out",
+  "workers": 4,
+  "control_depth": 5,
+  "control_limit": 120,
+  "depths": "10,8",
+  "march_limits": "1500,900",
+  "simple_depth": 8,
+  "sample": 40,
+  "limit": 300,
+  "seed": 20261215,
+  "march": "/work/CnC/march_cu/march_cu",
+  "targets": "A,B"
+ },
+ "started": "2026-12-15T23:39:38Z",
+ "controls": {
+  "V3": {
+   "want": "unsat",
+   "cubing": {
+    "vars": 336,
+    "clauses": 9252,
+    "cnf_sha256": "fb7719ba399c56ab647ac03ba67f86328a472ab95e20f55c1aedfe07c9a0986c",
+    "attempts": [
+     {
+      "status": "ok",
+      "depth": 5,
+      "limit": 600,
+      "returncode": 0,
+      "seconds": 0.1,
+      "march_status": null,
+      "n_cubes": 29,
+      "stdout_tail": "c down fraction = 0.020 and down exponent = 0.300\nc cubes are emitted to /out/work/V3.cnf.icnf\nc full lookahead due to high density!\nc the DIMACS p-line indicates a CNF of 336 variables and 9252 clauses.\nc equivalence reasoning is turned off.\nc clause-length heuristic with magic constants: bin = 25.00 and dec = 0.50\nc init_lookahead: longest clause has size 28\nc number of free variables = 313\nc highest active variable  = 336\nc dynamic_preselect_setsize :: off\nc |----------------------------------------------------------------|\rc\rc |********\rc |**********\rc |************\rc |**************\rc |****************\rc |******************\rc |********************\rc |**********************\rc |************************\rc |**************************\rc |****************************\rc |******************************\rc |********************************\rc |**********************************\rc |************************************\rc |**************************************\rc |****************************************\rc |******************************************\rc |********************************************\rc |**********************************************\rc |************************************************\rc |**************************************************\rc |****************************************************\rc |******************************************************\rc |********************************************************\rc |**********************************************************\rc |************************************************************\rc |**************************************************************\rc |****************************************************************\rc |****************************************************************\nc\nc main():: nodeCount: 0\nc main():: dead ends in main: 0\nc main():: lookAheadCount: 19347\nc main():: unitResolveCount: 716\nc time = 0.06 seconds\nc main():: necessary_assignments: 21\nc print learnt clauses and cubes\nc number of cubes 29, including 1 refuted leaves\nc average weight cubes 234.143, average weights leaves 242.000\n"
+     }
+    ],
+    "cuber": "march_cu",
+    "depth": 5
+   },
+   "state": "OK",
+   "results": [
+    {
+     "step": "V3-c00000",
+     "limit": 120,
+     "seconds": 0.6,
+     "cnc": [
+      265,
+      243,
+      272
+     ],
+     "sat": false,
+     "solver": "cadical195",
+     "vars": 336,
+     "clauses": 9255,
+     "build_seconds": 0.02,
+     "solve_seconds": 0.1,
+     "status": "unsat_in_family"
+    },
+    {
+     "step": "V3-c00001",
+     "limit": 120,
+     "seconds": 0.6,
+     "cnc": [
+      265,
+      243,
+      -272,
+      -190,
+      270
+     ],
+     "sat": false,
+     "solver": "cadical195",
+     "vars": 336,
+     "clauses": 9257,
+     "build_seconds": 0.02,
+     "solve_seconds": 0.1,
+     "status": "unsat_in_family"
+    },
+    {
+     "step": "V3-c00002",
+     "limit": 120,
+     "seconds": 0.6,
+     "cnc": [
+      265,
+      243,
+      -272,
+      -190,
+      -270
+     ],
+     "sat": false,
+     "solver": "cadical195",
+     "vars": 336,
+     "clauses": 9257,
+     "build_seconds": 0.02,
+     "solve_seconds": 0.13,
+     "status": "unsat_in_family"
+    },
+    {
+     "step": "V3-c00003",
+     "limit": 120,
+     "seconds": 0.6,
+     "cnc": [
+      265,
+      243,
+      -272,
+      190,
+      130
+     ],
+     "sat": false,
+     "solver": "cadical195",
+     "vars": 336,
+     "clauses": 9257,
+     "build_seconds": 0.02,
+     "solve_seconds": 0.09,
+     "status": "unsat_in_family"
+    },
+    {
+     "step": "V3-c00004",
+     "limit": 120,
+     "seconds": 0.6,
+     "cnc": [
+      265,
+      243,
+      -272,
+      190,
+      -130
+     ],
+     "sat": false,
+     "solver": "cadical195",
+     "vars": 336,
+     "clauses": 9257,
+     "build_seconds": 0.02,
+     "solve_seconds": 0.09,
+     "status": "unsat_in_family"
+    },
+    {
+     "step": "V3-c00005",
+     "limit": 120,
+     "seconds": 0.6,
+     "cnc": [
+      265,
+      -243,
+      252,
+      266,
+      272
+     ],
+     "sat": false,
+     "solver": "cadical195",
+     "vars": 336,
+     "clauses": 9257,
+     "build_seconds": 0.02,
+     "solve_seconds": 0.12,
+     "status": "unsat_in_family"
+    },
+    {
+     "step": "V3-c00006",
+     "limit": 120,
+     "seconds": 0.6,
+     "cnc": [
+      265,
+      -243,
+      252,
+      266,
+      -272
+     ],
+     "sat": false,
+     "solver": "cadical195",
+     "vars": 336,
+     "clauses": 9257,
+     "build_seconds": 0.02,
+     "solve_seconds": 0.09,
+     "status": "unsat_in_family"
+    },
+    {
+     "step": "V3-c00007",
+     "limit": 120,
+     "seconds": 0.6,
+     "cnc": [
+      265,
+      -243,
+      252,
+      -266,
+      -102
+     ],
+     "sat": false,
+     "solver": "cadical195",
+     "vars": 336,
+     "clauses": 9257,
+     "build_seconds": 0.02,
+     "solve_seconds": 0.12,
+     "status": "unsat_in_family"
+    },
+    {
+     "step": "V3-c00008",
+     "limit": 120,
+     "seconds": 0.6,
+     "cnc": [
+      265,
+      -243,
+      252,
+      -266,
+      102
+     ],
+     "sat": false,
+     "solver": "cadical195",
+     "vars": 336,
+     "clauses": 9257,
+     "build_seconds": 0.01,
+     "solve_seconds": 0.1,
+     "status": "unsat_in_family"
+    },
+    {
+     "step": "V3-c00009",
+     "limit": 120,
+     "seconds": 0.4,
+     "cnc": [
+      265,
+      -243,
+      -252,
+      267,
+      272
+     ],
+     "sat": false,
+     "solver": "cadical195",
+     "vars": 336,
+     "clauses": 9257,
+     "build_seconds": 0.02,
+     "solve_seconds": 0.07,
+     "status": "unsat_in_family"
+    },
+    {
+     "step": "V3-c00010",
+     "limit": 120,
+     "seconds": 0.6,
+     "cnc": [
+      265,
+      -243,
+      -252,
+      267,
+      -272
+     ],
+     "sat": false,
+     "solver": "cadical195",
+     "vars": 336,
+     "clauses": 9257,
+     "build_seconds": 0.02,
+     "solve_seconds": 0.08,
+     "status": "unsat_in_family"
+    },
+    {
+     "step": "V3-c00011",
+     "limit": 120,
+     "seconds": 0.6,
+     "cnc": [
+      265,
+      -243,
+      -252,
+      -267,
+      -190
+     ],
+     "sat": false,
+     "solver": "cadical195",
+     "vars": 336,
+     "clauses": 9257,
+     "build_seconds": 0.01,
+     "solve_seconds": 0.15,
+     "status": "unsat_in_family"
+    },
+    {
+     "step": "V3-c00012",
+     "limit": 120,
+     "seconds": 0.6,
+     "cnc": [
+      265,
+      -243,
+      -252,
+      -267,
+      190
+     ],
+     "sat": false,
+     "solver": "cadical195",
+     "vars": 336,
+     "clauses": 9257,
+     "build_seconds": 0.01,
+     "solve_seconds": 0.08,
+     "status": "unsat_in_family"
+    },
+    {
+     "step": "V3-c00013",
+     "limit": 120,
+     "seconds": 0.6,
+     "cnc": [
+      -265,
+      243,
+      -141,
+      142,
+      125
+     ],
+     "sat": false,
+     "solver": "cadical195",
+     "vars": 336,
+     "clauses": 9257,
+     "build_seconds": 0.01,
+     "solve_seconds": 0.07,
+     "status": "unsat_in_family"
+    },
+    {
+     "step": "V3-c00014",
+     "limit": 120,
+     "seconds": 0.6,
+     "cnc": [
+      -265,
+      243,
+      -141,
+      142,
+      -125
+     ],
+     "sat": false,
+     "solver": "cadical195",
+     "vars": 336,
+     "clauses": 9257,
+     "build_seconds": 0.01,
+     "solve_seconds": 0.07,
+     "status": "unsat_in_family"
+    },
+    {
+     "step": "V3-c00015",
+     "limit": 120,
+     "seconds": 0.6,
+     "cnc": [
+      -265,
+      243,
+      -141,
+      -142,
+      125
+     ],
+     "sat": false,
+     "solver": "cadical195",
+     "vars": 336,
+     "clauses": 9257,
+     "build_seconds": 0.02,
+     "solve_seconds": 0.09,
+     "status": "unsat_in_family"
+    },
+    {
+     "step": "V3-c00016",
+     "limit": 120,
+     "seconds": 0.6,
+     "cnc": [
+      -265,
+      243,
+      -141,
+      -142,
+      -125
+     ],
+     "sat": false,
+     "solver": "cadical195",
+     "vars": 336,
+     "clauses": 9257,
+     "build_seconds": 0.01,
+     "solve_seconds": 0.09,
+     "status": "unsat_in_family"
+    },
+    {
+     "step": "V3-c00017",
+     "limit": 120,
+     "seconds": 0.6,
+     "cnc": [
+      -265,
+      243,
+      141,
+      -140,
+      125
+     ],
+     "sat": false,
+     "solver": "cadical195",
+     "vars": 336,
+     "clauses": 9257,
+     "build_seconds": 0.01,
+     "solve_seconds": 0.07,
+     "status": "unsat_in_family"
+    },
+    {
+     "step": "V3-c00018",
+     "limit": 120,
+     "seconds": 0.6,
+     "cnc": [
+      -265,
+      243,
+      141,
+      -140,
+      -125
+     ],
+     "sat": false,
+     "solver": "cadical195",
+     "vars": 336,
+     "clauses": 9257,
+     "build_seconds": 0.02,
+     "solve_seconds": 0.08,
+     "status": "unsat_in_family"
+    },
+    {
+     "step": "V3-c00019",
+     "limit": 120,
+     "seconds": 0.6,
+     "cnc": [
+      -265,
+      243,
+      141,
+      140,
+      142
+     ],
+     "sat": false,
+     "solver": "cadical195",
+     "vars": 336,
+     "clauses": 9257,
+     "build_seconds": 0.01,
+     "solve_seconds": 0.09,
+     "status": "unsat_in_family"
+    },
+    {
+     "step": "V3-c00020",
+     "limit": 120,
+     "seconds": 0.6,
+     "cnc": [
+      -265,
+      243,
+      141,
+      140,
+      -142
+     ],
+     "sat": false,
+     "solver": "cadical195",
+     "vars": 336,
+     "clauses": 9257,
+     "build_seconds": 0.02,
+     "solve_seconds": 0.09,
+     "status": "unsat_in_family"
+    },
+    {
+     "step": "V3-c00021",
+     "limit": 120,
+     "seconds": 0.6,
+     "cnc": [
+      -265,
+      -243,
+      -141,
+      252,
+      -142
+     ],
+     "sat": false,
+     "solver": "cadical195",
+     "vars": 336,
+     "clauses": 9257,
+     "build_seconds": 0.01,
+     "solve_seconds": 0.1,
+     "status": "unsat_in_family"
+    },
+    {
+     "step": "V3-c00022",
+     "limit": 120,
+     "seconds": 0.6,
+     "cnc": [
+      -265,
+      -243,
+      -141,
+      252,
+      142
+     ],
+     "sat": false,
+     "solver": "cadical195",
+     "vars": 336,
+     "clauses": 9257,
+     "build_seconds": 0.01,
+     "solve_seconds": 0.07,
+     "status": "unsat_in_family"
+    },
+    {
+     "step": "V3-c00023",
+     "limit": 120,
+     "seconds": 0.6,
+     "cnc": [
+      -265,
+      -243,
+      -141,
+      -252,
+      142
+     ],
+     "sat": false,
+     "solver": "cadical195",
+     "vars": 336,
+     "clauses": 9257,
+     "build_seconds": 0.01,
+     "solve_seconds": 0.1,
+     "status": "unsat_in_family"
+    },
+    {
+     "step": "V3-c00024",
+     "limit": 120,
+     "seconds": 0.6,
+     "cnc": [
+      -265,
+      -243,
+      -141,
+      -252,
+      -142
+     ],
+     "sat": false,
+     "solver": "cadical195",
+     "vars": 336,
+     "clauses": 9257,
+     "build_seconds": 0.02,
+     "solve_seconds": 0.09,
+     "status": "unsat_in_family"
+    },
+    {
+     "step": "V3-c00025",
+     "limit": 120,
+     "seconds": 0.6,
+     "cnc": [
+      -265,
+      -243,
+      141,
+      142,
+      252
+     ],
+     "sat": false,
+     "solver": "cadical195",
+     "vars": 336,
+     "clauses": 9257,
+     "build_seconds": 0.01,
+     "solve_seconds": 0.09,
+     "status": "unsat_in_family"
+    },
+    {
+     "step": "V3-c00026",
+     "limit": 120,
+     "seconds": 0.6,
+     "cnc": [
+      -265,
+      -243,
+      141,
+      142,
+      -252
+     ],
+     "sat": false,
+     "solver": "cadical195",
+     "vars": 336,
+     "clauses": 9257,
+     "build_seconds": 0.02,
+     "solve_seconds": 0.11,
+     "status": "unsat_in_family"
+    },
+    {
+     "step": "V3-c00027",
+     "limit": 120,
+     "seconds": 0.6,
+     "cnc": [
+      -265,
+      -243,
+      141,
+      -142,
+      -140
+     ],
+     "sat": false,
+     "solver": "cadical195",
+     "vars": 336,
+     "clauses": 9257,
+     "build_seconds": 0.01,
+     "solve_seconds": 0.09,
+     "status": "unsat_in_family"
+    },
+    {
+     "step": "V3-c00028",
+     "limit": 120,
+     "seconds": 0.6,
+     "cnc": [
+      -265,
+      -243,
+      141,
+      -142,
+      140
+     ],
+     "sat": false,
+     "solver": "cadical195",
+     "vars": 336,
+     "clauses": 9257,
+     "build_seconds": 0.01,
+     "solve_seconds": 0.15,
+     "status": "unsat_in_family"
+    }
+   ]
+  },
+  "V4": {
+   "want": "sat",
+   "cubing": {
+    "vars": 827,
+    "clauses": 58215,
+    "cnf_sha256": "6c12e971e3c65a8d3f1bd834a565164a58b899477bd5db0e7d20d3393a4a5d24",
+    "attempts": [
+     {
+      "status": "ok",
+      "depth": 5,
+      "limit": 600,
+      "returncode": 0,
+      "seconds": 0.7,
+      "march_status": null,
+      "n_cubes": 32,
+      "stdout_tail": "c down fraction = 0.020 and down exponent = 0.300\nc cubes are emitted to /out/work/V4.cnf.icnf\nc full lookahead due to high density!\nc the DIMACS p-line indicates a CNF of 827 variables and 58215 clauses.\nc equivalence reasoning is turned off.\nc clause-length heuristic with magic constants: bin = 25.00 and dec = 0.50\nc init_lookahead: longest clause has size 66\nc number of free variables = 784\nc highest active variable  = 827\nc dynamic_preselect_setsize :: off\nc |----------------------------------------------------------------|\rc\rc |**\rc |****\rc |******\rc |********\rc |**********\rc |************\rc |**************\rc |****************\rc |******************\rc |********************\rc |**********************\rc |************************\rc |**************************\rc |****************************\rc |******************************\rc |********************************\rc |**********************************\rc |************************************\rc |**************************************\rc |****************************************\rc |******************************************\rc |********************************************\rc |**********************************************\rc |************************************************\rc |**************************************************\rc |****************************************************\rc |******************************************************\rc |********************************************************\rc |**********************************************************\rc |************************************************************\rc |**************************************************************\rc |****************************************************************\rc |****************************************************************\nc\nc main():: nodeCount: 0\nc main():: dead ends in main: 0\nc main():: lookAheadCount: 67928\nc main():: unitResolveCount: 1058\nc time = 0.68 seconds\nc main():: necessary_assignments: 21\nc print learnt clauses and cubes\nc number of cubes 32, including 0 refuted leaves\nc average weight cubes 642.875, average weights leaves -nan\n"
+     }
+    ],
+    "cuber": "march_cu",
+    "depth": 5
+   },
+   "state": "OK",
+   "results": [
+    {
+     "step": "V4-c00000",
+     "limit": 120,
+     "seconds": 4.4,
+     "cnc": [
+      503,
+      696,
+      701,
+      341,
+      307
+     ],
+     "sat": false,
+     "solver": "cadical195",
+     "vars": 827,
+     "clauses": 58220,
+     "build_seconds": 0.09,
+     "solve_seconds": 3.94,
+     "status": "unsat_in_family"
+    },
+    {
+     "step": "V4-c00001",
+     "limit": 120,
+     "seconds": 13.0,
+     "cnc": [
+      503,
+      696,
+      701,
+      341,
+      -307
+     ],
+     "sat": false,
+     "solver": "cadical195",
+     "vars": 827,
+     "clauses": 58220,
+     "build_seconds": 0.09,
+     "solve_seconds": 12.44,
+     "status": "unsat_in_family"
+    },
+    {
+     "step": "V4-c00002",
+     "limit": 120,
+     "seconds": 2.0,
+     "cnc": [
+      503,
+      696,
+      701,
+      -341,
+      349
+     ],
+     "sat": false,
+     "solver": "cadical195",
+     "vars": 827,
+     "clauses": 58220,
+     "build_seconds": 0.09,
+     "solve_seconds": 1.38,
+     "status": "unsat_in_family"
+    },
+    {
+     "step": "V4-c00003",
+     "limit": 120,
+     "seconds": 5.2,
+     "cnc": [
+      503,
+      696,
+      701,
+      -341,
+      -349
+     ],
+     "sat": false,
+     "solver": "cadical195",
+     "vars": 827,
+     "clauses": 58220,
+     "build_seconds": 0.08,
+     "solve_seconds": 4.66,
+     "status": "unsat_in_family"
+    },
+    {
+     "step": "V4-c00004",
+     "limit": 120,
+     "seconds": 17.2,
+     "cnc": [
+      503,
+      696,
+      -701,
+      512,
+      341
+     ],
+     "sat": false,
+     "solver": "cadical195",
+     "vars": 827,
+     "clauses": 58220,
+     "build_seconds": 0.09,
+     "solve_seconds": 16.59,
+     "status": "unsat_in_family"
+    },
+    {
+     "step": "V4-c00005",
+     "limit": 120,
+     "seconds": 8.4,
+     "cnc": [
+      503,
+      696,
+      -701,
+      512,
+      -341
+     ],
+     "sat": false,
+     "solver": "cadical195",
+     "vars": 827,
+     "clauses": 58220,
+     "build_seconds": 0.09,
+     "solve_seconds": 7.82,
+     "status": "unsat_in_family"
+    },
+    {
+     "step": "V4-c00006",
+     "limit": 120,
+     "seconds": 13.4,
+     "cnc": [
+      503,
+      696,
+      -701,
+      -512,
+      307
+     ],
+     "sat": false,
+     "solver": "cadical195",
+     "vars": 827,
+     "clauses": 58220,
+     "build_seconds": 0.09,
+     "solve_seconds": 12.87,
+     "status": "unsat_in_family"
+    },
+    {
+     "step": "V4-c00007",
+     "limit": 120,
+     "seconds": 36.9,
+     "cnc": [
+      503,
+      696,
+      -701,
+      -512,
+      -307
+     ],
+     "sat": false,
+     "solver": "cadical195",
+     "vars": 827,
+     "clauses": 58220,
+     "build_seconds": 0.07,
+     "solve_seconds": 36.39,
+     "status": "unsat_in_family"
+    },
+    {
+     "step": "V4-c00008",
+     "limit": 120,
+     "seconds": 13.6,
+     "cnc": [
+      503,
+      -696,
+      368,
+      -366,
+      341
+     ],
+     "sat": false,
+     "solver": "cadical195",
+     "vars": 827,
+     "clauses": 58220,
+     "build_seconds": 0.09,
+     "solve_seconds": 13.13,
+     "status": "unsat_in_family"
+    },
+    {
+     "step": "V4-c00009",
+     "limit": 120,
+     "seconds": 10.2,
+     "cnc": [
+      503,
+      -696,
+      368,
+      -366,
+      -341
+     ],
+     "sat": false,
+     "solver": "cadical195",
+     "vars": 827,
+     "clauses": 58220,
+     "build_seconds": 0.08,
+     "solve_seconds": 9.7,
+     "status": "unsat_in_family"
+    },
+    {
+     "step": "V4-c00010",
+     "limit": 120,
+     "seconds": 15.8,
+     "cnc": [
+      503,
+      -696,
+      368,
+      366,
+      341
+     ],
+     "sat": false,
+     "solver": "cadical195",
+     "vars": 827,
+     "clauses": 58220,
+     "build_seconds": 0.12,
+     "solve_seconds": 15.31,
+     "status": "unsat_in_family"
+    },
+    {
+     "step": "V4-c00011",
+     "limit": 120,
+     "seconds": 9.0,
+     "cnc": [
+      503,
+      -696,
+      368,
+      366,
+      -341
+     ],
+     "sat": false,
+     "solver": "cadical195",
+     "vars": 827,
+     "clauses": 58220,
+     "build_seconds": 0.11,
+     "solve_seconds": 8.25,
+     "status": "unsat_in_family"
+    },
+    {
+     "step": "V4-c00012",
+     "limit": 120,
+     "seconds": 19.2,
+     "cnc": [
+      503,
+      -696,
+      -368,
+      -366,
+      345
+     ],
+     "sat": false,
+     "solver": "cadical195",
+     "vars": 827,
+     "clauses": 58220,
+     "build_seconds": 0.09,
+     "solve_seconds": 18.54,
+     "status": "unsat_in_family"
+    },
+    {
+     "step": "V4-c00013",
+     "limit": 120,
+     "seconds": 9.0,
+     "cnc": [
+      503,
+      -696,
+      -368,
+      -366,
+      -345
+     ],
+     "sat": false,
+     "solver": "cadical195",
+     "vars": 827,
+     "clauses": 58220,
+     "build_seconds": 0.12,
+     "solve_seconds": 8.13,
+     "status": "unsat_in_family"
+    },
+    {
+     "step": "V4-c00014",
+     "limit": 120,
+     "seconds": 20.4,
+     "cnc": [
+      503,
+      -696,
+      -368,
+      366,
+      -367
+     ],
+     "sat": false,
+     "solver": "cadical195",
+     "vars": 827,
+     "clauses": 58220,
+     "build_seconds": 0.13,
+     "solve_seconds": 19.71,
+     "status": "unsat_in_family"
+    },
+    {
+     "step": "V4-c00015",
+     "limit": 120,
+     "seconds": 93.3,
+     "cnc": [
+      503,
+      -696,
+      -368,
+      366,
+      367
+     ],
+     "sat": false,
+     "solver": "cadical195",
+     "vars": 827,
+     "clauses": 58220,
+     "build_seconds": 0.1,
+     "solve_seconds": 92.57,
+     "status": "unsat_in_family"
+    },
+    {
+     "step": "V4-c00016",
+     "limit": 120,
+     "seconds": 4.8,
+     "cnc": [
+      -503,
+      -366,
+      -691,
+      368,
+      341
+     ],
+     "sat": false,
+     "solver": "cadical195",
+     "vars": 827,
+     "clauses": 58220,
+     "build_seconds": 0.13,
+     "solve_seconds": 4.21,
+     "status": "unsat_in_family"
+    },
+    {
+     "step": "V4-c00017",
+     "limit": 120,
+     "seconds": 3.6,
+     "cnc": [
+      -503,
+      -366,
+      -691,
+      368,
+      -341
+     ],
+     "sat": false,
+     "solver": "cadical195",
+     "vars": 827,
+     "clauses": 58220,
+     "build_seconds": 0.11,
+     "solve_seconds": 2.9,
+     "status": "unsat_in_family"
+    },
+    {
+     "step": "V4-c00018",
+     "limit": 120,
+     "seconds": 5.6,
+     "cnc": [
+      -503,
+      -366,
+      -691,
+      -368,
+      341
+     ],
+     "sat": false,
+     "solver": "cadical195",
+     "vars": 827,
+     "clauses": 58220,
+     "build_seconds": 0.09,
+     "solve_seconds": 5.09,
+     "status": "unsat_in_family"
+    },
+    {
+     "step": "V4-c00019",
+     "limit": 120,
+     "seconds": 4.0,
+     "cnc": [
+      -503,
+      -366,
+      -691,
+      -368,
+      -341
+     ],
+     "sat": false,
+     "solver": "cadical195",
+     "vars": 827,
+     "clauses": 58220,
+     "build_seconds": 0.1,
+     "solve_seconds": 3.38,
+     "status": "unsat_in_family"
+    },
+    {
+     "step": "V4-c00020",
+     "limit": 120,
+     "seconds": 12.0,
+     "cnc": [
+      -503,
+      -366,
+      691,
+      -368,
+      341
+     ],
+     "sat": false,
+     "solver": "cadical195",
+     "vars": 827,
+     "clauses": 58220,
+     "build_seconds": 0.09,
+     "solve_seconds": 11.38,
+     "status": "unsat_in_family"
+    },
+    {
+     "step": "V4-c00021",
+     "limit": 120,
+     "seconds": 5.4,
+     "cnc": [
+      -503,
+      -366,
+      691,
+      -368,
+      -341
+     ],
+     "sat": false,
+     "solver": "cadical195",
+     "vars": 827,
+     "clauses": 58220,
+     "build_seconds": 0.11,
+     "solve_seconds": 4.76,
+     "status": "unsat_in_family"
+    },
+    {
+     "step": "V4-c00022",
+     "limit": 120,
+     "seconds": 9.0,
+     "cnc": [
+      -503,
+      -366,
+      691,
+      368,
+      341
+     ],
+     "sat": false,
+     "solver": "cadical195",
+     "vars": 827,
+     "clauses": 58220,
+     "build_seconds": 0.09,
+     "solve_seconds": 8.43,
+     "status": "unsat_in_family"
+    },
+    {
+     "step": "V4-c00023",
+     "limit": 120,
+     "seconds": 4.8,
+     "cnc": [
+      -503,
+      -366,
+      691,
+      368,
+      -341
+     ],
+     "sat": false,
+     "solver": "cadical195",
+     "vars": 827,
+     "clauses": 58220,
+     "build_seconds": 0.1,
+     "solve_seconds": 4.3,
+     "status": "unsat_in_family"
+    },
+    {
+     "step": "V4-c00024",
+     "limit": 120,
+     "seconds": 6.6,
+     "cnc": [
+      -503,
+      366,
+      -367,
+      -691,
+      345
+     ],
+     "sat": false,
+     "solver": "cadical195",
+     "vars": 827,
+     "clauses": 58220,
+     "build_seconds": 0.09,
+     "solve_seconds": 6.08,
+     "status": "unsat_in_family"
+    },
+    {
+     "step": "V4-c00025",
+     "limit": 120,
+     "seconds": 4.4,
+     "cnc": [
+      -503,
+      366,
+      -367,
+      -691,
+      -345
+     ],
+     "sat": false,
+     "solver": "cadical195",
+     "vars": 827,
+     "clauses": 58220,
+     "build_seconds": 0.09,
+     "solve_seconds": 3.74,
+     "status": "unsat_in_family"
+    },
+    {
+     "step": "V4-c00026",
+     "limit": 120,
+     "seconds": 10.6,
+     "cnc": [
+      -503,
+      366,
+      -367,
+      691,
+      341
+     ],
+     "sat": false,
+     "solver": "cadical195",
+     "vars": 827,
+     "clauses": 58220,
+     "build_seconds": 0.09,
+     "solve_seconds": 10.0,
+     "status": "unsat_in_family"
+    },
+    {
+     "step": "V4-c00027",
+     "limit": 120,
+     "seconds": 5.2,
+     "cnc": [
+      -503,
+      366,
+      -367,
+      691,
+      -341
+     ],
+     "sat": false,
+     "solver": "cadical195",
+     "vars": 827,
+     "clauses": 58220,
+     "build_seconds": 0.09,
+     "solve_seconds": 4.6,
+     "status": "unsat_in_family"
+    },
+    {
+     "step": "V4-c00028",
+     "limit": 120,
+     "seconds": 5.4,
+     "cnc": [
+      -503,
+      366,
+      367,
+      368,
+      -691
+     ],
+     "sat": false,
+     "solver": "cadical195",
+     "vars": 827,
+     "clauses": 58220,
+     "build_seconds": 0.08,
+     "solve_seconds": 4.91,
+     "status": "unsat_in_family"
+    },
+    {
+     "step": "V4-c00029",
+     "limit": 120,
+     "seconds": 1.6,
+     "cnc": [
+      -503,
+      366,
+      367,
+      368,
+      691
+     ],
+     "sat": true,
+     "solver": "cadical195",
+     "vars": 827,
+     "clauses": 58220,
+     "lifted_gates": 11,
+     "and_gates": 3,
+     "phases_ok": true,
+     "lifted_ok": true,
+     "independent_ok": true,
+     "cube_ok": true,
+     "build_seconds": 0.1,
+     "solve_seconds": 0.92,
+     "status": "sat_verified"
+    },
+    {
+     "step": "V4-c00030",
+     "limit": 120,
+     "seconds": 22.4,
+     "cnc": [
+      -503,
+      366,
+      367,
+      -368,
+      -691
+     ],
+     "sat": false,
+     "solver": "cadical195",
+     "vars": 827,
+     "clauses": 58220,
+     "build_seconds": 0.09,
+     "solve_seconds": 21.77,
+     "status": "unsat_in_family"
+    },
+    {
+     "step": "V4-c00031",
+     "limit": 120,
+     "seconds": 4.0,
+     "cnc": [
+      -503,
+      366,
+      367,
+      -368,
+      691
+     ],
+     "sat": true,
+     "solver": "cadical195",
+     "vars": 827,
+     "clauses": 58220,
+     "lifted_gates": 11,
+     "and_gates": 3,
+     "phases_ok": true,
+     "lifted_ok": true,
+     "independent_ok": true,
+     "cube_ok": true,
+     "build_seconds": 0.08,
+     "solve_seconds": 3.47,
+     "status": "sat_verified"
+    }
+   ]
+  },
+  "K2-h03-s0": {
+   "want": "unsat",
+   "cubing": {
+    "vars": 284,
+    "clauses": 8760,
+    "cnf_sha256": "434e547bdf75a15c8e4b66c3f23dc0a18bbdaa2fd6abd7e70743727f6cfc2b68",
+    "attempts": [
+     {
+      "status": "ok",
+      "depth": 5,
+      "limit": 600,
+      "returncode": 0,
+      "seconds": 0.0,
+      "march_status": null,
+      "n_cubes": 24,
+      "stdout_tail": "c down fraction = 0.020 and down exponent = 0.300\nc cubes are emitted to /out/work/K2-h03-s0.cnf.icnf\nc full lookahead due to high density!\nc the DIMACS p-line indicates a CNF of 284 variables and 8760 clauses.\nc equivalence reasoning is turned off.\nc clause-length heuristic with magic constants: bin = 25.00 and dec = 0.50\nc init_lookahead: longest clause has size 28\nc number of free variables = 256\nc highest active variable  = 284\nc dynamic_preselect_setsize :: off\nc |----------------------------------------------------------------|\rc\rc |****\rc |********\rc |****************\rc |******************\rc |********************\rc |**********************\rc |************************\rc |**************************\rc |****************************\rc |******************************\rc |********************************\rc |**********************************\rc |************************************\rc |**************************************\rc |****************************************\rc |******************************************\rc |********************************************\rc |**********************************************\rc |************************************************\rc |********************************************************\rc |**********************************************************\rc |************************************************************\rc |**************************************************************\rc |****************************************************************\rc |****************************************************************\nc\nc main():: nodeCount: 0\nc main():: dead ends in main: 0\nc main():: lookAheadCount: 15275\nc main():: unitResolveCount: 505\nc time = 0.04 seconds\nc main():: necessary_assignments: 14\nc print learnt clauses and cubes\nc number of cubes 24, including 4 refuted leaves\nc average weight cubes 181.200, average weights leaves 116.500\n"
+     }
+    ],
+    "cuber": "march_cu",
+    "depth": 5
+   },
+   "state": "OK",
+   "results": [
+    {
+     "step": "K2-h03-s0-c00000",
+     "limit": 120,
+     "seconds": 0.6,
+     "cnc": [
+      -186,
+      266,
+      257,
+      -242
+     ],
+     "sat": false,
+     "solver": "cadical195",
+     "vars": 284,
+     "clauses": 8764,
+     "build_seconds": 0.02,
+     "solve_seconds": 0.08,
+     "status": "unsat_in_family"
+    },
+    {
+     "step": "K2-h03-s0-c00001",
+     "limit": 120,
+     "seconds": 0.6,
+     "cnc": [
+      -186,
+      266,
+      257,
+      242
+     ],
+     "sat": false,
+     "solver": "cadical195",
+     "vars": 284,
+     "clauses": 8764,
+     "build_seconds": 0.02,
+     "solve_seconds": 0.09,
+     "status": "unsat_in_family"
+    },
+    {
+     "step": "K2-h03-s0-c00002",
+     "limit": 120,
+     "seconds": 0.6,
+     "cnc": [
+      -186,
+      266,
+      -257
+     ],
+     "sat": false,
+     "solver": "cadical195",
+     "vars": 284,
+     "clauses": 8763,
+     "build_seconds": 0.02,
+     "solve_seconds": 0.08,
+     "status": "unsat_in_family"
+    },
+    {
+     "step": "K2-h03-s0-c00003",
+     "limit": 120,
+     "seconds": 0.6,
+     "cnc": [
+      -186,
+      -266,
+      187,
+      -128,
+      -190
+     ],
+     "sat": false,
+     "solver": "cadical195",
+     "vars": 284,
+     "clauses": 8765,
+     "build_seconds": 0.01,
+     "solve_seconds": 0.09,
+     "status": "unsat_in_family"
+    },
+    {
+     "step": "K2-h03-s0-c00004",
+     "limit": 120,
+     "seconds": 0.6,
+     "cnc": [
+      -186,
+      -266,
+      187,
+      -128,
+      190
+     ],
+     "sat": false,
+     "solver": "cadical195",
+     "vars": 284,
+     "clauses": 8765,
+     "build_seconds": 0.01,
+     "solve_seconds": 0.1,
+     "status": "unsat_in_family"
+    },
+    {
+     "step": "K2-h03-s0-c00005",
+     "limit": 120,
+     "seconds": 0.6,
+     "cnc": [
+      -186,
+      -266,
+      187,
+      128,
+      -190
+     ],
+     "sat": false,
+     "solver": "cadical195",
+     "vars": 284,
+     "clauses": 8765,
+     "build_seconds": 0.01,
+     "solve_seconds": 0.09,
+     "status": "unsat_in_family"
+    },
+    {
+     "step": "K2-h03-s0-c00006",
+     "limit": 120,
+     "seconds": 0.6,
+     "cnc": [
+      -186,
+      -266,
+      187,
+      128,
+      190
+     ],
+     "sat": false,
+     "solver": "cadical195",
+     "vars": 284,
+     "clauses": 8765,
+     "build_seconds": 0.02,
+     "solve_seconds": 0.11,
+     "status": "unsat_in_family"
+    },
+    {
+     "step": "K2-h03-s0-c00007",
+     "limit": 120,
+     "seconds": 0.6,
+     "cnc": [
+      -186,
+      -266,
+      -187,
+      189,
+      127
+     ],
+     "sat": false,
+     "solver": "cadical195",
+     "vars": 284,
+     "clauses": 8765,
+     "build_seconds": 0.01,
+     "solve_seconds": 0.09,
+     "status": "unsat_in_family"
+    },
+    {
+     "step": "K2-h03-s0-c00008",
+     "limit": 120,
+     "seconds": 0.6,
+     "cnc": [
+      -186,
+      -266,
+      -187,
+      189,
+      -127
+     ],
+     "sat": false,
+     "solver": "cadical195",
+     "vars": 284,
+     "clauses": 8765,
+     "build_seconds": 0.01,
+     "solve_seconds": 0.1,
+     "status": "unsat_in_family"
+    },
+    {
+     "step": "K2-h03-s0-c00009",
+     "limit": 120,
+     "seconds": 0.4,
+     "cnc": [
+      -186,
+      -266,
+      -187,
+      -189,
+      141
+     ],
+     "sat": false,
+     "solver": "cadical195",
+     "vars": 284,
+     "clauses": 8765,
+     "build_seconds": 0.01,
+     "solve_seconds": 0.07,
+     "status": "unsat_in_family"
+    },
+    {
+     "step": "K2-h03-s0-c00010",
+     "limit": 120,
+     "seconds": 0.6,
+     "cnc": [
+      -186,
+      -266,
+      -187,
+      -189,
+      -141
+     ],
+     "sat": false,
+     "solver": "cadical195",
+     "vars": 284,
+     "clauses": 8765,
+     "build_seconds": 0.01,
+     "solve_seconds": 0.08,
+     "status": "unsat_in_family"
+    },
+    {
+     "step": "K2-h03-s0-c00011",
+     "limit": 120,
+     "seconds": 0.4,
+     "cnc": [
+      186,
+      -261,
+      265,
+      -188,
+      -142
+     ],
+     "sat": false,
+     "solver": "cadical195",
+     "vars": 284,
+     "clauses": 8765,
+     "build_seconds": 0.01,
+     "solve_seconds": 0.06,
+     "status": "unsat_in_family"
+    },
+    {
+     "step": "K2-h03-s0-c00012",
+     "limit": 120,
+     "seconds": 0.6,
+     "cnc": [
+      186,
+      -261,
+      265,
+      -188,
+      142
+     ],
+     "sat": false,
+     "solver": "cadical195",
+     "vars": 284,
+     "clauses": 8765,
+     "build_seconds": 0.01,
+     "solve_seconds": 0.08,
+     "status": "unsat_in_family"
+    },
+    {
+     "step": "K2-h03-s0-c00013",
+     "limit": 120,
+     "seconds": 0.4,
+     "cnc": [
+      186,
+      -261,
+      265,
+      188,
+      142
+     ],
+     "sat": false,
+     "solver": "cadical195",
+     "vars": 284,
+     "clauses": 8765,
+     "build_seconds": 0.01,
+     "solve_seconds": 0.08,
+     "status": "unsat_in_family"
+    },
+    {
+     "step": "K2-h03-s0-c00014",
+     "limit": 120,
+     "seconds": 0.6,
+     "cnc": [
+      186,
+      -261,
+      265,
+      188,
+      -142
+     ],
+     "sat": false,
+     "solver": "cadical195",
+     "vars": 284,
+     "clauses": 8765,
+     "build_seconds": 0.01,
+     "solve_seconds": 0.08,
+     "status": "unsat_in_family"
+    },
+    {
+     "step": "K2-h03-s0-c00015",
+     "limit": 120,
+     "seconds": 0.4,
+     "cnc": [
+      186,
+      -261,
+      -265,
+      187,
+      -142
+     ],
+     "sat": false,
+     "solver": "cadical195",
+     "vars": 284,
+     "clauses": 8765,
+     "build_seconds": 0.01,
+     "solve_seconds": 0.09,
+     "status": "unsat_in_family"
+    },
+    {
+     "step": "K2-h03-s0-c00016",
+     "limit": 120,
+     "seconds": 0.4,
+     "cnc": [
+      186,
+      -261,
+      -265,
+      187,
+      142
+     ],
+     "sat": false,
+     "solver": "cadical195",
+     "vars": 284,
+     "clauses": 8765,
+     "build_seconds": 0.01,
+     "solve_seconds": 0.08,
+     "status": "unsat_in_family"
+    },
+    {
+     "step": "K2-h03-s0-c00017",
+     "limit": 120,
+     "seconds": 0.6,
+     "cnc": [
+      186,
+      -261,
+      -265,
+      -187,
+      123
+     ],
+     "sat": false,
+     "solver": "cadical195",
+     "vars": 284,
+     "clauses": 8765,
+     "build_seconds": 0.01,
+     "solve_seconds": 0.11,
+     "status": "unsat_in_family"
+    },
+    {
+     "step": "K2-h03-s0-c00018",
+     "limit": 120,
+     "seconds": 0.6,
+     "cnc": [
+      186,
+      -261,
+      -265,
+      -187,
+      -123
+     ],
+     "sat": false,
+     "solver": "cadical195",
+     "vars": 284,
+     "clauses": 8765,
+     "build_seconds": 0.01,
+     "solve_seconds": 0.09,
+     "status": "unsat_in_family"
+    },
+    {
+     "step": "K2-h03-s0-c00019",
+     "limit": 120,
+     "seconds": 0.4,
+     "cnc": [
+      186,
+      261,
+      267
+     ],
+     "sat": false,
+     "solver": "cadical195",
+     "vars": 284,
+     "clauses": 8763,
+     "build_seconds": 0.01,
+     "solve_seconds": 0.07,
+     "status": "unsat_in_family"
+    },
+    {
+     "step": "K2-h03-s0-c00020",
+     "limit": 120,
+     "seconds": 0.4,
+     "cnc": [
+      186,
+      261,
+      -267,
+      187,
+      127
+     ],
+     "sat": false,
+     "solver": "cadical195",
+     "vars": 284,
+     "clauses": 8765,
+     "build_seconds": 0.01,
+     "solve_seconds": 0.08,
+     "status": "unsat_in_family"
+    },
+    {
+     "step": "K2-h03-s0-c00021",
+     "limit": 120,
+     "seconds": 0.6,
+     "cnc": [
+      186,
+      261,
+      -267,
+      187,
+      -127
+     ],
+     "sat": false,
+     "solver": "cadical195",
+     "vars": 284,
+     "clauses": 8765,
+     "build_seconds": 0.01,
+     "solve_seconds": 0.09,
+     "status": "unsat_in_family"
+    },
+    {
+     "step": "K2-h03-s0-c00022",
+     "limit": 120,
+     "seconds": 0.6,
+     "cnc": [
+      186,
+      261,
+      -267,
+      -187,
+      189
+     ],
+     "sat": false,
+     "solver": "cadical195",
+     "vars": 284,
+     "clauses": 8765,
+     "build_seconds": 0.02,
+     "solve_seconds": 0.09,
+     "status": "unsat_in_family"
+    },
+    {
+     "step": "K2-h03-s0-c00023",
+     "limit": 120,
+     "seconds": 0.6,
+     "cnc": [
+      186,
+      261,
+      -267,
+      -187,
+      -189
+     ],
+     "sat": false,
+     "solver": "cadical195",
+     "vars": 284,
+     "clauses": 8765,
+     "build_seconds": 0.01,
+     "solve_seconds": 0.08,
+     "status": "unsat_in_family"
+    }
+   ]
+  },
+  "K3-h07-s0": {
+   "want": "sat",
+   "cubing": {
+    "vars": 885,
+    "clauses": 75854,
+    "cnf_sha256": "53e6610bc012a479798c71ea89aba7f1de8d135ae764ee8bc2f7d9da748578b9",
+    "attempts": [
+     {
+      "status": "ok",
+      "depth": 5,
+      "limit": 600,
+      "returncode": 0,
+      "seconds": 0.7,
+      "march_status": null,
+      "n_cubes": 32,
+      "stdout_tail": "c down fraction = 0.020 and down exponent = 0.300\nc cubes are emitted to /out/work/K3-h07-s0.cnf.icnf\nc full lookahead due to high density!\nc the DIMACS p-line indicates a CNF of 885 variables and 75854 clauses.\nc equivalence reasoning is turned off.\nc clause-length heuristic with magic constants: bin = 25.00 and dec = 0.50\nc init_lookahead: longest clause has size 78\nc number of free variables = 833\nc highest active variable  = 885\nc dynamic_preselect_setsize :: off\nc |----------------------------------------------------------------|\rc\rc |**\rc |****\rc |******\rc |********\rc |**********\rc |************\rc |**************\rc |****************\rc |******************\rc |********************\rc |**********************\rc |************************\rc |**************************\rc |****************************\rc |******************************\rc |********************************\rc |**********************************\rc |************************************\rc |**************************************\rc |****************************************\rc |******************************************\rc |********************************************\rc |**********************************************\rc |************************************************\rc |**************************************************\rc |****************************************************\rc |******************************************************\rc |********************************************************\rc |**********************************************************\rc |************************************************************\rc |**************************************************************\rc |****************************************************************\rc |****************************************************************\nc\nc main():: nodeCount: 0\nc main():: dead ends in main: 0\nc main():: lookAheadCount: 84613\nc main():: unitResolveCount: 1401\nc time = 0.67 seconds\nc main():: necessary_assignments: 16\nc print learnt clauses and cubes\nc number of cubes 32, including 0 refuted leaves\nc average weight cubes 612.875, average weights leaves -nan\n"
+     }
+    ],
+    "cuber": "march_cu",
+    "depth": 5
+   },
+   "state": "OK",
+   "results": [
+    {
+     "step": "K3-h07-s0-c00000",
+     "limit": 120,
+     "seconds": 2.2,
+     "cnc": [
+      -610,
+      818,
+      783,
+      -613,
+      -455
+     ],
+     "sat": false,
+     "solver": "cadical195",
+     "vars": 885,
+     "clauses": 75859,
+     "build_seconds": 0.11,
+     "solve_seconds": 1.7,
+     "status": "unsat_in_family"
+    },
+    {
+     "step": "K3-h07-s0-c00001",
+     "limit": 120,
+     "seconds": 2.0,
+     "cnc": [
+      -610,
+      818,
+      783,
+      -613,
+      455
+     ],
+     "sat": false,
+     "solver": "cadical195",
+     "vars": 885,
+     "clauses": 75859,
+     "build_seconds": 0.12,
+     "solve_seconds": 1.45,
+     "status": "unsat_in_family"
+    },
+    {
+     "step": "K3-h07-s0-c00002",
+     "limit": 120,
+     "seconds": 3.6,
+     "cnc": [
+      -610,
+      818,
+      783,
+      613,
+      455
+     ],
+     "sat": false,
+     "solver": "cadical195",
+     "vars": 885,
+     "clauses": 75859,
+     "build_seconds": 0.13,
+     "solve_seconds": 3.02,
+     "status": "unsat_in_family"
+    },
+    {
+     "step": "K3-h07-s0-c00003",
+     "limit": 120,
+     "seconds": 1.6,
+     "cnc": [
+      -610,
+      818,
+      783,
+      613,
+      -455
+     ],
+     "sat": false,
+     "solver": "cadical195",
+     "vars": 885,
+     "clauses": 75859,
+     "build_seconds": 0.12,
+     "solve_seconds": 0.88,
+     "status": "unsat_in_family"
+    },
+    {
+     "step": "K3-h07-s0-c00004",
+     "limit": 120,
+     "seconds": 1.4,
+     "cnc": [
+      -610,
+      818,
+      -783,
+      -613,
+      -455
+     ],
+     "sat": false,
+     "solver": "cadical195",
+     "vars": 885,
+     "clauses": 75859,
+     "build_seconds": 0.12,
+     "solve_seconds": 0.76,
+     "status": "unsat_in_family"
+    },
+    {
+     "step": "K3-h07-s0-c00005",
+     "limit": 120,
+     "seconds": 1.4,
+     "cnc": [
+      -610,
+      818,
+      -783,
+      -613,
+      455
+     ],
+     "sat": false,
+     "solver": "cadical195",
+     "vars": 885,
+     "clauses": 75859,
+     "build_seconds": 0.11,
+     "solve_seconds": 0.84,
+     "status": "unsat_in_family"
+    },
+    {
+     "step": "K3-h07-s0-c00006",
+     "limit": 120,
+     "seconds": 1.4,
+     "cnc": [
+      -610,
+      818,
+      -783,
+      613,
+      455
+     ],
+     "sat": false,
+     "solver": "cadical195",
+     "vars": 885,
+     "clauses": 75859,
+     "build_seconds": 0.12,
+     "solve_seconds": 0.71,
+     "status": "unsat_in_family"
+    },
+    {
+     "step": "K3-h07-s0-c00007",
+     "limit": 120,
+     "seconds": 1.0,
+     "cnc": [
+      -610,
+      818,
+      -783,
+      613,
+      -455
+     ],
+     "sat": false,
+     "solver": "cadical195",
+     "vars": 885,
+     "clauses": 75859,
+     "build_seconds": 0.09,
+     "solve_seconds": 0.36,
+     "status": "unsat_in_family"
+    },
+    {
+     "step": "K3-h07-s0-c00008",
+     "limit": 120,
+     "seconds": 120.2,
+     "cnc": [
+      -610,
+      -818,
+      612,
+      420,
+      615
+     ],
+     "status": "timeout"
+    },
+    {
+     "step": "K3-h07-s0-c00009",
+     "limit": 120,
+     "seconds": 120.2,
+     "cnc": [
+      -610,
+      -818,
+      612,
+      420,
+      -615
+     ],
+     "status": "timeout"
+    },
+    {
+     "step": "K3-h07-s0-c00010",
+     "limit": 120,
+     "seconds": 120.2,
+     "cnc": [
+      -610,
+      -818,
+      612,
+      -420,
+      615
+     ],
+     "status": "timeout"
+    },
+    {
+     "step": "K3-h07-s0-c00011",
+     "limit": 120,
+     "seconds": 120.2,
+     "cnc": [
+      -610,
+      -818,
+      612,
+      -420,
+      -615
+     ],
+     "status": "timeout"
+    },
+    {
+     "step": "K3-h07-s0-c00012",
+     "limit": 120,
+     "seconds": 17.8,
+     "cnc": [
+      -610,
+      -818,
+      -612,
+      -420,
+      453
+     ],
+     "sat": true,
+     "solver": "cadical195",
+     "vars": 885,
+     "clauses": 75859,
+     "lifted_gates": 12,
+     "phases_ok": true,
+     "lifted_ok": true,
+     "independent_ok": true,
+     "cube_ok": true,
+     "build_seconds": 0.11,
+     "solve_seconds": 17.24,
+     "status": "sat_verified"
+    },
+    {
+     "step": "K3-h07-s0-c00013",
+     "limit": 120,
+     "seconds": 72.9,
+     "cnc": [
+      -610,
+      -818,
+      -612,
+      -420,
+      -453
+     ],
+     "sat": true,
+     "solver": "cadical195",
+     "vars": 885,
+     "clauses": 75859,
+     "lifted_gates": 12,
+     "phases_ok": true,
+     "lifted_ok": true,
+     "independent_ok": true,
+     "cube_ok": true,
+     "build_seconds": 0.11,
+     "solve_seconds": 72.22,
+     "status": "sat_verified"
+    },
+    {
+     "step": "K3-h07-s0-c00014",
+     "limit": 120,
+     "seconds": 120.2,
+     "cnc": [
+      -610,
+      -818,
+      -612,
+      420,
+      453
+     ],
+     "status": "timeout"
+    },
+    {
+     "step": "K3-h07-s0-c00015",
+     "limit": 120,
+     "seconds": 120.2,
+     "cnc": [
+      -610,
+      -818,
+      -612,
+      420,
+      -453
+     ],
+     "status": "timeout"
+    },
+    {
+     "step": "K3-h07-s0-c00016",
+     "limit": 120,
+     "seconds": 1.4,
+     "cnc": [
+      610,
+      -813,
+      817,
+      420,
+      -389
+     ],
+     "sat": false,
+     "solver": "cadical195",
+     "vars": 885,
+     "clauses": 75859,
+     "build_seconds": 0.11,
+     "solve_seconds": 0.73,
+     "status": "unsat_in_family"
+    },
+    {
+     "step": "K3-h07-s0-c00017",
+     "limit": 120,
+     "seconds": 1.4,
+     "cnc": [
+      610,
+      -813,
+      817,
+      420,
+      389
+     ],
+     "sat": false,
+     "solver": "cadical195",
+     "vars": 885,
+     "clauses": 75859,
+     "build_seconds": 0.12,
+     "solve_seconds": 0.63,
+     "status": "unsat_in_family"
+    },
+    {
+     "step": "K3-h07-s0-c00018",
+     "limit": 120,
+     "seconds": 3.0,
+     "cnc": [
+      610,
+      -813,
+      817,
+      -420,
+      -389
+     ],
+     "sat": false,
+     "solver": "cadical195",
+     "vars": 885,
+     "clauses": 75859,
+     "build_seconds": 0.15,
+     "solve_seconds": 2.32,
+     "status": "unsat_in_family"
+    },
+    {
+     "step": "K3-h07-s0-c00019",
+     "limit": 120,
+     "seconds": 4.0,
+     "cnc": [
+      610,
+      -813,
+      817,
+      -420,
+      389
+     ],
+     "sat": false,
+     "solver": "cadical195",
+     "vars": 885,
+     "clauses": 75859,
+     "build_seconds": 0.11,
+     "solve_seconds": 3.33,
+     "status": "unsat_in_family"
+    },
+    {
+     "step": "K3-h07-s0-c00020",
+     "limit": 120,
+     "seconds": 120.2,
+     "cnc": [
+      610,
+      -813,
+      -817,
+      612,
+      420
+     ],
+     "status": "timeout"
+    },
+    {
+     "step": "K3-h07-s0-c00021",
+     "limit": 120,
+     "seconds": 120.2,
+     "cnc": [
+      610,
+      -813,
+      -817,
+      612,
+      -420
+     ],
+     "status": "timeout"
+    },
+    {
+     "step": "K3-h07-s0-c00022",
+     "limit": 120,
+     "seconds": 120.2,
+     "cnc": [
+      610,
+      -813,
+      -817,
+      -612,
+      -420
+     ],
+     "status": "timeout"
+    },
+    {
+     "step": "K3-h07-s0-c00023",
+     "limit": 120,
+     "seconds": 120.2,
+     "cnc": [
+      610,
+      -813,
+      -817,
+      -612,
+      420
+     ],
+     "status": "timeout"
+    },
+    {
+     "step": "K3-h07-s0-c00024",
+     "limit": 120,
+     "seconds": 1.0,
+     "cnc": [
+      610,
+      813,
+      819,
+      783,
+      -455
+     ],
+     "sat": false,
+     "solver": "cadical195",
+     "vars": 885,
+     "clauses": 75859,
+     "build_seconds": 0.1,
+     "solve_seconds": 0.53,
+     "status": "unsat_in_family"
+    },
+    {
+     "step": "K3-h07-s0-c00025",
+     "limit": 120,
+     "seconds": 1.0,
+     "cnc": [
+      610,
+      813,
+      819,
+      783,
+      455
+     ],
+     "sat": false,
+     "solver": "cadical195",
+     "vars": 885,
+     "clauses": 75859,
+     "build_seconds": 0.09,
+     "solve_seconds": 0.49,
+     "status": "unsat_in_family"
+    },
+    {
+     "step": "K3-h07-s0-c00026",
+     "limit": 120,
+     "seconds": 0.8,
+     "cnc": [
+      610,
+      813,
+      819,
+      -783,
+      -455
+     ],
+     "sat": false,
+     "solver": "cadical195",
+     "vars": 885,
+     "clauses": 75859,
+     "build_seconds": 0.08,
+     "solve_seconds": 0.32,
+     "status": "unsat_in_family"
+    },
+    {
+     "step": "K3-h07-s0-c00027",
+     "limit": 120,
+     "seconds": 0.8,
+     "cnc": [
+      610,
+      813,
+      819,
+      -783,
+      455
+     ],
+     "sat": false,
+     "solver": "cadical195",
+     "vars": 885,
+     "clauses": 75859,
+     "build_seconds": 0.1,
+     "solve_seconds": 0.35,
+     "status": "unsat_in_family"
+    },
+    {
+     "step": "K3-h07-s0-c00028",
+     "limit": 120,
+     "seconds": 18.0,
+     "cnc": [
+      610,
+      813,
+      -819,
+      612,
+      420
+     ],
+     "sat": true,
+     "solver": "cadical195",
+     "vars": 885,
+     "clauses": 75859,
+     "lifted_gates": 12,
+     "phases_ok": true,
+     "lifted_ok": true,
+     "independent_ok": true,
+     "cube_ok": true,
+     "build_seconds": 0.08,
+     "solve_seconds": 17.48,
+     "status": "sat_verified"
+    },
+    {
+     "step": "K3-h07-s0-c00029",
+     "limit": 120,
+     "seconds": 3.6,
+     "cnc": [
+      610,
+      813,
+      -819,
+      612,
+      -420
+     ],
+     "sat": true,
+     "solver": "cadical195",
+     "vars": 885,
+     "clauses": 75859,
+     "lifted_gates": 12,
+     "phases_ok": true,
+     "lifted_ok": true,
+     "independent_ok": true,
+     "cube_ok": true,
+     "build_seconds": 0.09,
+     "solve_seconds": 3.04,
+     "status": "sat_verified"
+    },
+    {
+     "step": "K3-h07-s0-c00030",
+     "limit": 120,
+     "seconds": 9.8,
+     "cnc": [
+      610,
+      813,
+      -819,
+      -612,
+      -420
+     ],
+     "sat": true,
+     "solver": "cadical195",
+     "vars": 885,
+     "clauses": 75859,
+     "lifted_gates": 12,
+     "phases_ok": true,
+     "lifted_ok": true,
+     "independent_ok": true,
+     "cube_ok": true,
+     "build_seconds": 0.09,
+     "solve_seconds": 9.34,
+     "status": "sat_verified"
+    },
+    {
+     "step": "K3-h07-s0-c00031",
+     "limit": 120,
+     "seconds": 88.3,
+     "cnc": [
+      610,
+      813,
+      -819,
+      -612,
+      420
+     ],
+     "sat": true,
+     "solver": "cadical195",
+     "vars": 885,
+     "clauses": 75859,
+     "lifted_gates": 12,
+     "phases_ok": true,
+     "lifted_ok": true,
+     "independent_ok": true,
+     "cube_ok": true,
+     "build_seconds": 0.09,
+     "solve_seconds": 87.84,
+     "status": "sat_verified"
+    }
+   ]
+  }
+ },
+ "targets": {
+  "A-f00-m000": {
+   "cubing": {
+    "vars": 1813,
+    "clauses": 263426,
+    "cnf_sha256": "b1115e1fb15a5b76a13d3624476a416b1bd0088ec9e20ab0ade8ac1c433bc5b2",
+    "attempts": [
+     {
+      "status": "ok",
+      "depth": 10,
+      "limit": 1500,
+      "returncode": 0,
+      "seconds": 15.0,
+      "march_status": null,
+      "n_cubes": 440,
+      "stdout_tail": "c down fraction = 0.020 and down exponent = 0.300\nc cubes are emitted to /out/work/A-f00-m000.cnf.icnf\nc full lookahead due to high density!\nc the DIMACS p-line indicates a CNF of 1813 variables and 263426 clauses.\nc equivalence reasoning is turned off.\nc clause-length heuristic with magic constants: bin = 25.00 and dec = 0.50\nc init_lookahead: longest clause has size 120\nc number of free variables = 1718\nc highest active variable  = 1813\nc dynamic_preselect_setsize :: off\nc |----------------------------------------------------------------|\rc\rc\rc\rcc |----------------------------------------------------------------|\rc |*\rc |**\rc |***\rc |****\rc |*****\rc |******\rc |*******\rc |********\rc |*********\rc |**********\rc |***********\rc |************\rc |*************\rc |**************\rc |***************\rc |****************\rc |*****************\rc |******************\rc |*******************\rc |********************\rc |*********************\rc |**********************\rc |***********************\rc |************************\rc |*************************\rc |**************************\rc |***************************\rc |****************************\rc |*****************************\rc |******************************\rc |*******************************\rc |********************************\rc |****************************************************************\rc |****************************************************************\nc\nc main():: nodeCount: 0\nc main():: dead ends in main: 8\nc main():: lookAheadCount: 1366569\nc main():: unitResolveCount: 14408\nc time = 14.95 seconds\nc main():: necessary_assignments: 76\nc print learnt clauses and cubes\nc number of cubes 440, including 12 refuted leaves\nc average weight cubes 1398.453, average weights leaves 478.583\n"
+     }
+    ],
+    "cuber": "march_cu",
+    "depth": 10
+   },
+   "sample_indices": [
+    23,
+    30,
+    32,
+    33,
+    47,
+    55,
+    61,
+    68,
+    76,
+    118,
+    127,
+    132,
+    137,
+    144,
+    145,
+    168,
+    182,
+    210,
+    229,
+    246,
+    248,
+    262,
+    268,
+    269,
+    270,
+    272,
+    274,
+    281,
+    282,
+    289,
+    298,
+    325,
+    335,
+    365,
+    384,
+    387,
+    392,
+    406,
+    412,
+    431
+   ],
+   "results": [
+    {
+     "step": "A-f00-m000-c00030",
+     "limit": 300,
+     "seconds": 2.0,
+     "cnc": [
+      -1601,
+      1604,
+      -1139,
+      -753,
+      -752,
+      -704,
+      703,
+      -751,
+      -748,
+      -750
+     ],
+     "sat": false,
+     "solver": "cadical195",
+     "vars": 1813,
+     "clauses": 263436,
+     "build_seconds": 0.5,
+     "solve_seconds": 0.85,
+     "status": "unsat_in_family"
+    },
+    {
+     "step": "A-f00-m000-c00032",
+     "limit": 300,
+     "seconds": 3.0,
+     "cnc": [
+      -1601,
+      1604,
+      -1139,
+      -753,
+      752,
+      754,
+      704,
+      -702,
+      701,
+      -699
+     ],
+     "sat": false,
+     "solver": "cadical195",
+     "vars": 1813,
+     "clauses": 263436,
+     "build_seconds": 0.54,
+     "solve_seconds": 1.7,
+     "status": "unsat_in_family"
+    },
+    {
+     "step": "A-f00-m000-c00033",
+     "limit": 300,
+     "seconds": 3.0,
+     "cnc": [
+      -1601,
+      1604,
+      -1139,
+      -753,
+      752,
+      754,
+      704,
+      -702,
+      701,
+      699
+     ],
+     "sat": false,
+     "solver": "cadical195",
+     "vars": 1813,
+     "clauses": 263436,
+     "build_seconds": 0.52,
+     "solve_seconds": 1.75,
+     "status": "unsat_in_family"
+    },
+    {
+     "step": "A-f00-m000-c00047",
+     "limit": 300,
+     "seconds": 3.0,
+     "cnc": [
+      -1601,
+      1604,
+      -1139,
+      -753,
+      752,
+      754,
+      -704,
+      703,
+      -749,
+      -750
+     ],
+     "sat": false,
+     "solver": "cadical195",
+     "vars": 1813,
+     "clauses": 263436,
+     "build_seconds": 0.4,
+     "solve_seconds": 1.41,
+     "status": "unsat_in_family"
+    },
+    {
+     "step": "A-f00-m000-c00055",
+     "limit": 300,
+     "seconds": 110.0,
+     "cnc": [
+      -1601,
+      1604,
+      -1139,
+      -753,
+      752,
+      -754,
+      -707,
+      706,
+      -755,
+      704
+     ],
+     "sat": false,
+     "solver": "cadical195",
+     "vars": 1813,
+     "clauses": 263436,
+     "build_seconds": 0.45,
+     "solve_seconds": 108.71,
+     "status": "unsat_in_family"
+    },
+    {
+     "step": "A-f00-m000-c00076",
+     "limit": 300,
+     "seconds": 32.0,
+     "cnc": [
+      -1601,
+      1604,
+      -1139,
+      753,
+      -752,
+      -755,
+      707,
+      704,
+      702,
+      700
+     ],
+     "sat": false,
+     "solver": "cadical195",
+     "vars": 1813,
+     "clauses": 263436,
+     "build_seconds": 0.51,
+     "solve_seconds": 30.62,
+     "status": "unsat_in_family"
+    },
+    {
+     "step": "A-f00-m000-c00118",
+     "limit": 300,
+     "seconds": 2.0,
+     "cnc": [
+      -1601,
+      1604,
+      1139,
+      1581,
+      1603,
+      1612
+     ],
+     "sat": false,
+     "solver": "cadical195",
+     "vars": 1813,
+     "clauses": 263432,
+     "build_seconds": 0.52,
+     "solve_seconds": 0.43,
+     "status": "unsat_in_family"
+    },
+    {
+     "step": "A-f00-m000-c00023",
+     "limit": 300,
+     "seconds": 300.1,
+     "cnc": [
+      -1601,
+      1604,
+      -1139,
+      -753,
+      -752,
+      -704,
+      -703,
+      -701,
+      700,
+      -747
+     ],
+     "status": "timeout"
+    },
+    {
+     "step": "A-f00-m000-c00132",
+     "limit": 300,
+     "seconds": 2.0,
+     "cnc": [
+      -1601,
+      1604,
+      1139,
+      1581,
+      -1603,
+      -753,
+      752,
+      -754,
+      707,
+      704
+     ],
+     "sat": false,
+     "solver": "cadical195",
+     "vars": 1813,
+     "clauses": 263436,
+     "build_seconds": 0.61,
+     "solve_seconds": 0.58,
+     "status": "unsat_in_family"
+    },
+    {
+     "step": "A-f00-m000-c00061",
+     "limit": 300,
+     "seconds": 300.2,
+     "cnc": [
+      -1601,
+      1604,
+      -1139,
+      753,
+      -752,
+      755,
+      704,
+      702,
+      701,
+      -699
+     ],
+     "status": "timeout"
+    },
+    {
+     "step": "A-f00-m000-c00068",
+     "limit": 300,
+     "seconds": 300.2,
+     "cnc": [
+      -1601,
+      1604,
+      -1139,
+      753,
+      -752,
+      755,
+      -704,
+      -703,
+      -701,
+      700
+     ],
+     "status": "timeout"
+    },
+    {
+     "step": "A-f00-m000-c00144",
+     "limit": 300,
+     "seconds": 2.0,
+     "cnc": [
+      -1601,
+      1604,
+      1139,
+      1581,
+      -1603,
+      753,
+      752,
+      704,
+      -702,
+      779
+     ],
+     "sat": false,
+     "solver": "cadical195",
+     "vars": 1813,
+     "clauses": 263436,
+     "build_seconds": 0.55,
+     "solve_seconds": 0.38,
+     "status": "unsat_in_family"
+    },
+    {
+     "step": "A-f00-m000-c00145",
+     "limit": 300,
+     "seconds": 2.0,
+     "cnc": [
+      -1601,
+      1604,
+      1139,
+      1581,
+      -1603,
+      753,
+      752,
+      704,
+      -702,
+      -779
+     ],
+     "sat": false,
+     "solver": "cadical195",
+     "vars": 1813,
+     "clauses": 263436,
+     "build_seconds": 0.48,
+     "solve_seconds": 0.81,
+     "status": "unsat_in_family"
+    },
+    {
+     "step": "A-f00-m000-c00182",
+     "limit": 300,
+     "seconds": 83.0,
+     "cnc": [
+      -1601,
+      1604,
+      1139,
+      -1581,
+      -1602,
+      -707,
+      706,
+      -755,
+      752,
+      -703
+     ],
+     "sat": false,
+     "solver": "cadical195",
+     "vars": 1813,
+     "clauses": 263436,
+     "build_seconds": 0.44,
+     "solve_seconds": 81.28,
+     "status": "unsat_in_family"
+    },
+    {
+     "step": "A-f00-m000-c00127",
+     "limit": 300,
+     "seconds": 300.2,
+     "cnc": [
+      -1601,
+      1604,
+      1139,
+      1581,
+      -1603,
+      -753,
+      -752,
+      -704,
+      703,
+      -748
+     ],
+     "status": "timeout"
+    },
+    {
+     "step": "A-f00-m000-c00137",
+     "limit": 300,
+     "seconds": 300.2,
+     "cnc": [
+      -1601,
+      1604,
+      1139,
+      1581,
+      -1603,
+      753,
+      -752,
+      755,
+      704,
+      702
+     ],
+     "status": "timeout"
+    },
+    {
+     "step": "A-f00-m000-c00168",
+     "limit": 300,
+     "seconds": 300.2,
+     "cnc": [
+      -1601,
+      1604,
+      1139,
+      -1581,
+      -1602,
+      707,
+      705,
+      703,
+      -704,
+      748
+     ],
+     "status": "timeout"
+    },
+    {
+     "step": "A-f00-m000-c00210",
+     "limit": 300,
+     "seconds": 300.2,
+     "cnc": [
+      -1601,
+      -1604,
+      -1139,
+      -754,
+      -755,
+      703,
+      -704,
+      751,
+      -702,
+      701
+     ],
+     "status": "timeout"
+    },
+    {
+     "step": "A-f00-m000-c00262",
+     "limit": 300,
+     "seconds": 2.0,
+     "cnc": [
+      -1601,
+      -1604,
+      -1139,
+      754,
+      -755,
+      752,
+      703,
+      -704,
+      748,
+      -751
+     ],
+     "sat": false,
+     "solver": "cadical195",
+     "vars": 1813,
+     "clauses": 263436,
+     "build_seconds": 0.55,
+     "solve_seconds": 0.93,
+     "status": "unsat_in_family"
+    },
+    {
+     "step": "A-f00-m000-c00229",
+     "limit": 300,
+     "seconds": 300.2,
+     "cnc": [
+      -1601,
+      -1604,
+      -1139,
+      -754,
+      755,
+      753,
+      703,
+      704,
+      700,
+      -701
+     ],
+     "status": "timeout"
+    },
+    {
+     "step": "A-f00-m000-c00246",
+     "limit": 300,
+     "seconds": 300.2,
+     "cnc": [
+      -1601,
+      -1604,
+      -1139,
+      -754,
+      755,
+      -753,
+      -707,
+      705,
+      752,
+      1603
+     ],
+     "status": "timeout"
+    },
+    {
+     "step": "A-f00-m000-c00248",
+     "limit": 300,
+     "seconds": 300.2,
+     "cnc": [
+      -1601,
+      -1604,
+      -1139,
+      -754,
+      755,
+      -753,
+      -707,
+      705,
+      -752,
+      -703
+     ],
+     "status": "timeout"
+    },
+    {
+     "step": "A-f00-m000-c00268",
+     "limit": 300,
+     "seconds": 300.2,
+     "cnc": [
+      -1601,
+      -1604,
+      -1139,
+      754,
+      -755,
+      -752,
+      707,
+      -703,
+      702,
+      701
+     ],
+     "status": "timeout"
+    },
+    {
+     "step": "A-f00-m000-c00274",
+     "limit": 300,
+     "seconds": 7.0,
+     "cnc": [
+      -1601,
+      -1604,
+      -1139,
+      754,
+      -755,
+      -752,
+      -707,
+      -706,
+      -703,
+      -702
+     ],
+     "sat": false,
+     "solver": "cadical195",
+     "vars": 1813,
+     "clauses": 263436,
+     "build_seconds": 0.76,
+     "solve_seconds": 4.86,
+     "status": "unsat_in_family"
+    },
+    {
+     "step": "A-f00-m000-c00269",
+     "limit": 300,
+     "seconds": 300.2,
+     "cnc": [
+      -1601,
+      -1604,
+      -1139,
+      754,
+      -755,
+      -752,
+      707,
+      -703,
+      702,
+      -701
+     ],
+     "status": "timeout"
+    },
+    {
+     "step": "A-f00-m000-c00270",
+     "limit": 300,
+     "seconds": 300.2,
+     "cnc": [
+      -1601,
+      -1604,
+      -1139,
+      754,
+      -755,
+      -752,
+      707,
+      703,
+      704,
+      701
+     ],
+     "status": "timeout"
+    },
+    {
+     "step": "A-f00-m000-c00272",
+     "limit": 300,
+     "seconds": 300.2,
+     "cnc": [
+      -1601,
+      -1604,
+      -1139,
+      754,
+      -755,
+      -752,
+      707,
+      703,
+      -704,
+      748
+     ],
+     "status": "timeout"
+    },
+    {
+     "step": "A-f00-m000-c00282",
+     "limit": 300,
+     "seconds": 238.2,
+     "cnc": [
+      -1601,
+      -1604,
+      -1139,
+      754,
+      755,
+      -703,
+      -702,
+      779,
+      701,
+      -699
+     ],
+     "sat": false,
+     "solver": "cadical195",
+     "vars": 1813,
+     "clauses": 263436,
+     "build_seconds": 0.76,
+     "solve_seconds": 236.19,
+     "status": "unsat_in_family"
+    },
+    {
+     "step": "A-f00-m000-c00325",
+     "limit": 300,
+     "seconds": 8.0,
+     "cnc": [
+      -1601,
+      -1604,
+      1139,
+      1581,
+      1603,
+      -754,
+      755,
+      752,
+      753,
+      703
+     ],
+     "sat": false,
+     "solver": "cadical195",
+     "vars": 1813,
+     "clauses": 263436,
+     "build_seconds": 0.6,
+     "solve_seconds": 6.73,
+     "status": "unsat_in_family"
+    },
+    {
+     "step": "A-f00-m000-c00281",
+     "limit": 300,
+     "seconds": 300.3,
+     "cnc": [
+      -1601,
+      -1604,
+      -1139,
+      754,
+      -755,
+      -752,
+      -707,
+      706,
+      -753,
+      703
+     ],
+     "status": "timeout"
+    },
+    {
+     "step": "A-f00-m000-c00289",
+     "limit": 300,
+     "seconds": 300.2,
+     "cnc": [
+      -1601,
+      -1604,
+      -1139,
+      754,
+      755,
+      -703,
+      -702,
+      -779,
+      -701,
+      700
+     ],
+     "status": "timeout"
+    },
+    {
+     "step": "A-f00-m000-c00298",
+     "limit": 300,
+     "seconds": 300.2,
+     "cnc": [
+      -1601,
+      -1604,
+      -1139,
+      754,
+      755,
+      703,
+      704,
+      779,
+      701,
+      -699
+     ],
+     "status": "timeout"
+    },
+    {
+     "step": "A-f00-m000-c00335",
+     "limit": 300,
+     "seconds": 300.2,
+     "cnc": [
+      -1601,
+      -1604,
+      1139,
+      1581,
+      1603,
+      754,
+      755,
+      703,
+      704,
+      -779
+     ],
+     "status": "timeout"
+    },
+    {
+     "step": "A-f00-m000-c00365",
+     "limit": 300,
+     "seconds": 300.2,
+     "cnc": [
+      -1601,
+      -1604,
+      1139,
+      1581,
+      -1603,
+      753,
+      -752,
+      -755,
+      -707,
+      754
+     ],
+     "status": "timeout"
+    },
+    {
+     "step": "A-f00-m000-c00384",
+     "limit": 300,
+     "seconds": 300.3,
+     "cnc": [
+      -1601,
+      -1604,
+      1139,
+      -1581,
+      1602,
+      707,
+      705,
+      704,
+      -702,
+      -701
+     ],
+     "status": "timeout"
+    },
+    {
+     "step": "A-f00-m000-c00387",
+     "limit": 300,
+     "seconds": 300.3,
+     "cnc": [
+      -1601,
+      -1604,
+      1139,
+      -1581,
+      1602,
+      707,
+      705,
+      -704,
+      -703,
+      701
+     ],
+     "status": "timeout"
+    },
+    {
+     "step": "A-f00-m000-c00392",
+     "limit": 300,
+     "seconds": 300.3,
+     "cnc": [
+      -1601,
+      -1604,
+      1139,
+      -1581,
+      1602,
+      -707,
+      -706,
+      704,
+      -702,
+      -701
+     ],
+     "status": "timeout"
+    },
+    {
+     "step": "A-f00-m000-c00406",
+     "limit": 300,
+     "seconds": 300.3,
+     "cnc": [
+      -1601,
+      -1604,
+      1139,
+      -1581,
+      1602,
+      -707,
+      706,
+      -752,
+      -755,
+      754
+     ],
+     "status": "timeout"
+    },
+    {
+     "step": "A-f00-m000-c00412",
+     "limit": 300,
+     "seconds": 300.2,
+     "cnc": [
+      -1601,
+      -1604,
+      1139,
+      -1581,
+      -1602,
+      707,
+      -705,
+      -704,
+      -703,
+      -701
+     ],
+     "status": "timeout"
+    },
+    {
+     "step": "A-f00-m000-c00431",
+     "limit": 300,
+     "seconds": 300.2,
+     "cnc": [
+      -1601,
+      -1604,
+      1139,
+      -1581,
+      -1602,
+      -707,
+      706,
+      755,
+      -705,
+      704
+     ],
+     "status": "timeout"
+    }
+   ],
+   "summary": {
+    "sampled": 40,
+    "answered": 15,
+    "unsat": 15,
+    "found": 0,
+    "timeouts": 25,
+    "errors": 0,
+    "answered_ci95": [
+     0.2422,
+     0.5297
+    ],
+    "n_cubes": 440,
+    "mean_seconds": 199.43,
+    "median_solved_seconds": 1.7,
+    "max_solved_seconds": 236.19,
+    "projected_cpu_seconds": 87749.5,
+    "projection_is_lower_bound": true,
+    "verdict": "HARD"
+   }
+  },
+  "B-h00-s0": {
+   "cubing": {
+    "vars": 1755,
+    "clauses": 260523,
+    "cnf_sha256": "9938f4fa400b4333273e80e993471187bc9f729d9755b7669a63880b33228c44",
+    "attempts": [
+     {
+      "status": "ok",
+      "depth": 10,
+      "limit": 1500,
+      "returncode": 0,
+      "seconds": 59.6,
+      "march_status": null,
+      "n_cubes": 874,
+      "stdout_tail": " |****************\rc |*****************\rc |******************\rc |*******************\rc |********************\rc |*********************\rc |**********************\rc |***********************\rc |************************\rc |*************************\rc |**************************\rc |***************************\rc |****************************\rc |*****************************\rc |******************************\rc |*******************************\rc |********************************\rc |*********************************\rc |**********************************\rc |***********************************\rc |************************************\rc |*************************************\rc |**************************************\rc |***************************************\rc |****************************************\rc |*****************************************\rc |******************************************\rc |*******************************************\rc |********************************************\rc |*********************************************\rc |**********************************************\rc |***********************************************\rc |************************************************\rc |*************************************************\rc |**************************************************\rc |***************************************************\rc |****************************************************\rc |*****************************************************\rc |******************************************************\rc |*******************************************************\rc |********************************************************\rc |**********************************************************\rc |***********************************************************\rc |************************************************************\rc |*************************************************************\rc |**************************************************************\rc |***************************************************************\rc |****************************************************************\rc |****************************************************************\nc\nc main():: nodeCount: 0\nc main():: dead ends in main: 23\nc main():: lookAheadCount: 3424596\nc main():: unitResolveCount: 37213\nc time = 59.57 seconds\nc main():: necessary_assignments: 809\nc print learnt clauses and cubes\nc number of cubes 874, including 60 refuted leaves\nc average weight cubes 1292.622, average weights leaves 787.000\n"
+     }
+    ],
+    "cuber": "march_cu",
+    "depth": 10
+   },
+   "sample_indices": [
+    46,
+    67,
+    95,
+    111,
+    123,
+    137,
+    152,
+    236,
+    254,
+    264,
+    274,
+    289,
+    290,
+    336,
+    337,
+    364,
+    421,
+    459,
+    493,
+    496,
+    525,
+    537,
+    541,
+    545,
+    549,
+    562,
+    564,
+    579,
+    597,
+    650,
+    651,
+    670,
+    730,
+    768,
+    774,
+    775,
+    784,
+    813,
+    824,
+    862
+   ],
+   "results": [
+    {
+     "step": "B-h00-s0-c00095",
+     "limit": 300,
+     "seconds": 135.0,
+     "cnc": [
+      757,
+      1581,
+      754,
+      -707,
+      -705,
+      -750,
+      -746,
+      -742,
+      -703,
+      702
+     ],
+     "sat": false,
+     "solver": "cadical195",
+     "vars": 1755,
+     "clauses": 260533,
+     "build_seconds": 0.56,
+     "solve_seconds": 133.13,
+     "status": "unsat_in_family"
+    },
+    {
+     "step": "B-h00-s0-c00067",
+     "limit": 300,
+     "seconds": 232.1,
+     "cnc": [
+      757,
+      1581,
+      754,
+      -707,
+      -705,
+      750,
+      704,
+      746,
+      -701,
+      699
+     ],
+     "sat": false,
+     "solver": "cadical195",
+     "vars": 1755,
+     "clauses": 260533,
+     "build_seconds": 0.56,
+     "solve_seconds": 230.04,
+     "status": "unsat_in_family"
+    },
+    {
+     "step": "B-h00-s0-c00046",
+     "limit": 300,
+     "seconds": 300.2,
+     "cnc": [
+      757,
+      1581,
+      754,
+      707,
+      -750,
+      746,
+      -701,
+      699,
+      -783,
+      742
+     ],
+     "status": "timeout"
+    },
+    {
+     "step": "B-h00-s0-c00111",
+     "limit": 300,
+     "seconds": 300.2,
+     "cnc": [
+      757,
+      1581,
+      754,
+      -707,
+      705,
+      750,
+      -704,
+      702,
+      -746,
+      -783
+     ],
+     "status": "timeout"
+    },
+    {
+     "step": "B-h00-s0-c00236",
+     "limit": 300,
+     "seconds": 22.0,
+     "cnc": [
+      757,
+      1581,
+      -754,
+      -750,
+      -746,
+      -781,
+      -742,
+      706,
+      658,
+      738
+     ],
+     "sat": false,
+     "solver": "cadical195",
+     "vars": 1755,
+     "clauses": 260533,
+     "build_seconds": 0.54,
+     "solve_seconds": 20.71,
+     "status": "unsat_in_family"
+    },
+    {
+     "step": "B-h00-s0-c00254",
+     "limit": 300,
+     "seconds": 12.0,
+     "cnc": [
+      757,
+      1581,
+      -754,
+      -750,
+      -746,
+      781,
+      706,
+      -658,
+      1099,
+      -1596
+     ],
+     "sat": false,
+     "solver": "cadical195",
+     "vars": 1755,
+     "clauses": 260533,
+     "build_seconds": 0.53,
+     "solve_seconds": 10.75,
+     "status": "unsat_in_family"
+    },
+    {
+     "step": "B-h00-s0-c00137",
+     "limit": 300,
+     "seconds": 134.2,
+     "cnc": [
+      757,
+      1581,
+      -754,
+      750,
+      704,
+      746,
+      -701,
+      -699,
+      -781,
+      -742
+     ],
+     "sat": false,
+     "solver": "cadical195",
+     "vars": 1755,
+     "clauses": 260533,
+     "build_seconds": 0.6,
+     "solve_seconds": 132.91,
+     "status": "unsat_in_family"
+    },
+    {
+     "step": "B-h00-s0-c00123",
+     "limit": 300,
+     "seconds": 300.3,
+     "cnc": [
+      757,
+      1581,
+      754,
+      -707,
+      705,
+      -750,
+      -746,
+      783,
+      -742,
+      -703
+     ],
+     "status": "timeout"
+    },
+    {
+     "step": "B-h00-s0-c00152",
+     "limit": 300,
+     "seconds": 884.9,
+     "cnc": [
+      757,
+      1581,
+      -754,
+      750,
+      704,
+      -746,
+      781,
+      742,
+      698,
+      -706
+     ],
+     "status": "timeout"
+    },
+    {
+     "step": "B-h00-s0-c00264",
+     "limit": 300,
+     "seconds": 850.9,
+     "cnc": [
+      757,
+      -1581,
+      -1598,
+      754,
+      707,
+      750,
+      -704,
+      -702,
+      746,
+      701
+     ],
+     "status": "timeout"
+    },
+    {
+     "step": "B-h00-s0-c00274",
+     "limit": 300,
+     "seconds": 818.9,
+     "cnc": [
+      757,
+      -1581,
+      -1598,
+      754,
+      707,
+      -750,
+      746,
+      701,
+      -742,
+      783
+     ],
+     "status": "timeout"
+    },
+    {
+     "step": "B-h00-s0-c00289",
+     "limit": 300,
+     "seconds": 749.8,
+     "cnc": [
+      757,
+      -1581,
+      -1598,
+      754,
+      -707,
+      -705,
+      750,
+      704,
+      746,
+      -701
+     ],
+     "status": "timeout"
+    },
+    {
+     "step": "B-h00-s0-c00290",
+     "limit": 300,
+     "seconds": 300.6,
+     "cnc": [
+      757,
+      -1581,
+      -1598,
+      754,
+      -707,
+      -705,
+      750,
+      704,
+      -746,
+      742
+     ],
+     "status": "timeout"
+    },
+    {
+     "step": "B-h00-s0-c00336",
+     "limit": 300,
+     "seconds": 300.8,
+     "cnc": [
+      757,
+      -1581,
+      -1598,
+      -754,
+      750,
+      -704,
+      -702,
+      746,
+      701,
+      783
+     ],
+     "status": "timeout"
+    },
+    {
+     "step": "B-h00-s0-c00337",
+     "limit": 300,
+     "seconds": 300.9,
+     "cnc": [
+      757,
+      -1581,
+      -1598,
+      -754,
+      750,
+      -704,
+      -702,
+      746,
+      701,
+      -783
+     ],
+     "status": "timeout"
+    },
+    {
+     "step": "B-h00-s0-c00364",
+     "limit": 300,
+     "seconds": 300.9,
+     "cnc": [
+      757,
+      -1581,
+      -1598,
+      -754,
+      -750,
+      746,
+      -701,
+      699,
+      783,
+      742
+     ],
+     "status": "timeout"
+    },
+    {
+     "step": "B-h00-s0-c00493",
+     "limit": 300,
+     "seconds": 182.9,
+     "cnc": [
+      757,
+      -1581,
+      1598,
+      -750,
+      -746,
+      783,
+      -742,
+      -703,
+      -702,
+      -738
+     ],
+     "sat": false,
+     "solver": "cadical195",
+     "vars": 1755,
+     "clauses": 260533,
+     "build_seconds": 1.99,
+     "solve_seconds": 178.57,
+     "status": "unsat_in_family"
+    },
+    {
+     "step": "B-h00-s0-c00525",
+     "limit": 300,
+     "seconds": 5.0,
+     "cnc": [
+      -757,
+      754,
+      752,
+      -1157,
+      750,
+      -748,
+      703,
+      704,
+      -783,
+      -781
+     ],
+     "sat": false,
+     "solver": "cadical195",
+     "vars": 1755,
+     "clauses": 260533,
+     "build_seconds": 0.79,
+     "solve_seconds": 3.29,
+     "status": "unsat_in_family"
+    },
+    {
+     "step": "B-h00-s0-c00537",
+     "limit": 300,
+     "seconds": 3.0,
+     "cnc": [
+      -757,
+      754,
+      752,
+      -1157,
+      -750,
+      -748,
+      744,
+      746
+     ],
+     "sat": false,
+     "solver": "cadical195",
+     "vars": 1755,
+     "clauses": 260531,
+     "build_seconds": 0.77,
+     "solve_seconds": 1.19,
+     "status": "unsat_in_family"
+    },
+    {
+     "step": "B-h00-s0-c00541",
+     "limit": 300,
+     "seconds": 4.0,
+     "cnc": [
+      -757,
+      754,
+      752,
+      -1157,
+      -750,
+      -748,
+      -744,
+      746,
+      -700
+     ],
+     "sat": false,
+     "solver": "cadical195",
+     "vars": 1755,
+     "clauses": 260532,
+     "build_seconds": 0.82,
+     "solve_seconds": 1.79,
+     "status": "unsat_in_family"
+    },
+    {
+     "step": "B-h00-s0-c00545",
+     "limit": 300,
+     "seconds": 5.0,
+     "cnc": [
+      -757,
+      754,
+      752,
+      -1157,
+      -750,
+      -748,
+      -744,
+      -746,
+      749,
+      -751
+     ],
+     "sat": false,
+     "solver": "cadical195",
+     "vars": 1755,
+     "clauses": 260533,
+     "build_seconds": 0.84,
+     "solve_seconds": 3.14,
+     "status": "unsat_in_family"
+    },
+    {
+     "step": "B-h00-s0-c00549",
+     "limit": 300,
+     "seconds": 4.0,
+     "cnc": [
+      -757,
+      754,
+      752,
+      1157,
+      750,
+      748,
+      1580,
+      744,
+      -746,
+      -700
+     ],
+     "sat": false,
+     "solver": "cadical195",
+     "vars": 1755,
+     "clauses": 260533,
+     "build_seconds": 0.72,
+     "solve_seconds": 1.87,
+     "status": "unsat_in_family"
+    },
+    {
+     "step": "B-h00-s0-c00562",
+     "limit": 300,
+     "seconds": 5.0,
+     "cnc": [
+      -757,
+      754,
+      752,
+      1157,
+      750,
+      -748,
+      -703,
+      1580,
+      -744,
+      747
+     ],
+     "sat": false,
+     "solver": "cadical195",
+     "vars": 1755,
+     "clauses": 260533,
+     "build_seconds": 0.71,
+     "solve_seconds": 3.55,
+     "status": "unsat_in_family"
+    },
+    {
+     "step": "B-h00-s0-c00564",
+     "limit": 300,
+     "seconds": 3.0,
+     "cnc": [
+      -757,
+      754,
+      752,
+      1157,
+      750,
+      -748,
+      -703,
+      -1580,
+      -1619,
+      1547
+     ],
+     "sat": false,
+     "solver": "cadical195",
+     "vars": 1755,
+     "clauses": 260533,
+     "build_seconds": 0.66,
+     "solve_seconds": 1.17,
+     "status": "unsat_in_family"
+    },
+    {
+     "step": "B-h00-s0-c00579",
+     "limit": 300,
+     "seconds": 4.0,
+     "cnc": [
+      -757,
+      754,
+      752,
+      1157,
+      -750,
+      748,
+      -703,
+      1580,
+      -744,
+      -747
+     ],
+     "sat": false,
+     "solver": "cadical195",
+     "vars": 1755,
+     "clauses": 260533,
+     "build_seconds": 1.25,
+     "solve_seconds": 1.61,
+     "status": "unsat_in_family"
+    },
+    {
+     "step": "B-h00-s0-c00597",
+     "limit": 300,
+     "seconds": 12.0,
+     "cnc": [
+      -757,
+      754,
+      752,
+      1157,
+      -750,
+      -748,
+      -744,
+      -746,
+      -749,
+      751
+     ],
+     "sat": false,
+     "solver": "cadical195",
+     "vars": 1755,
+     "clauses": 260533,
+     "build_seconds": 0.81,
+     "solve_seconds": 10.31,
+     "status": "unsat_in_family"
+    },
+    {
+     "step": "B-h00-s0-c00496",
+     "limit": 300,
+     "seconds": 231.4,
+     "cnc": [
+      757,
+      -1581,
+      1598,
+      -750,
+      -746,
+      -783,
+      742,
+      -696,
+      703,
+      738
+     ],
+     "sat": false,
+     "solver": "cadical195",
+     "vars": 1755,
+     "clauses": 260533,
+     "build_seconds": 0.85,
+     "solve_seconds": 229.4,
+     "status": "unsat_in_family"
+    },
+    {
+     "step": "B-h00-s0-c00651",
+     "limit": 300,
+     "seconds": 39.2,
+     "cnc": [
+      -757,
+      754,
+      -752,
+      706,
+      707,
+      1157,
+      750,
+      751,
+      -783,
+      777
+     ],
+     "sat": false,
+     "solver": "cadical195",
+     "vars": 1755,
+     "clauses": 260533,
+     "build_seconds": 0.66,
+     "solve_seconds": 37.32,
+     "status": "unsat_in_family"
+    },
+    {
+     "step": "B-h00-s0-c00421",
+     "limit": 300,
+     "seconds": 300.8,
+     "cnc": [
+      757,
+      -1581,
+      1598,
+      750,
+      -704,
+      -702,
+      746,
+      -701,
+      -699,
+      -783
+     ],
+     "status": "timeout"
+    },
+    {
+     "step": "B-h00-s0-c00459",
+     "limit": 300,
+     "seconds": 300.9,
+     "cnc": [
+      757,
+      -1581,
+      1598,
+      -750,
+      746,
+      701,
+      -783,
+      742,
+      696,
+      698
+     ],
+     "status": "timeout"
+    },
+    {
+     "step": "B-h00-s0-c00768",
+     "limit": 300,
+     "seconds": 68.3,
+     "cnc": [
+      -757,
+      -754,
+      752,
+      -755,
+      706,
+      -783,
+      -1156,
+      751,
+      750,
+      -777
+     ],
+     "sat": false,
+     "solver": "cadical195",
+     "vars": 1755,
+     "clauses": 260533,
+     "build_seconds": 1.0,
+     "solve_seconds": 66.48,
+     "status": "unsat_in_family"
+    },
+    {
+     "step": "B-h00-s0-c00774",
+     "limit": 300,
+     "seconds": 145.7,
+     "cnc": [
+      -757,
+      -754,
+      752,
+      -755,
+      706,
+      -783,
+      -1156,
+      -751,
+      -750,
+      -748
+     ],
+     "sat": false,
+     "solver": "cadical195",
+     "vars": 1755,
+     "clauses": 260533,
+     "build_seconds": 0.77,
+     "solve_seconds": 143.63,
+     "status": "unsat_in_family"
+    },
+    {
+     "step": "B-h00-s0-c00775",
+     "limit": 300,
+     "seconds": 5.0,
+     "cnc": [
+      -757,
+      -754,
+      752,
+      -755,
+      -706,
+      1149,
+      748,
+      750,
+      1597,
+      -1619
+     ],
+     "sat": false,
+     "solver": "cadical195",
+     "vars": 1755,
+     "clauses": 260533,
+     "build_seconds": 0.71,
+     "solve_seconds": 1.97,
+     "status": "unsat_in_family"
+    },
+    {
+     "step": "B-h00-s0-c00784",
+     "limit": 300,
+     "seconds": 6.0,
+     "cnc": [
+      -757,
+      -754,
+      752,
+      -755,
+      -706,
+      1149,
+      -748,
+      751,
+      -749,
+      744
+     ],
+     "sat": false,
+     "solver": "cadical195",
+     "vars": 1755,
+     "clauses": 260533,
+     "build_seconds": 1.32,
+     "solve_seconds": 3.32,
+     "status": "unsat_in_family"
+    },
+    {
+     "step": "B-h00-s0-c00650",
+     "limit": 300,
+     "seconds": 300.9,
+     "cnc": [
+      -757,
+      754,
+      -752,
+      706,
+      707,
+      1157,
+      750,
+      751,
+      783,
+      -777
+     ],
+     "status": "timeout"
+    },
+    {
+     "step": "B-h00-s0-c00813",
+     "limit": 300,
+     "seconds": 10.1,
+     "cnc": [
+      -757,
+      -754,
+      -752,
+      755,
+      -753,
+      706,
+      783,
+      -1156,
+      703,
+      -704
+     ],
+     "sat": false,
+     "solver": "cadical195",
+     "vars": 1755,
+     "clauses": 260533,
+     "build_seconds": 0.83,
+     "solve_seconds": 7.84,
+     "status": "unsat_in_family"
+    },
+    {
+     "step": "B-h00-s0-c00670",
+     "limit": 300,
+     "seconds": 301.0,
+     "cnc": [
+      -757,
+      754,
+      -752,
+      706,
+      -707,
+      1135,
+      -1603,
+      781,
+      -705,
+      -704
+     ],
+     "status": "timeout"
+    },
+    {
+     "step": "B-h00-s0-c00862",
+     "limit": 300,
+     "seconds": 52.2,
+     "cnc": [
+      -757,
+      -754,
+      -752,
+      -755,
+      753,
+      707,
+      -783,
+      -1156,
+      -750,
+      -748
+     ],
+     "sat": false,
+     "solver": "cadical195",
+     "vars": 1755,
+     "clauses": 260533,
+     "build_seconds": 0.79,
+     "solve_seconds": 50.05,
+     "status": "unsat_in_family"
+    },
+    {
+     "step": "B-h00-s0-c00730",
+     "limit": 300,
+     "seconds": 300.8,
+     "cnc": [
+      -757,
+      -754,
+      752,
+      755,
+      -707,
+      -1162,
+      -1581,
+      783,
+      -703,
+      -702
+     ],
+     "status": "timeout"
+    },
+    {
+     "step": "B-h00-s0-c00824",
+     "limit": 300,
+     "seconds": 300.4,
+     "cnc": [
+      -757,
+      -754,
+      -752,
+      755,
+      -753,
+      -706,
+      783,
+      1156,
+      -1603,
+      703
+     ],
+     "status": "timeout"
+    }
+   ],
+   "summary": {
+    "sampled": 40,
+    "answered": 23,
+    "unsat": 23,
+    "found": 0,
+    "timeouts": 17,
+    "errors": 0,
+    "answered_ci95": [
+     0.4219,
+     0.7149
+    ],
+    "n_cubes": 874,
+    "mean_seconds": 159.35,
+    "median_solved_seconds": 10.31,
+    "max_solved_seconds": 230.04,
+    "projected_cpu_seconds": 139272.8,
+    "projection_is_lower_bound": true,
+    "verdict": "DEEPER"
+   }
+  }
+ },
+ "control": "CONTROL_OK",
+ "verdicts": {
+  "control": "CONTROL_OK",
+  "A": "HARD",
+  "cuber_A": "march_cu@10",
+  "B": "DEEPER",
+  "cuber_B": "march_cu@10"
+ },
+ "finished": "2026-12-16T01:03:43Z"
+}

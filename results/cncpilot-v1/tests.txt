@@ -1,0 +1,19 @@
+test_control_state (test_cncpilot.TestPure.test_control_state) ... ok
+test_cubes_text_roundtrip (test_cncpilot.TestPure.test_cubes_text_roundtrip) ... ok
+test_dimacs_text (test_cncpilot.TestPure.test_dimacs_text) ... ok
+test_parse_cubes (test_cncpilot.TestPure.test_parse_cubes) ... ok
+test_parse_march_stdout (test_cncpilot.TestPure.test_parse_march_stdout) ... ok
+test_sample_indices (test_cncpilot.TestPure.test_sample_indices) ... ok
+test_simple_cubes (test_cncpilot.TestPure.test_simple_cubes) ... ok
+test_summarize_verdicts (test_cncpilot.TestPure.test_summarize_verdicts) ... ok
+test_wilson (test_cncpilot.TestPure.test_wilson) ... ok
+test_child_answers (test_cncpilot.TestStack.test_child_answers) ... ok
+test_instances_match_earlier_jobs (test_cncpilot.TestStack.test_instances_match_earlier_jobs) ... ok
+test_make_cubes_v3 (test_cncpilot.TestStack.test_make_cubes_v3) ... ok
+test_split_sat_cube (test_cncpilot.TestStack.test_split_sat_cube) ... ok
+test_split_unsat_control (test_cncpilot.TestStack.test_split_unsat_control) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 1.309s
+
+OK

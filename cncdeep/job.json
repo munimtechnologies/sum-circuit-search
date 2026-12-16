@@ -1,0 +1,22 @@
+{
+ "name": "cncdeep-v1",
+ "kind": "compete",
+ "workdir": "E:/MV2-Pursuit/work/20261216T080657Z-research/compete/cncdeep",
+ "image": "python:3.12",
+ "setup": [
+  "pip install python-sat",
+  "python fetch_deep.py",
+  "python build_march.py"
+ ],
+ "run": [
+  "python -m unittest -v test_cncdeep",
+  "python job_cncdeep.py --out-dir /out --workers 6"
+ ],
+ "network": true,
+ "data_urls": [],
+ "data_key": "u2star",
+ "cpu": 6,
+ "memory_gb": 3,
+ "timeout_minutes": 380,
+ "host": "blade"
+}
