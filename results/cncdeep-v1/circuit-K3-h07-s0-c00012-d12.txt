@@ -1,0 +1,16 @@
+inputs x0..x4
+g0 = XNOR(x3, x4)
+g1 = OR(x0, x1)
+g2 = XOR(x0, x1)
+g3 = XOR(x2, g0)
+g4 = f0100(x2, g2)
+g5 = XOR(g2, g3)
+g6 = XOR(g1, g4)
+g7 = f0100(g0, g5)
+g8 = AND(x3, x4)
+g9 = OR(g8, g7)
+g10 = AND(g6, g9)
+g11 = XOR(g6, g9)
+out0 = NOT g5
+out1 = g11
+out2 = g10

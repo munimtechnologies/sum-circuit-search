@@ -1,0 +1,21 @@
+{
+ "name": "tpairdeep-v1",
+ "kind": "compete",
+ "workdir": "E:/MV2-Pursuit/work/20261223T133037Z-mathematics/compete/tpairdeep",
+ "image": "python:3.12",
+ "setup": [
+  "pip install python-sat",
+  "python fetch_tdeep.py",
+  "python build_march.py"
+ ],
+ "run": [
+  "python job_tpairdeep.py --out-dir /out --workers 6 --long-workers 2"
+ ],
+ "network": true,
+ "data_urls": [],
+ "data_key": "u2star",
+ "cpu": 8,
+ "memory_gb": 2,
+ "timeout_minutes": 380,
+ "host": "blade"
+}

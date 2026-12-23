@@ -1,0 +1,16 @@
+test_child_specs (test_cncdeep.TestPure.test_child_specs) ... ok
+test_control_state (test_cncdeep.TestPure.test_control_state) ... ok
+test_parent_cost (test_cncdeep.TestPure.test_parent_cost) ... ok
+test_parent_state (test_cncdeep.TestPure.test_parent_state) ... ok
+test_parents_file (test_cncdeep.TestPure.test_parents_file) ... ok
+test_pool_after_deadline (test_cncdeep.TestPure.test_pool_after_deadline) ... ok
+test_summary_reproduces_pilot (test_cncdeep.TestPure.test_summary_reproduces_pilot) ... ok
+test_summary_verdicts (test_cncdeep.TestPure.test_summary_verdicts) ... ok
+test_instances_match_pilot (test_cncdeep.TestStack.test_instances_match_pilot) ... ok
+test_march_split_unsat_control (test_cncdeep.TestStack.test_march_split_unsat_control) ... ok
+test_simple_split_controls (test_cncdeep.TestStack.test_simple_split_controls) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 11.464s
+
+OK

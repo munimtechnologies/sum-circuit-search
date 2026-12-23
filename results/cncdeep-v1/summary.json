@@ -1,0 +1,76 @@
+{
+ "contract": "mv2-compete-result-v1",
+ "name": "cncdeep-v1",
+ "id": "43ca080f592a",
+ "field": "research",
+ "run": "20261216T080657Z-research",
+ "kind": "compete",
+ "status": "ok",
+ "reason": "",
+ "host": "blade",
+ "image": "python:3.12",
+ "started_at": "2026-12-17T05:40:44.085269+00:00",
+ "finished_at": "2026-12-17T07:29:17.463288+00:00",
+ "duration_seconds": 6513,
+ "limits": {
+  "cpu": 6.0,
+  "memory_gb": 3.0,
+  "timeout_minutes": 380.0
+ },
+ "peak_memory_gb": 0.72,
+ "network": {
+  "setup": true,
+  "run": true
+ },
+ "steps": [
+  {
+   "step": "setup-01-pip",
+   "cmd": "pip install python-sat",
+   "exit": 0,
+   "seconds": 2
+  },
+  {
+   "step": "setup-02-python",
+   "cmd": "python fetch_deep.py",
+   "exit": 0,
+   "seconds": 2
+  },
+  {
+   "step": "setup-03-python",
+   "cmd": "python build_march.py",
+   "exit": 0,
+   "seconds": 6
+  },
+  {
+   "step": "run-01-python",
+   "cmd": "python -m unittest -v test_cncdeep",
+   "exit": 0,
+   "seconds": 11
+  },
+  {
+   "step": "run-02-python",
+   "cmd": "python job_cncdeep.py --out-dir /out --workers 6",
+   "exit": 0,
+   "seconds": 5717
+  }
+ ],
+ "out_files": [
+  "circuit-K3-h07-s0-c00012-d12.json",
+  "circuit-K3-h07-s0-c00012-d12.txt",
+  "circuit-K3-h07-s0-c00012-d14.json",
+  "circuit-K3-h07-s0-c00012-d14.txt",
+  "circuit-V4-c00029-d07.json",
+  "circuit-V4-c00029-d07.txt",
+  "results-cncdeep.json"
+ ],
+ "out_files_total": 7,
+ "out_skipped": [],
+ "upload_skipped": [],
+ "summary_tail": "[run-02-python stdout] 1, 1603, 754, 755, 703, 704, -779, 699, 700, -701, 747], \"status\": \"timeout\"}\nPARENT A-f00-m000-c00068 {\"state\": \"OPEN\", \"children\": 8, \"answered\": 4, \"cost_seconds\": 1232.76, \"cuber\": \"march_cu\"}\nPARENT A-f00-m000-c00210 {\"state\": \"OPEN\", \"children\": 16, \"answered\": 15, \"cost_seconds\": 1305.24, \"cuber\": \"march_cu\"}\nPARENT A-f00-m000-c00281 {\"state\": \"OPEN\", \"children\": 9, \"answered\": 1, \"cost_seconds\": 2401.26, \"cuber\": \"march_cu\"}\nPARENT A-f00-m000-c00289 {\"state\": \"OPEN\", \"children\": 16, \"answered\": 6, \"cost_seconds\": 3497.3, \"cuber\": \"march_cu\"}\nPARENT A-f00-m000-c00298 {\"state\": \"CLOSED\", \"children\": 16, \"answered\": 16, \"cost_seconds\": 916.14, \"cuber\": \"march_cu\"}\nPARENT A-f00-m000-c00335 {\"state\": \"OPEN\", \"children\": 16, \"answered\": 12, \"cost_seconds\": 2504.85, \"cuber\": \"march_cu\"}\nSUMMARY A-f00-m000 {\"bugs\": 0, \"closed\": 1, \"closed_ci95\": [0.0301, 0.5635], \"covers_all_timeouts\": false, \"errors\": 0, \"found\": 0, \"mean_parent_seconds\": 1976.26, \"open\": 5, \"parents\": 6, \"projected_cpu_seconds\": 548720.6, \"projection_is_lower_bound\": true, \"unfinished\": 0, \"verdict\": \"HARD2\"}\nVERDICT A_explore=HARD2 B=DEEPER2 budget_stop=False closed_A_explore=1/6 closed_B=9/17 control=CONTROL_OK\n",
+ "paths": {
+  "workdir": "/work (copy of E:\\MV2-Pursuit\\work\\20261216T080657Z-research\\compete\\cncdeep)",
+  "out": "/out -> out/",
+  "data": "/data (docker volume mv2c-data-u2star, kept for later jobs)"
+ },
+ "note": ""
+}

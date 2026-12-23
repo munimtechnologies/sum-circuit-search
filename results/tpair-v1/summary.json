@@ -1,0 +1,103 @@
+{
+ "contract": "mv2-compete-result-v1",
+ "name": "tpair-v1",
+ "id": "e3b6d57462ac",
+ "field": "research",
+ "run": "20261215T111827Z-research",
+ "kind": "compete",
+ "status": "ok",
+ "reason": "",
+ "host": "blade",
+ "image": "python:3.12",
+ "started_at": "2026-12-16T09:18:09.635234+00:00",
+ "finished_at": "2026-12-16T10:49:13.908612+00:00",
+ "duration_seconds": 5464,
+ "limits": {
+  "cpu": 4.0,
+  "memory_gb": 2.0,
+  "timeout_minutes": 360.0
+ },
+ "peak_memory_gb": 0.5,
+ "network": {
+  "setup": true,
+  "run": true
+ },
+ "steps": [
+  {
+   "step": "setup-01-pip",
+   "cmd": "pip install python-sat",
+   "exit": 0,
+   "seconds": 3
+  },
+  {
+   "step": "setup-02-python",
+   "cmd": "python fetch_tpair.py",
+   "exit": 0,
+   "seconds": 1
+  },
+  {
+   "step": "run-01-python",
+   "cmd": "python job_tpair.py --out-dir /out --workers 4",
+   "exit": 0,
+   "seconds": 5266
+  }
+ ],
+ "out_files": [
+  "circuit-HAND-T12.txt",
+  "circuit-K1.json",
+  "circuit-K1.txt",
+  "circuit-K4.json",
+  "circuit-K4.txt",
+  "instances/ext-4-10-3-0to2-ms1.cnf.gz",
+  "instances/ext-4-9-3-0to2-ms2.cnf.gz",
+  "results-tpair.json",
+  "work/K1.err",
+  "work/K1.out",
+  "work/K2.err",
+  "work/K2.out",
+  "work/K3.err",
+  "work/K3.out",
+  "work/K4.err",
+  "work/K4.out",
+  "work/TA.err",
+  "work/TA.out",
+  "work/TB-00.err",
+  "work/TB-00.out",
+  "work/TB-01.err",
+  "work/TB-01.out",
+  "work/TB-02.err",
+  "work/TB-02.out",
+  "work/TB-03.err",
+  "work/TB-03.out",
+  "work/TB-04.err",
+  "work/TB-04.out",
+  "work/TB-05.err",
+  "work/TB-05.out",
+  "work/TB-06.err",
+  "work/TB-06.out",
+  "work/TB-07.err",
+  "work/TB-07.out",
+  "work/TB-08.err",
+  "work/TB-08.out",
+  "work/TB-09.err",
+  "work/TB-09.out",
+  "work/TB-10.err",
+  "work/TB-10.out",
+  "work/TB-11.err",
+  "work/TB-11.out",
+  "work/TB-12.err",
+  "work/TB-12.out",
+  "work/TB-13.err",
+  "work/TB-13.out"
+ ],
+ "out_files_total": 46,
+ "out_skipped": [],
+ "upload_skipped": [],
+ "summary_tail": "[run-01-python stdout] imit\": 3600, \"seconds\": 36.0, \"sat\": false, \"solver\": \"cadical195\", \"vars\": 833, \"clauses\": 73939, \"status\": \"unsat_in_family\"}\n{\"step\": \"TB-11\", \"limit\": 3600, \"seconds\": 14.0, \"sat\": false, \"solver\": \"cadical195\", \"vars\": 833, \"clauses\": 73939, \"status\": \"unsat_in_family\"}\n{\"step\": \"TB-12\", \"limit\": 3600, \"seconds\": 1.0, \"sat\": false, \"solver\": \"cadical195\", \"vars\": 833, \"clauses\": 73939, \"status\": \"unsat_in_family\"}\n{\"step\": \"TB-13\", \"limit\": 3600, \"seconds\": 1.0, \"sat\": false, \"solver\": \"cadical195\", \"vars\": 833, \"clauses\": 73939, \"status\": \"unsat_in_family\"}\n{\"step\": \"TB-06\", \"limit\": 3600, \"seconds\": 629.2, \"sat\": false, \"solver\": \"cadical195\", \"vars\": 833, \"clauses\": 73939, \"status\": \"unsat_in_family\"}\n{\"step\": \"TB-05\", \"limit\": 3600, \"seconds\": 1631.4, \"sat\": false, \"solver\": \"cadical195\", \"vars\": 833, \"clauses\": 73939, \"status\": \"unsat_in_family\"}\n{\"step\": \"TB-04\", \"limit\": 3600, \"seconds\": 2349.6, \"sat\": false, \"solver\": \"cadical195\", \"vars\": 833, \"clauses\": 73939, \"status\": \"unsat_in_family\"}\nCONTROLS {\"K1\": \"OK\", \"K2\": \"OK\", \"K3\": \"OK\", \"K4\": \"OK\"}\nVERDICT best_gates=12 control=CONTROL_OK t=T_GE_11 ta=unsat_in_family tb_open=[\"TB-00\", \"TB-01\"] tb_unsat=12 tests=TESTS_OK\n",
+ "paths": {
+  "workdir": "/work (copy of E:\\MV2-Pursuit\\work\\20261215T111827Z-research\\compete\\tpair)",
+  "out": "/out -> out/",
+  "data": "/data (docker volume mv2c-data-u2star, kept for later jobs)"
+ },
+ "note": ""
+}

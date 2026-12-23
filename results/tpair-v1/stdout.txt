@@ -1,0 +1,64 @@
+===== setup-01-pip: pip install python-sat
+Collecting python-sat
+  Downloading python_sat-1.9.dev27-cp312-cp312-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl.metadata (1.8 kB)
+Collecting six (from python-sat)
+  Downloading six-1.17.0-py2.py3-none-any.whl.metadata (1.7 kB)
+Downloading python_sat-1.9.dev27-cp312-cp312-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl (4.2 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 4.2/4.2 MB 31.3 MB/s eta 0:00:00
+Downloading six-1.17.0-py2.py3-none-any.whl (11 kB)
+Installing collected packages: six, python-sat
+Successfully installed python-sat-1.9.dev27 six-1.17.0
+
+===== setup-02-python: python fetch_tpair.py
+729de04e022f872966081a84cbacf8a161e4c39e883d28eca811a2e3ffc6482f extcore.py 14756
+TAG v0.2.21 fetched=1 failed=0
+
+===== run-01-python: python job_tpair.py --out-dir /out --workers 4
+CODE {"extcore.py": "729de04e022f872966081a84cbacf8a161e4c39e883d28eca811a2e3ffc6482f", "job_tpair.py": "6bdc6cb122e53586a8f026039ad8147ff89878c7025df03e38f6e5266055286a", "test_tpair.py": "612c76e2ee8316e91e3ccfa536cd874375ae8cc653be44f94055d893dd0421da", "tpair.py": "4917c4d14f35dbd89711a38d1c41ad3e875e20b28fb7c8f510fe7d69ff6fb6a3"}
+TESTS OK
+test_cube_clauses (test_tpair.Cubes.test_cube_clauses) ... ok
+test_specs (test_tpair.Cubes.test_specs) ... ok
+test_checks_reject_a_wrong_circuit (test_tpair.Members.test_checks_reject_a_wrong_circuit) ... ok
+test_describe_and_status (test_tpair.Members.test_describe_and_status) ... ok
+test_k1_member (test_tpair.Members.test_k1_member) ... ok
+test_netlist (test_tpair.Members.test_netlist) ... ok
+test_w_member (test_tpair.Members.test_w_member) ... ok
+test_w_member_needs_two_sources (test_tpair.Members.test_w_member_needs_two_sources) ... ok
+test_lift_target_is_t (test_tpair.Targets.test_lift_target_is_t) ... ok
+test_lift_target_plain_count (test_tpair.Targets.test_lift_target_plain_count) ... ok
+test_bad_model_is_a_bug (test_tpair.Verdicts.test_bad_model_is_a_bug) ... ok
+test_controls_gate_the_lower_bound (test_tpair.Verdicts.test_controls_gate_the_lower_bound) ... ok
+test_final (test_tpair.Verdicts.test_final) ... ok
+test_found_circuits (test_tpair.Verdicts.test_found_circuits) ... ok
+test_open_cube_means_ge_11 (test_tpair.Verdicts.test_open_cube_means_ge_11) ... ok
+test_t_eq_12 (test_tpair.Verdicts.test_t_eq_12) ... ok
+test_ta_timeout_is_open (test_tpair.Verdicts.test_ta_timeout_is_open) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 0.245s
+
+OK
+
+HAND {"ok": true, "lifted_gates": 12, "sources": [8, 11]}
+INSTANCES [{"name": "ext-4-9-3-0to2-ms2", "vars": 710, "clauses": 55134}, {"name": "ext-4-10-3-0to2-ms1", "vars": 833, "clauses": 73926}]
+{"step": "K1", "limit": 600, "seconds": 1.0, "sat": true, "solver": "cadical195", "vars": 111, "clauses": 1214, "lifted_gates": 5, "sources": [1], "phases_ok": true, "lifted_ok": true, "independent_ok": true, "cube_ok": true, "status": "sat_verified"}
+{"step": "K2", "limit": 600, "seconds": 1.0, "sat": false, "solver": "cadical195", "vars": 81, "clauses": 661, "status": "unsat_in_family"}
+{"step": "K3", "limit": 3600, "seconds": 11.0, "sat": false, "solver": "cadical195", "vars": 599, "clauses": 40026, "status": "unsat_in_family"}
+{"step": "K4", "limit": 3600, "seconds": 36.0, "sat": true, "solver": "cadical195", "vars": 833, "clauses": 74199, "lifted_gates": 12, "sources": [10, 13], "phases_ok": true, "lifted_ok": true, "independent_ok": true, "cube_ok": true, "status": "sat_verified"}
+{"step": "TA", "limit": 10800, "seconds": 409.1, "sat": false, "solver": "cadical195", "vars": 710, "clauses": 55134, "status": "unsat_in_family"}
+{"step": "TB-02", "limit": 3600, "seconds": 2878.8, "sat": false, "solver": "cadical195", "vars": 833, "clauses": 73939, "status": "unsat_in_family"}
+{"step": "TB-03", "limit": 3600, "seconds": 2566.7, "sat": false, "solver": "cadical195", "vars": 833, "clauses": 73939, "status": "unsat_in_family"}
+{"step": "TB-00", "limit": 3600, "seconds": 3600.0, "status": "timeout"}
+{"step": "TB-01", "limit": 3600, "seconds": 3600.0, "status": "timeout"}
+{"step": "TB-07", "limit": 3600, "seconds": 269.1, "sat": false, "solver": "cadical195", "vars": 833, "clauses": 73939, "status": "unsat_in_family"}
+{"step": "TB-08", "limit": 3600, "seconds": 105.0, "sat": false, "solver": "cadical195", "vars": 833, "clauses": 73939, "status": "unsat_in_family"}
+{"step": "TB-09", "limit": 3600, "seconds": 66.0, "sat": false, "solver": "cadical195", "vars": 833, "clauses": 73939, "status": "unsat_in_family"}
+{"step": "TB-10", "limit": 3600, "seconds": 36.0, "sat": false, "solver": "cadical195", "vars": 833, "clauses": 73939, "status": "unsat_in_family"}
+{"step": "TB-11", "limit": 3600, "seconds": 14.0, "sat": false, "solver": "cadical195", "vars": 833, "clauses": 73939, "status": "unsat_in_family"}
+{"step": "TB-12", "limit": 3600, "seconds": 1.0, "sat": false, "solver": "cadical195", "vars": 833, "clauses": 73939, "status": "unsat_in_family"}
+{"step": "TB-13", "limit": 3600, "seconds": 1.0, "sat": false, "solver": "cadical195", "vars": 833, "clauses": 73939, "status": "unsat_in_family"}
+{"step": "TB-06", "limit": 3600, "seconds": 629.2, "sat": false, "solver": "cadical195", "vars": 833, "clauses": 73939, "status": "unsat_in_family"}
+{"step": "TB-05", "limit": 3600, "seconds": 1631.4, "sat": false, "solver": "cadical195", "vars": 833, "clauses": 73939, "status": "unsat_in_family"}
+{"step": "TB-04", "limit": 3600, "seconds": 2349.6, "sat": false, "solver": "cadical195", "vars": 833, "clauses": 73939, "status": "unsat_in_family"}
+CONTROLS {"K1": "OK", "K2": "OK", "K3": "OK", "K4": "OK"}
+VERDICT best_gates=12 control=CONTROL_OK t=T_GE_11 ta=unsat_in_family tb_open=["TB-00", "TB-01"] tb_unsat=12 tests=TESTS_OK
