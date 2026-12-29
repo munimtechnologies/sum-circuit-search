@@ -1,0 +1,19 @@
+{
+ "name": "tcert-v1",
+ "kind": "compete",
+ "workdir": "E:/MV2-Pursuit/work/20261228T215323Z-research/compete/tcert",
+ "image": "python:3.12",
+ "setup": [
+  "pip install python-sat",
+  "python fetch_tcert.py"
+ ],
+ "run": [
+  "python job_tcert.py --out-dir /out --tools-dir /data/tools --workers 7 --budget-minutes 360"
+ ],
+ "network": true,
+ "data_urls": [],
+ "data_key": "tcert-tools",
+ "cpu": 8,
+ "memory_gb": 6,
+ "timeout_minutes": 380
+}

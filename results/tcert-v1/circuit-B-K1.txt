@@ -1,0 +1,8 @@
+inputs x0..x1, y
+g0 = XOR(x1, y)
+g1 = XOR(x0, g0)
+g2 = XOR(x0, x1)
+g3 = f0100(g0, g2)
+g4 = XOR(x0, g3)
+out0 = g1
+out1 = g4

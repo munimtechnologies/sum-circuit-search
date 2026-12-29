@@ -1,0 +1,185 @@
+{
+ "label": "B-K1",
+ "encoder": "B",
+ "params": [
+  2,
+  4,
+  2,
+  0,
+  1,
+  1
+ ],
+ "cube": null,
+ "expect": "sat",
+ "kind": "control",
+ "vars": 166,
+ "clauses": 1413,
+ "limit": 3600,
+ "cnf_sha256": "46243e6e39b75b85fbda8316abdd1ee6b43676236098ea8902eb1177c26acff8",
+ "solver_status": "sat",
+ "returncode": 10,
+ "solve_seconds": 0.1,
+ "proof_bytes": 28192,
+ "log_tail": "",
+ "witness": {
+  "cprime": {
+   "n": 2,
+   "gates": [
+    {
+     "pair": [
+      0,
+      1
+     ],
+     "f": [
+      0,
+      1,
+      1,
+      0
+     ],
+     "flip": [
+      0,
+      1
+     ]
+    },
+    {
+     "pair": [
+      0,
+      1
+     ],
+     "f": [
+      0,
+      1,
+      1,
+      0
+     ],
+     "flip": [
+      0,
+      0
+     ]
+    },
+    {
+     "pair": [
+      1,
+      3
+     ],
+     "f": [
+      0,
+      1,
+      0,
+      0
+     ],
+     "flip": [
+      1,
+      0
+     ]
+    },
+    {
+     "pair": [
+      0,
+      4
+     ],
+     "f": [
+      0,
+      1,
+      1,
+      0
+     ],
+     "flip": [
+      0,
+      0
+     ]
+    }
+   ],
+   "outs": [
+    {
+     "node": 2,
+     "neg": 0,
+     "flip": 0
+    },
+    {
+     "node": 5,
+     "neg": 0,
+     "flip": 0
+    }
+   ]
+  },
+  "lifted": {
+   "n": 3,
+   "gates": [
+    [
+     1,
+     2,
+     [
+      0,
+      1,
+      1,
+      0
+     ]
+    ],
+    [
+     0,
+     3,
+     [
+      0,
+      1,
+      1,
+      0
+     ]
+    ],
+    [
+     0,
+     1,
+     [
+      0,
+      1,
+      1,
+      0
+     ]
+    ],
+    [
+     3,
+     5,
+     [
+      0,
+      1,
+      0,
+      0
+     ]
+    ],
+    [
+     0,
+     6,
+     [
+      0,
+      1,
+      1,
+      0
+     ]
+    ]
+   ],
+   "outs": [
+    [
+     4,
+     0
+    ],
+    [
+     7,
+     0
+    ]
+   ],
+   "sources": [
+    1
+   ]
+  },
+  "lifted_gates": 5,
+  "sources": [
+   1
+  ],
+  "phases_ok": true,
+  "lifted_ok": true,
+  "independent_ok": true,
+  "cube_ok": true,
+  "ext2_phases_ok": true
+ },
+ "status": "sat_verified"
+}

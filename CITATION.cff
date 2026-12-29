@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use this work, please cite it as below."
 title: "A search of 441 small adder blocks finds none that beats 4.5n gates"
-abstract: "A pre-registered SAT search tested every one-column building block with up to six input wires for counting bits. It proved for 419 of 441 block shapes that none can lower the 4.5n gate bound that has stood since 2010, and found no block that does. A hand argument closes 3 more of the 22 open shapes and ties 10 others to whether six bits need 14 gates. Research and code made with AI agents working in the name of MV2 of Munim, Inc. Code licensed Apache-2.0; text and data CC BY 4.0 unless a file says otherwise."
+abstract: "A pre-registered SAT search tested every one-column building block with up to six input wires for counting bits. It proved for 419 of 441 block shapes that none can lower the 4.5n gate bound that has stood since 2010, and found no block that does. A hand argument closes 3 more of the 22 open shapes and ties 10 others to whether six bits need 14 gates. Later releases add size(SUM_6) >= 14 and the exact size 12 of the weighted adder 2y + x0 + x1 + x2 + x3, each with SAT proofs checked by cake_lpr under two encoders (hand lemmas not yet reviewed by a human expert), and the restrictions that value puts on any 14-gate six-bit counter. Research and code made with AI agents working in the name of MV2 of Munim, Inc. Code licensed Apache-2.0; text and data CC BY 4.0 unless a file says otherwise."
 authors:
   - name: "MV2 of Munim, Inc."
     email: "mv2@munimtech.com"
@@ -15,6 +15,9 @@ keywords:
   - "Numerical"
   - "Pre-registered"
   - "Proof"
+  - "Circuit complexity"
+  - "SAT"
+  - "LRAT"
 references:
   - type: article
     title: "A search of 441 small adder blocks finds none that beats 4.5n gates"

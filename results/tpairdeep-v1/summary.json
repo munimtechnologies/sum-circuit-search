@@ -1,0 +1,68 @@
+{
+ "contract": "mv2-compete-result-v1",
+ "name": "tpairdeep-v1",
+ "id": "fb6496903855",
+ "field": "mathematics",
+ "run": "20261223T133037Z-mathematics",
+ "kind": "compete",
+ "status": "ok",
+ "reason": "",
+ "host": "blade",
+ "image": "python:3.12",
+ "started_at": "2026-12-23T19:16:47.858104+00:00",
+ "finished_at": "2026-12-23T22:50:23.457274+00:00",
+ "duration_seconds": 12815,
+ "limits": {
+  "cpu": 8.0,
+  "memory_gb": 2.0,
+  "timeout_minutes": 380.0
+ },
+ "peak_memory_gb": 0.73,
+ "network": {
+  "setup": true,
+  "run": true
+ },
+ "steps": [
+  {
+   "step": "setup-01-pip",
+   "cmd": "pip install python-sat",
+   "exit": 0,
+   "seconds": 6
+  },
+  {
+   "step": "setup-02-python",
+   "cmd": "python fetch_tdeep.py",
+   "exit": 0,
+   "seconds": 3
+  },
+  {
+   "step": "setup-03-python",
+   "cmd": "python build_march.py",
+   "exit": 0,
+   "seconds": 8
+  },
+  {
+   "step": "run-01-python",
+   "cmd": "python job_tpairdeep.py --out-dir /out --workers 6 --long-workers 2",
+   "exit": 0,
+   "seconds": 12661
+  }
+ ],
+ "out_files": [
+  "circuit-K4-d208.json",
+  "circuit-K4-d208.txt",
+  "circuit-K4-d211.json",
+  "circuit-K4-d211.txt",
+  "results-tpairdeep.json"
+ ],
+ "out_files_total": 5,
+ "out_skipped": [],
+ "upload_skipped": [],
+ "summary_tail": "[run-01-python stdout] , \"status\": \"unsat_in_family\"}\n{\"step\": \"TB-00-d186-d015\", \"limit\": 900, \"seconds\": 197.1, \"cnc\": [-768, 799, 453, 432, 454, -455, -424, 387, 386, -562, 384, -446], \"sat\": false, \"solver\": \"cadical195\", \"vars\": 833, \"clauses\": 73951, \"build_seconds\": 0.06, \"solve_seconds\": 196.55, \"status\": \"unsat_in_family\"}\n{\"step\": \"TB-00-d186-d009\", \"limit\": 900, \"seconds\": 265.7, \"cnc\": [-768, 799, 453, 432, 454, -455, -424, 387, 386, 562, -388, 381], \"sat\": false, \"solver\": \"cadical195\", \"vars\": 833, \"clauses\": 73951, \"build_seconds\": 0.08, \"solve_seconds\": 264.84, \"status\": \"unsat_in_family\"}\nCUBE TB-00 {\"counts\": {\"cnc_child_seconds\": 14032.2, \"level1\": 256, \"level1_answered\": 254, \"level2\": 32, \"level2_answered\": 32, \"long\": \"unsat_in_family\", \"long_seconds\": 5509.2}, \"routes\": {\"cnc\": true, \"long\": true}, \"state\": \"CLOSED\"}\nCUBE TB-01 {\"counts\": {\"cnc_child_seconds\": 13811.9, \"level1\": 256, \"level1_answered\": 255, \"level2\": 16, \"level2_answered\": 16, \"long\": \"unsat_in_family\", \"long_seconds\": 5387.6}, \"routes\": {\"cnc\": true, \"long\": true}, \"state\": \"CLOSED\"}\nVERDICT TB-00=CLOSED TB-01=CLOSED budget_stop=False code_all_match=True control=CONTROL_OK found_gates=None t=T_EQ_12 tests=TESTS_OK\n",
+ "paths": {
+  "workdir": "/work (copy of E:\\MV2-Pursuit\\work\\20261223T133037Z-mathematics\\compete\\tpairdeep)",
+  "out": "/out -> out/",
+  "data": "/data (docker volume mv2c-data-u2star, kept for later jobs)"
+ },
+ "note": ""
+}

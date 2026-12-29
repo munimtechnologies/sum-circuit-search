@@ -1,0 +1,16 @@
+inputs x0..x3, y
+g0 = XOR(x0, x1)
+g1 = OR(x1, g0)
+g2 = XOR(x2, g0)
+g3 = XOR(x3, g2)
+g4 = XOR(x2, g3)
+g5 = AND(g2, g4)
+g6 = AND(x3, g5)
+g7 = XOR(g1, g5)
+g8 = XOR(g7, y)
+g9 = XOR(g6, g8)
+g10 = f0100(g7, g9)
+g11 = XOR(g10, y)
+out0 = g3
+out1 = g8
+out2 = g11

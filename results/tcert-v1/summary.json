@@ -1,0 +1,70 @@
+{
+ "contract": "mv2-compete-result-v1",
+ "name": "tcert-v1",
+ "id": "ebc64fc60f71",
+ "field": "research",
+ "run": "20261228T215323Z-research",
+ "kind": "compete",
+ "status": "ok",
+ "reason": "",
+ "host": "blade",
+ "image": "python:3.12",
+ "started_at": "2026-12-29T08:24:36.401748+00:00",
+ "finished_at": "2026-12-29T11:35:04.616772+00:00",
+ "duration_seconds": 11428,
+ "limits": {
+  "cpu": 8.0,
+  "memory_gb": 6.0,
+  "timeout_minutes": 380.0
+ },
+ "peak_memory_gb": 3.55,
+ "network": {
+  "setup": true,
+  "run": true
+ },
+ "steps": [
+  {
+   "step": "setup-01-pip",
+   "cmd": "pip install python-sat",
+   "exit": 0,
+   "seconds": 4
+  },
+  {
+   "step": "setup-02-python",
+   "cmd": "python fetch_tcert.py",
+   "exit": 0,
+   "seconds": 1
+  },
+  {
+   "step": "run-01-python",
+   "cmd": "python job_tcert.py --out-dir /out --tools-dir /data/tools --workers 7 --budget-minutes 360",
+   "exit": 0,
+   "seconds": 11103
+  }
+ ],
+ "out_files": [
+  "circuit-A-K4.json",
+  "circuit-A-K4.txt",
+  "circuit-B-K1.json",
+  "circuit-B-K1.txt",
+  "circuit-B-K4.json",
+  "circuit-B-K4.txt",
+  "instances/A-TA.cnf.gz",
+  "instances/A-TB-00.cnf.gz",
+  "instances/A-TB-01.cnf.gz",
+  "instances/B-TA.cnf.gz",
+  "instances/B-TB-00.cnf.gz",
+  "instances/B-TB-01.cnf.gz",
+  "results-tcert.json"
+ ],
+ "out_files_total": 13,
+ "out_skipped": [],
+ "upload_skipped": [],
+ "summary_tail": "[run-01-python stdout] 2affd88c863c14454d5238fab758732d588d1afdb51aee49650fe01349a09523\", \"cube\": 13, \"encoder\": \"B\", \"expect\": \"unsat\", \"kind\": \"target\", \"label\": \"B-TB-13\", \"limit\": 9000, \"params\": [4, 10, 3, 0, 2, 1], \"proof_bytes\": 2776591, \"proof_sha256\": \"92d433fadfa054d9fab6f3e3f57b639e8012fb5a65a29e115bd68d2aebd2616d\", \"returncode\": 20, \"solve_seconds\": 1.0, \"solver_status\": \"unsat\", \"status\": \"unsat_certified\", \"vars\": 1242}\nSUMMARY {\"certified_A\": 15, \"certified_B\": 15, \"check_seconds_A\": 5041.9, \"check_seconds_B\": 2101.7, \"control_states\": {\"A-K3\": \"unsat_certified\", \"A-K4\": \"sat_verified\", \"B-E2\": \"unsat_certified\", \"B-E4\": \"unsat_certified\", \"B-K1\": \"sat_verified\", \"B-K4\": \"sat_verified\"}, \"controls_ok\": true, \"cover\": {\"A\": true, \"B\": true}, \"hand12_ok\": true, \"max_proof_bytes\": 2761693913, \"minutes\": 185.0, \"not_certified_targets\": [], \"pins_ok\": true, \"skipped_budget\": [], \"solve_seconds_A\": 36538.4, \"solve_seconds_B\": 24460.7, \"tests_ok\": true, \"tools_ok\": true, \"verdict\": \"CERTIFIED_TWO_ENCODERS\", \"w_member\": {\"check_lift\": true, \"lift_ok\": true, \"lifted_gates\": 12}}\nVERDICT verdict=CERTIFIED_TWO_ENCODERS A=15/15 B=15/15 controls=OK cover_A=True cover_B=True pins=OK tests=OK hand12=True\n",
+ "paths": {
+  "workdir": "/work (copy of E:\\MV2-Pursuit\\work\\20261228T215323Z-research\\compete\\tcert)",
+  "out": "/out -> out/",
+  "data": "/data (docker volume mv2c-data-tcert-tools, kept for later jobs)"
+ },
+ "note": ""
+}
