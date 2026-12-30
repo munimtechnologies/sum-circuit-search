@@ -1,0 +1,22 @@
+{
+ "name": "p12time-v1",
+ "kind": "compete",
+ "workdir": "E:/MV2-Pursuit/work/20261230T171810Z-research/compete/p12time",
+ "image": "python:3.12",
+ "setup": [
+  "pip install python-sat",
+  "python fetch_p12time.py",
+  "python build_march.py"
+ ],
+ "run": [
+  "python -m unittest -v test_p12time test_p12",
+  "python job_p12time.py --out-dir /out --workers 6 --plan-wait-minutes 180 --budget-minutes 360"
+ ],
+ "network": true,
+ "data_urls": [],
+ "data_key": "p12time",
+ "cpu": 6,
+ "memory_gb": 3,
+ "timeout_minutes": 600,
+ "host": "blade"
+}
