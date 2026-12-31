@@ -1,0 +1,20 @@
+{
+ "name": "cert14-v1",
+ "kind": "compete",
+ "workdir": "E:/MV2-Pursuit/work/20261231T080713Z-research/compete/cert14",
+ "image": "python:3.12",
+ "setup": [
+  "python retry.py --tries 6 --pause 30 --label pip -- python -m pip install --timeout 120 --retries 10 python-sat==1.9.dev28",
+  "python retry.py --tries 4 --pause 30 --require fetched.json --label fetch -- python fetch_cert14.py"
+ ],
+ "run": [
+  "python job_cert14.py --out-dir /out --tools-dir /data/tools --workers 2 --budget-minutes 215"
+ ],
+ "network": true,
+ "data_urls": [],
+ "data_key": "tcert-tools",
+ "cpu": 4,
+ "memory_gb": 6,
+ "timeout_minutes": 240,
+ "host": "blade"
+}
