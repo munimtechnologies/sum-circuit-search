@@ -1,0 +1,19 @@
+{
+ "name": "lift6-v2",
+ "kind": "compete",
+ "workdir": "E:/MV2-Pursuit/work/20261231T130905Z-research/compete/lift6v2",
+ "image": "python:3.12",
+ "setup": [
+  "python -m pip install --timeout 120 --retries 10 python-sat==1.9.dev28",
+  "python fetch_lift6.py"
+ ],
+ "run": [
+  "python job_lift6.py --out-dir /out --work-dir /tmp/lift6 --workers 2"
+ ],
+ "network": true,
+ "data_urls": [],
+ "data_key": "lift6",
+ "cpu": 4,
+ "memory_gb": 4,
+ "timeout_minutes": 120
+}

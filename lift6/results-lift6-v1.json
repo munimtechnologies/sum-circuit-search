@@ -1,0 +1,135 @@
+{
+ "batches": [
+  {
+   "first_type": -1,
+   "found": 0,
+   "label": "free",
+   "max_models": 200,
+   "minutes": 30,
+   "seconds": 1800.2,
+   "status": "time_limit",
+   "tail": "SEARCH_START label=free solver=cadical195 vars=3300 clauses=687647\n"
+  },
+  {
+   "first_type": 0,
+   "found": 0,
+   "label": "first_AND",
+   "max_models": 40,
+   "minutes": 7,
+   "seconds": 420.1,
+   "status": "time_limit",
+   "tail": "SEARCH_START label=first_AND solver=cadical195 vars=3300 clauses=687648\n"
+  },
+  {
+   "first_type": 1,
+   "found": 0,
+   "label": "first_A_NB",
+   "max_models": 40,
+   "minutes": 7,
+   "seconds": 420.1,
+   "status": "time_limit",
+   "tail": "SEARCH_START label=first_A_NB solver=cadical195 vars=3300 clauses=687648\n"
+  },
+  {
+   "first_type": 2,
+   "found": 0,
+   "label": "first_NA_B",
+   "max_models": 40,
+   "minutes": 7,
+   "seconds": 420.1,
+   "status": "time_limit",
+   "tail": "SEARCH_START label=first_NA_B solver=cadical195 vars=3300 clauses=687648\n"
+  },
+  {
+   "first_type": 3,
+   "found": 0,
+   "label": "first_XOR",
+   "max_models": 40,
+   "minutes": 7,
+   "seconds": 420.2,
+   "status": "time_limit",
+   "tail": "SEARCH_START label=first_XOR solver=cadical195 vars=3300 clauses=687648\n"
+  },
+  {
+   "first_type": 4,
+   "found": 0,
+   "label": "first_OR",
+   "max_models": 40,
+   "minutes": 7,
+   "seconds": 420.1,
+   "status": "time_limit",
+   "tail": "SEARCH_START label=first_OR solver=cadical195 vars=3300 clauses=687648\n"
+  }
+ ],
+ "circuits": [],
+ "class_representatives": [],
+ "class_sizes": [],
+ "code_sha256": {
+  "PLAN-LIFT6-2026-12-31.md": "1025c12503bc63b9f22bfec7359db3048e210c1177c703e6fb51bee33eb51e9a",
+  "brute.py": "5ccf1f202264ae46df7bead0c64484bb3d56e79d59ac44a7ad403ee087285a81",
+  "enc2.py": "52357e7c3b1bb9f47379d8d8cf43673eaef737e55fa0a89df7ac7481212a0105",
+  "enc_ext2.py": "26a19d08a565c84f633129ccc0752068c31a1b4a4a7f7983f0ba0c0de9f498e0",
+  "fetch_lift6.py": "0c148796c026c56179d2a445a9765f6ac8e5943a628b222894752f492f254576",
+  "fetched.json": "7680d84127691e1232c95cc3a79514f085dceb69b1ef79ef71cef281ab2fa549",
+  "job.json": "84da03bcf376414a3ac1d1c41632e576e19ad32d87f8c926c1866fcbcb31ed32",
+  "job_lift6.py": "8c16c3277e3b5e9acd13866514f7b94c0782770681e030965d4a37ef8eee9744",
+  "lift6.py": "2365490f13cd77a4ed9481db0355ab3de0c514a9a46a0693d8c8f0d394172214",
+  "retry.py": "5b6d3355b425c3425a182fd1f8823522d5dedeca0d155fecdc2116fd3016c84c",
+  "search_lift6.py": "d15f0664a46e89a0ebd08039bf435264f3623f9b29dd0154aecf356ae367b7f8",
+  "test_lift6.py": "a13fde43fd7deb5d3f37470b62679d996b3ccb5b320681f7ab54202a9a505ba7"
+ },
+ "controls": {
+  "available": false,
+  "ok": true
+ },
+ "facts_failures": [],
+ "finished": "2026-12-31T13:20:53Z",
+ "job": "lift6-v1",
+ "lift_failures": [],
+ "pins": {
+  "got": {
+   "brute.py": "5ccf1f202264ae46df7bead0c64484bb3d56e79d59ac44a7ad403ee087285a81",
+   "enc2.py": "52357e7c3b1bb9f47379d8d8cf43673eaef737e55fa0a89df7ac7481212a0105",
+   "enc_ext2.py": "26a19d08a565c84f633129ccc0752068c31a1b4a4a7f7983f0ba0c0de9f498e0"
+  },
+  "ok": true,
+  "wanted": {
+   "brute.py": "5ccf1f202264ae46df7bead0c64484bb3d56e79d59ac44a7ad403ee087285a81",
+   "enc2.py": "52357e7c3b1bb9f47379d8d8cf43673eaef737e55fa0a89df7ac7481212a0105",
+   "enc_ext2.py": "26a19d08a565c84f633129ccc0752068c31a1b4a4a7f7983f0ba0c0de9f498e0"
+  }
+ },
+ "started": "2026-12-31T12:45:52Z",
+ "summary": {
+  "circuits": 0,
+  "classes": 0,
+  "controls_ok": true,
+  "ext2": {
+   "args": [
+    4,
+    9,
+    3,
+    0,
+    1
+   ],
+   "clauses": 23379,
+   "vars": 1111
+  },
+  "facts_failed": 0,
+  "fanout2_inputs_histogram": {},
+  "lifts": 0,
+  "lifts_failed": 0,
+  "lifts_needing_reorder": 0,
+  "lifts_ok": 0,
+  "pins_ok": true,
+  "raw_lifts_violating_ext2": 0,
+  "tests_ok": true,
+  "verdict": "NO_CIRCUITS"
+ },
+ "tests": {
+  "ok": true,
+  "returncode": 0,
+  "tail": "test_renaming_invariant (test_lift6.Canon.test_renaming_invariant) ... ok\ntest_bad_inputs_raise (test_lift6.Lift.test_bad_inputs_raise) ... ok\ntest_hand_lift_controls (test_lift6.Lift.test_hand_lift_controls) ... ok\ntest_hand_lift_is_a_model (test_lift6.Lift.test_hand_lift_is_a_model) ... ok\ntest_lift_matches_hand (test_lift6.Lift.test_lift_matches_hand) ... ok\ntest_normalise_keeps_hand_lift (test_lift6.Lift.test_normalise_keeps_hand_lift) ... ok\ntest_one_swap (test_lift6.Order.test_one_swap) ... ok\ntest_relabel_reorders_operands (test_lift6.Order.test_relabel_reorders_operands) ... ok\ntest_rename (test_lift6.Order.test_rename) ... ok\ntest_facts (test_lift6.Plain.test_facts) ... ok\ntest_full_adder_computes_sum3 (test_lift6.Plain.test_full_adder_computes_sum3) ... ok\ntest_relation_matches_brute (test_lift6.Plain.test_relation_matches_brute) ... ok\n\n----------------------------------------------------------------------\nRan 12 tests in 0.029s\n\nOK\n"
+ },
+ "what": "Lemma 6 + Section 6 of PROOF-SUM6-GE14-2026-12-31.md tested on real 11-gate SUM_5 circuits (offset c = 0). Made with AI agents working in MV2's name (MV2, Munim, Inc.)."
+}
